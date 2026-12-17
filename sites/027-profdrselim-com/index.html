@@ -7,355 +7,177 @@
   <meta name="description" content="Professor Dr. Md. Rokonujjaman (Selim) - MBBS, MS (CVTS), FCPS (CVS), MRCPS (Glasgow), FACS (USA). Minimally Invasive Cardiac Surgeon at Ibrahim Cardiac Hospital &amp; Research Institute, Dhaka.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script&amp;family=Noto+Sans+Bengali:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600&amp;family=Work+Sans&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #b91c1c;
-      --accent-dark: #991b1b;
-      --accent-soft: #fef2f2;
-      --accent-rgb: 185, 28, 28;
+      --site-bg: rgb(250, 250, 249);
+      --site-fg: rgb(41, 37, 36);
+      --site-hdr-bg: rgb(248, 247, 244);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(202, 91, 45);
+      --site-accent-fg: #ffffff;
+      --site-radius: 2px;
+      --site-card-radius: 4px;
+      --site-font-body: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Playfair Display", serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #027 &bull; Source: profdrselim.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#027 &bull; Original Design Preserved &amp; Upgraded from profdrselim.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://profdrselim.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://profdrselim.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.(</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. Md. Rokonujjaman (Selim)</div>
-          <div class="brand-spec">Cardiac Surgery &bull; কার্ডিয়াক সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/027-profdrselim-com/m_1a36b6a044.png" alt="Prof. Dr. Md. Rokonujjaman (Selim)" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.(</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. Md. Rokonujjaman (Selim)</div>
+          <div class="zv-brand-spec">Cardiac Surgery &bull; কার্ডিয়াক সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">HOME</a><a href="#sec-1">ABOUT</a><a href="#sec-3">SERVICES</a><a href="#chambers">GALLERY</a><a href="#chambers">CONTACT</a><a href="#chambers">VIDEO GALLERY</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801711311200">Call +8801711311200</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801711311200">+8801711311200</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">কার্ডিয়াক সার্জারি &bull; Cardiac Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. Md. Rokonujjaman (Selim)</p>
-          <h1 class="hero-title">Minimally Invasive Cardiac Surgery</h1>
-          <p class="hero-designation">Prof. Dr. Md. Rokonujjaman (Selim) | MICS Cardiac Surgeon | Dhaka</p>
-          <div class="degree-tags"><span class="degree-tag">Prof. Dr. Md. Rokonujjaman (Selim) | MICS Cardiac Surgeon | Dhaka</span><span class="degree-tag">Prof. Dr. Md. Rokonujjaman (Selim)</span><span class="degree-tag">MBBS • MS (CVTS) • FCPS (CVS) • MRCPS (Glasgow) • FACS (USA)</span><span class="degree-tag">About Prof. Dr. Md. Rokonujjaman (Selim)</span></div>
-          <p class="hero-sub">Professor Dr. Md. Rokonujjaman (Selim) - MBBS, MS (CVTS), FCPS (CVS), MRCPS (Glasgow), FACS (USA). Minimally Invasive Cardiac Surgeon at Ibrahim Cardiac Hospital &amp; Research Institute, Dhaka.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801711311200">&#128222; Call Serial: +8801711311200</a><a class="btn btn-whatsapp" href="https://wa.me/8801711311200" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Cardiac Surgery (কার্ডিয়াক সার্জারি)</span><span><strong>Primary Chamber:</strong> MBBS from Chittagong Medical College</span><span><strong>Email:</strong> drselim74@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/027-profdrselim-com/portrait.jpg" alt="Prof. Dr. Md. Rokonujjaman (Selim)" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.(</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. Md. Rokonujjaman (Selim)</div>
-              <div class="portrait-caption-sub">Cardiac Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(250, 250, 249);--sec-fg:rgb(41, 37, 36);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">ELEGANCE &amp; BEAUTY IN CARDIAC SURGERY</div><h1 class="zv-h1">MINIMALLY INVASIVE CARDIAC SURGERY</h1><div class="zv-degrees"><span class="zv-degree-pill">Prof. Dr. Md. Rokonujjaman (Selim) | MICS Cardiac Surgeon | Dhaka</span><span class="zv-degree-pill">Prof. Dr. Md. Rokonujjaman (Selim)</span><span class="zv-degree-pill">MBBS • MS (CVTS) • FCPS (CVS) • MRCPS (Glasgow) • FACS (USA)</span><span class="zv-degree-pill">About Prof. Dr. Md. Rokonujjaman (Selim)</span></div><div class="zv-prose"><p>Precision • Excellence • Quality • Safety</p><p>MBBS • MS (CVTS) • FCPS (CVS) • MRCPS (Glasgow) • FACS (USA)</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801711311200">&#128222; +8801711311200</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801711311200" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/027-profdrselim-com/m_6914c0a184.jpg" alt="Prof. Dr. Md. Rokonujjaman (Selim), Minimally Invasive Cardiac Surgeon" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. Md. Rokonujjaman (Selim)</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Precision • Excellence • Quality • Safety</p><p>MBBS • MS (CVTS) • FCPS (CVS) • MRCPS (Glasgow) • FACS (USA)</p><p>Cardiac, Vascular &amp; Thoracic Surgeon</p><p>Professor Dr. Md. Rokonujjaman (Selim) is a Cardiac Surgeon and Minimally Invasive Cardiac Surgeon (MICS) in the Department of Cardiac Surgery, Ibrahim Cardiac Hospital &amp; Research Institute. He performed Bangladesh&#x27;s first MICS VSD (Ventricular Septal Defect) closure surgery and has performed the highest number of MICS VSD closure surgeries in the country.</p><p>He completed his MBBS from Chittagong Medical College and his MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Cardiovascular Diseases (NICVD) . He is a Fellow of the Bangladesh College of Physicians and Surgeons (FCPS – CVS) and a Fellow of the American College of Surgeons (FACS, USA).</p><p>Special Interests: Minimally Invasive Cardiac Surgery (MICS) • Coronary Artery Surgery • Valve Repair &amp; Replacement • Congenital Cardiac Surgery • Adult &amp; Pediatric Cardiac Surgery. He was trained internationally at Fortis Escorts Hospital (New Delhi), Seoul National University Hospital (South Korea) and the National Heart Institute, IJN (Kuala Lumpur, Malaysia).</p><p>Understanding How MICS Differs From Traditional Open-Heart Surgery</p><p>In most conventional cardiac operations the patient is put fully to sleep under general anaesthesia. A midline incision is made over the sternum and the sternum is divided to reach the heart. In adults this midline incision is usually about 20–25 centimetres long.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/027-profdrselim-com/gallery_1.jpg" alt="Prof. Dr. Md. Rokonujjaman (Selim) clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/027-profdrselim-com/gallery_2.jpg" alt="Prof. Dr. Md. Rokonujjaman (Selim) clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/027-profdrselim-com/gallery_3.jpg" alt="Prof. Dr. Md. Rokonujjaman (Selim) clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Cardiovascular &amp; Thoracic Surgery (CVTS)</span></li><li><span class="edu-bullet"></span><span>National Institute of Cardiovascular Diseases (NICVD)</span></li><li><span class="edu-bullet"></span><span>Bachelor of Medicine &amp; Surgery</span></li><li><span class="edu-bullet"></span><span>Chittagong Medical College</span></li><li><span class="edu-bullet"></span><span>Fellow, Bangladesh College of Physicians and Surgeons</span></li><li><span class="edu-bullet"></span><span>Cardiovascular Surgery</span></li><li><span class="edu-bullet"></span><span>Fellow, American College of Surgeons</span></li><li><span class="edu-bullet"></span><span>Royal College of Physicians and Surgeons of Glasgow</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(250, 250, 249);--sec-fg:rgb(41, 37, 36);"><div class="zv-wrap">
+            <div class="zv-centered">
+              
+            </div>
+            
+            </div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(250, 250, 249);--sec-fg:rgb(41, 37, 36);"><div class="zv-wrap">
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(250, 250, 249);--sec-fg:rgb(30, 41, 59);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Our Signature Services</h2>
+            </div>
+            
+            </div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(250, 250, 249);--sec-fg:rgb(41, 37, 36);"><div class="zv-wrap">
+            <div class="zv-eyebrow">MICS VS CONVENTIONAL OPEN-HEART SURGERY</div><h2 class="zv-h2">Minimally Invasive Cardiac Surgery vs Conventional Sternotomy</h2><div class="zv-prose"><p>Understanding How MICS Differs From Traditional Open-Heart Surgery</p><p>In most conventional cardiac operations the patient is put fully to sleep under general anaesthesia. A midline incision is made over the sternum and the sternum is divided to reach the heart. In adults this midline incision is usually about 20–25 centimetres long.</p><p>Many intracardiac operations use a heart–lung machine (cardiopulmonary bypass / CPB). Not every cardiac operation needs it — for example, many off-pump CABG procedures are performed without it.</p><p>Conventional median sternotomy typically requires a larger midline chest incision to access the heart directly.</p><p>The sternum (breastbone) is divided completely to allow direct surgical access to the heart.</p><p>A defining feature of MICS is that in most selected procedures the sternum in the middle of the chest is not divided completely.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Share Information</a><a class="zv-btn zv-btn-primary" href="tel:+8801711311200">Book Consultation</a></div><div class="zv-grid-2"><article class="zv-card"><p>01 20–25 CM MIDLINE INCISION</p></article><article class="zv-card"><p>02 FULL STERNOTOMY</p></article><article class="zv-card"><p>03 GENERAL ANAESTHESIA</p></article><article class="zv-card"><p>04 LONGER RECOVERY</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/027-profdrselim-com/m_051b97aba4.jpg" alt="Conventional open-heart surgery" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(250, 250, 249);--sec-fg:rgb(41, 37, 36);"><div class="zv-wrap">
+            <div class="zv-centered">
+              
+            </div>
+            
+            </div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(41, 37, 36);"><div class="zv-wrap">
+            <div class="zv-centered">
+              
+            </div>
+            
+            </div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(248, 247, 244);--sec-fg:rgb(41, 37, 36);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-prose"><p>এখনো কোনো ভিডিও যুক্ত করা হয়নি।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View More</a></div>
+            </div>
+            
+            </div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(250, 250, 249);--sec-fg:rgb(41, 37, 36);"><div class="zv-wrap">
+            <div class="zv-eyebrow">45 YEARS</div><div class="zv-prose"><p>এখনো কোনো রোগীর তথ্য যুক্ত করা হয়নি।</p></div><div class="zv-grid-3"><article class="zv-card"><h3>KHORSHED ALAM</h3><p>45 YEARS</p></article></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(250, 250, 249);--sec-fg:rgb(41, 37, 36);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CONSULTATION CENTER</div><h2 class="zv-h2">কনসালটেশন সেন্টার</h2><div class="zv-prose"><p>পরামর্শ ও অ্যাপয়েন্টমেন্টের জন্য যোগাযোগ করুন।</p></div><div class="zv-grid-3"><article class="zv-card"><h3>Ibrahim Cardiac Hospital &amp; Research Institute</h3><p>Department: Department of Cardiac Surgery Professor &amp; Senior Consultant</p></article><article class="zv-card"><h3>Appointment</h3><p>Phone / WhatsApp: +880 1711-311200</p></article><article class="zv-card"><h3>Online</h3><p>Website: profdrselim.com</p></article></div></div></section><section id="sec-10" class="zv-sec  " style="--sec-bg:rgb(248, 247, 244);--sec-fg:rgb(41, 37, 36);"><div class="zv-wrap">
+            <div class="zv-centered">
+              
+            </div>
+            
+            </div></section><section id="sec-11" class="zv-sec  " style="--sec-bg:rgb(250, 250, 249);--sec-fg:rgb(41, 37, 36);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PATIENT REVIEWS</div><h2 class="zv-h2">রোগীদের রিভিউ</h2><div class="zv-prose"><p>আপনার চিকিৎসা-অভিজ্ঞতা শেয়ার করুন। সব রিভিউ এই পেইজে প্রকাশ্যে দেখানো হয়।</p><p>এখনো কোনো রিভিউ নেই — প্রথম রিভিউটি আপনিই দিন।</p><p>নাম ও ছবি ঐচ্ছিক — শুধু স্টার আর লেখা দিলেই হবে।</p></div><div class="zv-grid-3"><article class="zv-card"><p>হাসপাতালের নার্সিং কেয়ার আর স্যারের রাউন্ড—দুটোই খুব ভালো লেগেছে। অপারেশনের আগে ঠিক কী হবে, কত দিন লাগবে, সব আগেই বলে দিয়েছিলেন এবং সেটাই হয়েছে। মিনিমালি ইনভেসিভ পদ্ধতিতে রিকভারি সত্যিই দ্রুত।</p></article><article class="zv-card"><p>স্বামীর হার্টের অপারেশনের সময় আমরা খুব দুশ্চিন্তায় ছিলাম। স্যার ও তাঁর টিম প্রতিটি ধাপ ফোনে-সামনে জানিয়েছেন। ছোট ছেদে অপারেশন হওয়ায় সেলাই নিয়ে ঝামেলা কম হয়েছে, এক মাসের মধ্যে উনি অফিসে ফিরেছেন।</p></article><article class="zv-card"><p>চেম্বারে সময় দেওয়ার ব্যাপারে স্যার খুবই আন্তরিক। অপ্রয়োজনীয় কোনো টেস্ট বা খরচ করাননি। আমার বাবার MICS অপারেশন সফল হয়েছে, ফলোআপেও প্রতিবার মনোযোগ দিয়ে দেখেছেন। ধন্যবাদ স্যার।</p></article><article class="zv-card"><p>৬৩ বছর বয়সে অপারেশনের কথা শুনে পরিবার ভয় পেয়ে গিয়েছিল। স্যার ধৈর্য নিয়ে সব প্রশ্নের উত্তর দিয়েছেন, রিপোর্ট দেখে বাস্তব কথা বলেছেন। অপারেশনের পর ব্যথা অনেক কম ছিল, দ্বিতীয় দিনেই উঠে হেঁটেছি। আল্লাহর কাছে দুআ করি স্যারের জন্য।</p></article><article class="zv-card"><p>আম্মার ভালভ অপারেশন নিয়ে অনেক ডাক্তার দেখিয়েছি, শেষে স্যারের কাছে আসি। অপারেশনের পর আম্মা যত দ্রুত সুস্থ হয়েছেন তা ভাবতেই পারিনি। দাগও খুব ছোট। পুরো টিমের ব্যবহার অসাধারণ ছিল।</p></article><article class="zv-card"><p>আমার বাইপাস সার্জারি স্যারের হাতেই হয়েছে। অপারেশনের আগে সব কিছু এত সহজভাবে বুঝিয়ে দিয়েছেন যে ভয়টাই কেটে গিয়েছিল। বুকের হাড় কাটতে হয়নি, চার দিনের মধ্যে হাসপাতাল থেকে বাসায় ফিরেছি। এখন স্বাভাবিক হাঁটাচলা করতে পারি।</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. Md. Rokonujjaman (Selim).</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Conventional Open Heart Surgery</h3>
-              <p>In most conventional cardiac operations the patient is put fully to sleep under general anaesthesia. A midline incision is made over the sternum and the sternum is divided to reach the heart. In adults this midline incision is usually about 20–25 centimetres long. Many intracardiac operations use a heart–lung machine (cardiopulmonary bypass / CPB). Not every cardiac operation needs it — for example, many off-pump CABG procedures are performed without it.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Larger Midline Incision</h3>
-              <p>Conventional median sternotomy typically requires a larger midline chest incision to access the heart directly.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Full Sternotomy</h3>
-              <p>The sternum (breastbone) is divided completely to allow direct surgical access to the heart.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>How Surgery Is Performed in MICS</h3>
-              <p>A defining feature of MICS is that in most selected procedures the sternum in the middle of the chest is not divided completely.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Femoral Cannulation</h3>
-              <p>In many MICS procedures the heart–lung machine is connected through the femoral artery and femoral vein in the groin (femoral cannulation).</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Possible Benefits</h3>
-              <p>A smaller incision, comparatively less surgical trauma, faster mobilisation, an earlier return to daily activities and a smaller scar.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Not Suitable for Every Patient</h3>
-              <p>The decision depends on the type of disease, coronary and valve anatomy, previous operations, lung and vascular condition, age and overall physical condition.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Safety Comes First</h3>
-              <p>The aim of MICS is not only a smaller incision — it is to ensure a safe and complete cardiac correction or repair. If required, the incision may be extended or converted to a conventional sternotomy for patient safety.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Ibrahim Cardiac Hospital &amp; Research Institute</h3>
-              <p>Department: Department of Cardiac Surgery Professor &amp; Senior Consultant Address: 122, Kazi Nazrul Islam Avenue, Shahbag, Dhaka-1000, Bangladesh</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Appointment</h3>
-              <p>Phone / WhatsApp: +880 1711-311200 Email: drselim74@gmail.com</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Online</h3>
-              <p>Website: profdrselim.com Facebook: @drselim74</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>আপনার রিভিউ দিন</h3>
-              <p>আপনার চিকিৎসা-অভিজ্ঞতা শেয়ার করুন। সব রিভিউ এই পেইজে প্রকাশ্যে দেখানো হয়। এখনো কোনো রিভিউ নেই — প্রথম রিভিউটি আপনিই দিন। নাম ও ছবি ঐচ্ছিক — শুধু স্টার আর লেখা দিলেই হবে।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Career &amp; Training Milestones</h3>
-              <p>Foundation in medical sciences, clinical care, and patient management. Advanced surgical training in cardiac and thoracic surgery. International fellowship in pediatric cardiac surgery. Advanced clinical training in pediatric cardiac surgery. Hands-on experience in adult and pediatric cardiac surgery. Performed Bangladesh&#x27;s first MICS VSD closure surgery and the highest number of MICS VSD closure surgeries in Bangladesh; postgraduate teaching, junior cardiac surgeon development, and research on MICS.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Professor Dr. Md. Rokonujjaman (Selim)</h3>
-              <p>MBBS, MS (CVTS), FCPS (CVS), MRCPS (Glasgow), FACS (USA) | Minimally Invasive Cardiac Surgeon</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>পরামর্শের সময় সঙ্গে আনুন</h3>
-              <p>Echocardiography report সঙ্গে আনুন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>কোরোনারি রিপোর্ট</h3>
-              <p>Coronary angiogram/CT (যদি থাকে) সঙ্গে আনুন।</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(250, 250, 249);--sec-fg:rgb(41, 37, 36);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>MBBS from Chittagong Medical College</h3><p>MBBS from Chittagong Medical College • and his • MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Cardiovascular Diseases (NICVD)</p></div><div class="zv-chamber-box"><h3>MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Ca</h3><p>MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Cardiovascular Diseases (NICVD) • . He is a Fellow of the Bangladesh College of Physicians and Surgeons (FCPS – CVS) and a Fellow of the American College of Surgeons (FACS, USA). • Special Interests:</p></div><div class="zv-chamber-box"><h3>Visiting Hours: 8:00 AM – 4:00 PM</h3><p>Visiting Hours: 8:00 AM – 4:00 PM • Ibrahim Cardiac Hospital &amp; Research Institute • Appointment: +880 1711-311200</p></div><div class="zv-chamber-box"><h3>National Institute of Cardiovascular Diseases (NICVD)</h3><p>National Institute of Cardiovascular Diseases (NICVD) • MBBS • Bachelor of Medicine &amp; Surgery</p></div><div class="zv-chamber-box"><h3>Chittagong Medical College</h3><p>Chittagong Medical College • MS • Cardiovascular &amp; Thoracic Surgery</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801711311200">&#128222; +8801711311200</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>MBBS from Chittagong Medical College</h3>
-              <p>MBBS from Chittagong Medical College • and his • MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Cardiovascular Diseases (NICVD)</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711311200">&#128222; +8801711311200</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Ca</h3>
-              <p>MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Cardiovascular Diseases (NICVD) • . He is a Fellow of the Bangladesh College of Physicians and Surgeons (FCPS – CVS) and a Fellow of the American College of Surgeons (FACS, USA). • Special Interests:</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711311200">&#128222; +8801711311200</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Visiting Hours: 8:00 AM – 4:00 PM</h3>
-              <p>Visiting Hours: 8:00 AM – 4:00 PM • Ibrahim Cardiac Hospital &amp; Research Institute • Appointment: +880 1711-311200</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711311200">&#128222; +8801711311200</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>National Institute of Cardiovascular Diseases (NICVD)</h3>
-              <p>National Institute of Cardiovascular Diseases (NICVD) • MBBS • Bachelor of Medicine &amp; Surgery</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711311200">&#128222; +8801711311200</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chittagong Medical College</h3>
-              <p>Chittagong Medical College • MS • Cardiovascular &amp; Thoracic Surgery</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711311200">&#128222; +8801711311200</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বার, ফোন অথবা অনলাইনে — যেকোনো মাধ্যমে সহজেই যোগাযোগ করুন।</h3>
-              <p>চেম্বার, ফোন অথবা অনলাইনে — যেকোনো মাধ্যমে সহজেই যোগাযোগ করুন। • Consultation Center • Visiting Hours: 8:00 AM – 4:00 PM</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711311200">&#128222; +8801711311200</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. Md. Rokonujjaman (Selim)&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. Md. Rokonujjaman (Selim)" data-wa="https://wa.me/8801711311200" data-phone="+8801711311200">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="MBBS from Chittagong Medical College">MBBS from Chittagong Medical College</option><option value="MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Ca">MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Ca</option><option value="Visiting Hours: 8:00 AM – 4:00 PM">Visiting Hours: 8:00 AM – 4:00 PM</option><option value="National Institute of Cardiovascular Diseases (NICVD)">National Institute of Cardiovascular Diseases (NICVD)</option><option value="Chittagong Medical College">Chittagong Medical College</option><option value="চেম্বার, ফোন অথবা অনলাইনে — যেকোনো মাধ্যমে সহজেই যোগাযোগ করুন।">চেম্বার, ফোন অথবা অনলাইনে — যেকোনো মাধ্যমে সহজেই যোগাযোগ করুন।</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="MBBS from Chittagong Medical College">MBBS from Chittagong Medical College</option><option value="MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Ca">MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Ca</option><option value="Visiting Hours: 8:00 AM – 4:00 PM">Visiting Hours: 8:00 AM – 4:00 PM</option><option value="National Institute of Cardiovascular Diseases (NICVD)">National Institute of Cardiovascular Diseases (NICVD)</option><option value="Chittagong Medical College">Chittagong Medical College</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801711311200">&#128222; +8801711311200</a><a class="phone-chip" href="mailto:drselim74@gmail.com">&#9993; drselim74@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Need Expert Cardiac Surgery Consultation?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Schedule your consultation with Professor Dr. Md. Rokonujjaman (Selim) today. Cardiac Surgeon | Minimally Invasive Cardiac Surgeon Department of Cardiac Surgery, Ibrahim Cardiac Hospital &amp; Research Institute, Dhaka. Bangladesh&#x27;s first MICS VSD closure surgeon, with the highest MICS VSD closure volume in Bangladesh. Safety first — patient-centered, evidence-based cardiac surgical care.</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Together on a Single Platform</h3><p>MBBS • MS (CVTS) • FCPS (CVS) • MRCPS (Glasgow) • FACS (USA)</p><p>Cardiac, Vascular &amp; Thoracic Surgeon</p><p>Elegance &amp; Beauty in Cardiac Surgery</p><p>Minimally Invasive Cardiac Surgery — The Next Generation of Cardiac Surgery</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Professor &amp; Senior Consultant, MICS Cardiac Surgeon</h3><p>Professor Dr. Md. Rokonujjaman (Selim) is a Cardiac Surgeon and Minimally Invasive Cardiac Surgeon (MICS) in the Department of Cardiac Surgery, Ibrahim Cardiac Hospital &amp; Research Institute. He performed Bangladesh&#x27;s first MICS VSD (Ventricular Septal Defect) closure surgery and has performed the highest number of MICS VSD closure surgeries in the country.</p><p>He completed his MBBS from Chittagong Medical College and his MS in Cardiovascular &amp; Thoracic Surgery (CVTS) from the National Institute of Cardiovascular Diseases (NICVD) . He is a Fellow of the Bangladesh College of Physicians and Surgeons (FCPS – CVS) and a Fellow of the American College of Surgeons (FACS, USA).</p><p>Special Interests: Minimally Invasive Cardiac Surgery (MICS) • Coronary Artery Surgery • Valve Repair &amp; Replacement • Congenital Cardiac Surgery • Adult &amp; Pediatric Cardiac Surgery. He was trained internationally at Fortis Escorts Hospital (New Delhi), Seoul National University Hospital (South Korea) and the National Heart Institute, IJN (Kuala Lumpur, Malaysia).</p><p>He was born and raised in Gazipur Cantonment. He completed his SSC from Gazipur Cantonment Board High School in 1989 and his HSC from Notre Dame College, Dhaka, in 1991. His ancestors were originally from Sirajganj District, Bangladesh.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">ভিডিও গ্যালারি</h3><p>এখনো কোনো ভিডিও যুক্ত করা হয়নি।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">রোগী গ্যালারি</h3><p>এখনো কোনো রোগীর তথ্য যুক্ত করা হয়নি।</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. Md. Rokonujjaman (Selim)</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Cardiac Surgery (কার্ডিয়াক সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801711311200</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. Md. Rokonujjaman (Selim)</h3>
+          <div style="font-size:14px;color:#94a3b8;">Cardiac Surgery (কার্ডিয়াক সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801711311200</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://facebook.com/drselim74" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.youtube.com/@prof.drselim" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://profdrselim.com" target="_blank" rel="noopener">Original Site (profdrselim.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://profdrselim.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (profdrselim.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. Md. Rokonujjaman (Selim). Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801711311200">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801711311200" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

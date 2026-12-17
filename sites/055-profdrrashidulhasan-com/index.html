@@ -7,375 +7,181 @@
   <meta name="description" content="Official website of Professor Dr. Md. Rashidul Hasan, Dermatologist, Skin &amp; Venereal Disease Specialist in Dhaka, Bangladesh.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0047e5;
-      --accent-dark: #0033ab;
-      --accent-soft: #eef4ff;
-      --accent-rgb: 0, 71, 229;
+      --site-bg: #ffffff;
+      --site-fg: rgb(107, 99, 117);
+      --site-hdr-bg: rgba(255, 255, 255, 0.92);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(99, 102, 241);
+      --site-accent-fg: #ffffff;
+      --site-radius: 50px;
+      --site-card-radius: 16px;
+      --site-font-body: "Hind Siliguri", system-ui, "Segoe UI", Roboto, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Hind Siliguri", system-ui, "Segoe UI", Roboto, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #055 &bull; Source: profdrrashidulhasan.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#055 &bull; Original Design Preserved &amp; Upgraded from profdrrashidulhasan.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://profdrrashidulhasan.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://profdrrashidulhasan.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.H</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. Md. Rashidul Hasan</div>
-          <div class="brand-spec">Dermatology &amp; Venereology &bull; চর্মরোগ</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/055-profdrrashidulhasan-com/m_6cf0eac5a7.png" alt="Prof. Dr. Md. Rashidul Hasan" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.H</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. Md. Rashidul Hasan</div>
+          <div class="zv-brand-spec">Dermatology &amp; Venereology &bull; চর্মরোগ</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        <a href="#reviews">Reviews</a>
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">HOME</a><a href="#sec-1">ABOUT</a><a href="#sec-7">BLOG</a><a href="#sec-2">LIVE TREATMENT</a><a href="#chambers">CONTACT US</a><a href="#chambers">BOOK ONLINE APPOINTMENT</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:01794247899">Call 01794247899</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:01794247899">01794247899</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">চর্মরোগ &bull; Dermatology &amp; Venereology</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. Md. Rashidul Hasan</p>
-          <h1 class="hero-title">Prof. Dr. Md. Rashidul Hasan</h1>
-          <p class="hero-designation">Professor Dr. Md. Rashidul Hasan - Skin &amp; Allergy Specialist</p>
-          <div class="degree-tags"><span class="degree-tag">Professor Dr. Md. Rashidul Hasan - Skin &amp; Allergy Specialist</span><span class="degree-tag">Professor Dr. Md. Rashidul Hasan - Dermatologist</span><span class="degree-tag">MBBS, (DMC), DDV (DU), FCPS (SKIN &amp; VD)</span><span class="degree-tag">Md Nazmul Hasan</span></div>
-          <p class="hero-sub">Official website of Professor Dr. Md. Rashidul Hasan, Dermatologist, Skin &amp; Venereal Disease Specialist in Dhaka, Bangladesh.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:01794247899">&#128222; Call Serial: 01794247899</a><a class="btn btn-whatsapp" href="https://wa.me/8801794247899?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Dermatology &amp; Venereology (চর্মরোগ)</span><span><strong>Primary Chamber:</strong> Ibn Sina Diagnostic &amp; Consultation Center (Badda)</span><span><strong>Email:</strong> admin@profdrrashidulhasan.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/055-profdrrashidulhasan-com/portrait.png" alt="Prof. Dr. Md. Rashidul Hasan" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.H</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. Md. Rashidul Hasan</div>
-              <div class="portrait-caption-sub">Dermatology &amp; Venereology</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(245, 245, 245);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">চর্মরোগ • Dermatology &amp; Venereology</div><h1 class="zv-h1">Prof. Dr. Md. Rashidul Hasan</h1><div class="zv-degrees"><span class="zv-degree-pill">Professor Dr. Md. Rashidul Hasan - Skin &amp; Allergy Specialist</span><span class="zv-degree-pill">Professor Dr. Md. Rashidul Hasan - Dermatologist</span><span class="zv-degree-pill">MBBS, (DMC), DDV (DU), FCPS (SKIN &amp; VD)</span><span class="zv-degree-pill">Md Nazmul Hasan</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01794247899">&#128222; 01794247899</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801794247899?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/055-profdrrashidulhasan-com/m_b67cecb828.png" alt="Slide 1" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. Md. Rashidul Hasan</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Higher Training in (UK, Netherland, Italy, Singapore, China, Turkiye, Egypt, Australia, Malaysia, Thailand, India, UAE, SOUTH Korea and Morocco)</p><p>He is a distinguished dermatologist with extensive experience in diagnosing and treating diseases related to the skin, hair, nails, allergies, and sexually transmitted infections. He completed his MBBS from Dhaka Medical College, DDV from Dhaka University, and FCPS from BCPS.</p><p>His main forte is his approach to patient care - he seeks out the root cause and initiates customized treatments from there, outwards. He excels in the realms of clinical dermatology, trichology, aesthetic medicine, dermatosurgery, injectables, and lasers.</p><p>Acne, Eczema, Psoriasis, Vitiligo, Fungal Infections, and general dermatology.</p><p>Hair Loss, Pattern Baldness, Alopecia, Dandruff, and Hair Transplant Consultation.</p><p>Laser Treatment, Chemical Peeling, Botox &amp; Filler, Microneedling, PRP Therapy.</p><p>Explore the transformative results of our advanced dermatological treatments. Real patients, real progress.</p><p>Listen to what patients have to say about their experience with his dermatological treatments. Patient health and happiness are his priority.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/055-profdrrashidulhasan-com/gallery_1.png" alt="Prof. Dr. Md. Rashidul Hasan clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/055-profdrrashidulhasan-com/gallery_2.png" alt="Prof. Dr. Md. Rashidul Hasan clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/055-profdrrashidulhasan-com/gallery_3.png" alt="Prof. Dr. Md. Rashidul Hasan clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Professor Dr. Md. Rashidul Hasan - Skin &amp; Allergy Specialist</span></li><li><span class="edu-bullet"></span><span>Professor Dr. Md. Rashidul Hasan - Dermatologist</span></li><li><span class="edu-bullet"></span><span>MBBS, (DMC), DDV (DU), FCPS (SKIN &amp; VD)</span></li><li><span class="edu-bullet"></span><span>Md Nazmul Hasan</span></li><li><span class="edu-bullet"></span><span>MD Muksidul Haque</span></li><li><span class="edu-bullet"></span><span>MD Mojnu</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/055-profdrrashidulhasan-com/m_aea3da74dd.png" alt="Slide 2" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/055-profdrrashidulhasan-com/m_1d90ab5aeb.png" alt="Slide 3" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:#ffffff;--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">0+</h2>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>YEARS EXPERIENCE</p></article></div>
+            </div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">Certified Dermatologist</div><h2 class="zv-h2">Professor Dr. Md. Rashidul Hasan - Dermatologist</h2><div class="zv-prose"><p>Higher Training in (UK, Netherland, Italy, Singapore, China, Turkiye, Egypt, Australia, Malaysia, Thailand, India, UAE, SOUTH Korea and Morocco)</p><p>He is a distinguished dermatologist with extensive experience in diagnosing and treating diseases related to the skin, hair, nails, allergies, and sexually transmitted infections. He completed his MBBS from Dhaka Medical College, DDV from Dhaka University, and FCPS from BCPS.</p><p>His main forte is his approach to patient care - he seeks out the root cause and initiates customized treatments from there, outwards. He excels in the realms of clinical dermatology, trichology, aesthetic medicine, dermatosurgery, injectables, and lasers.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read Full Bio</a><a class="zv-btn zv-btn-outline" href="#chambers">Book Online Appointment</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/055-profdrrashidulhasan-com/m_67d4d891af.png" alt="Dr. Rashidul Hasan" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CLINICAL EXPERTISE</div><h2 class="zv-h2">Conditions Treated &amp; Managed Daily</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View All Procedures</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Skin Diseases</h3><p>Acne, Eczema, Psoriasis, Vitiligo, Fungal Infections, and general dermatology.</p></article><article class="zv-card"><h3>Hair &amp; Scalp Disorders</h3><p>Hair Loss, Pattern Baldness, Alopecia, Dandruff, and Hair Transplant Consultation.</p></article><article class="zv-card"><h3>Aesthetic Dermatology</h3><p>Laser Treatment, Chemical Peeling, Botox &amp; Filler, Microneedling, PRP Therapy.</p></article><article class="zv-card"><h3>STD &amp; Venereal Diseases</h3><p>Confidential and expert treatment for various sexual and venereal diseases.</p></article><article class="zv-card"><h3>Dermatosurgery</h3><p>Scar Surgery, Vitiligo Surgery, Cryosurgery, Nail Surgery, and Keloid Surgery.</p></article><article class="zv-card"><h3>Nail &amp; Allergy</h3><p>Treatment for Nail Diseases, Skin Allergies, and related immunological conditions.</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(248, 250, 252);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">RESULTS</div><h2 class="zv-h2">Before &amp; After Gallery</h2><div class="zv-prose"><p>Explore the transformative results of our advanced dermatological treatments. Real patients, real progress.</p></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/055-profdrrashidulhasan-com/m_f0173782ce.png" alt="Before" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/055-profdrrashidulhasan-com/m_e1aef7bf5a.png" alt="After" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/055-profdrrashidulhasan-com/m_dc2ff7dd09.png" alt="Before" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/055-profdrrashidulhasan-com/m_418835a8eb.png" alt="After" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(250, 252, 255);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PATIENT STORIES</div><h2 class="zv-h2">What Patients Say</h2><div class="zv-prose"><p>Listen to what patients have to say about their experience with his dermatological treatments. Patient health and happiness are his priority.</p><p>&quot;স্যার অনেক ভাল ডক্টর ।উনার চিকিৎসা অনেক ভাল ।ধন্যবাদ স্যারকে ।&quot;</p><p>&quot;ধন্যবাদ স্যারকে আপনার সোরিয়াসিস রোগী এখন পুরো পুরি সুস্থ আছে।&quot;</p><p>&quot;স্যারের মত ডাক্তার এই দেশে প্রচুর দরকার,,,&quot;</p><p>&quot;স্যার আপনি একজন মানবীয় ডাক্তার। আল্লাহ আপনাকে নেক হায়াত দান করুক&quot;</p><p>&quot;চমৎকার চিকিৎসা 🔥&quot;</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Review on Facebook</a><a class="zv-btn zv-btn-outline" href="#chambers">Review on Google</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Raihan Amin</h3><p>PATIENT</p></article><article class="zv-card"><h3>Maksud Bhuiyan</h3><p>PATIENT</p></article><article class="zv-card"><h3>Tomal Moulik</h3><p>PATIENT</p></article><article class="zv-card"><h3>S. M. Shibly Noman</h3><p>PATIENT</p></article><article class="zv-card"><h3>Md Nazmul Hasan</h3><p>PATIENT</p></article><article class="zv-card"><h3>Michael Leon</h3><p>PATIENT</p></article><article class="zv-card"><h3>Enamul Haque</h3><p>PATIENT</p></article><article class="zv-card"><h3>Alvi Rahman</h3><p>PATIENT</p></article><article class="zv-card"><h3>MD Muksidul Haque</h3><p>PATIENT</p></article><article class="zv-card"><h3>Hafijul Islam</h3><p>PATIENT</p></article><article class="zv-card"><h3>MD Mojnu</h3><p>PATIENT</p></article><article class="zv-card"><h3>Nazmol Hoque</h3><p>PATIENT</p></article></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(248, 250, 252);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-eyebrow">DERMATOLOGY INSIGHTS</div><h2 class="zv-h2">Expert Advice &amp; Skincare Tips</h2><div class="zv-prose"><p>Watch informative videos to learn more about common skin conditions, modern treatments, and how to maintain healthy, glowing skin.</p><p>Follow for more updates and videos</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Facebook Page</a><a class="zv-btn zv-btn-outline" href="#chambers">YouTube Channel</a></div><div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/055-profdrrashidulhasan-com/m_264bb8d722.jpg" alt="Clinic Virtual Tour - Part 1" loading="lazy" onerror="this.remove()"><h3>Clinic Virtual Tour - Part 1</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/055-profdrrashidulhasan-com/m_27ac05f2de.jpg" alt="Clinic Virtual Tour - Part 2" loading="lazy" onerror="this.remove()"><h3>Clinic Virtual Tour - Part 2</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/055-profdrrashidulhasan-com/m_0e7de4cb1c.jpg" alt="Advanced Dermatological Care" loading="lazy" onerror="this.remove()"><h3>Advanced Dermatological Care</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/055-profdrrashidulhasan-com/m_a5e0c8b963.jpg" alt="Laser Treatment Setup" loading="lazy" onerror="this.remove()"><h3>Laser Treatment Setup</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/055-profdrrashidulhasan-com/m_0b1c9b2f8c.jpg" alt="Skin &amp; Hair Clinic Overview" loading="lazy" onerror="this.remove()"><h3>Skin &amp; Hair Clinic Overview</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/055-profdrrashidulhasan-com/m_7c987605b4.jpg" alt="Specialized Skincare" loading="lazy" onerror="this.remove()"><h3>Specialized Skincare</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/055-profdrrashidulhasan-com/m_64c0f8e14c.jpg" alt="Expert Consultation Room" loading="lazy" onerror="this.remove()"><h3>Expert Consultation Room</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/055-profdrrashidulhasan-com/m_cfd4c4a435.jpg" alt="Premium Patient Experience" loading="lazy" onerror="this.remove()"><h3>Premium Patient Experience</h3></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/055-profdrrashidulhasan-com/m_27ac05f2de.jpg" alt="Clinic Virtual Tour - Part 2" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/055-profdrrashidulhasan-com/m_0e7de4cb1c.jpg" alt="Advanced Dermatological Care" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/055-profdrrashidulhasan-com/m_a5e0c8b963.jpg" alt="Laser Treatment Setup" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-eyebrow">OUR LATEST ARTICLES</div><h2 class="zv-h2">Skin Health &amp; Dermatology Blog</h2><div class="zv-prose"><p>ত্বকের ক্যান্সারের প্রধান ধরন, লক্ষণ এবং প্রতিরোধের উপায় সম্পর্কে বিস্তারিত জানুন। শুরুতে শনাক্ত করা গেলে এটি নিরাময়যোগ্য।</p><p>গরমে ত্বক সতেজ ও গ্লোয়িং রাখা সম্ভব। প্রতিদিনের রূপচর্চায় কিছু সহজ টিপস মেনে চললে ব্রণ ও কালচে দাগ থেকে মুক্তি পাবেন।</p><p>ত্বকের ওপর ছোট ছোট মাংসপিণ্ড ঝুলে থাকতে দেখেছেন নিশ্চয়ই? স্কিন ট্যাগ সম্পর্কে বিস্তারিত তথ্য এবং এর চিকিৎসার উপায় জানুন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">READ MORE</a><a class="zv-btn zv-btn-outline" href="#chambers">READ MORE</a></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <h2 class="zv-h2">Frequently Asked Questions</h2><div class="zv-prose"><p>Find answers to some of the most common questions about our dermatological treatments and clinic policies.</p></div><div class="zv-grid-3"><article class="zv-card"><p>How do I book an appointment? You can book an appointment by calling the numbers provided on the Contact page, or by visiting Farazy Hospital or Ibn Sina Diagnostic center during the respective visiting hours.</p></article><article class="zv-card"><p>Do you offer laser hair removal? Yes, we offer advanced laser hair removal treatments using state-of-the-art technology to ensure safe, effective, and long-lasting results for all skin types.</p></article><article class="zv-card"><p>What should I bring to my first consultation? Please bring any previous medical records, prescriptions, and a list of skincare products you are currently using. This helps in accurately diagnosing and planning your treatment.</p></article><article class="zv-card"><p>Are your treatments safe for sensitive skin? Absolutely. All treatments are highly customized based on your specific skin type and condition. A thorough assessment is done prior to recommending any procedure.</p></article><article class="zv-card"><p>How long does acne scar treatment take to show results? Improvement is usually noticed after 2-3 sessions, depending on the severity of the scars and the specific treatment method used (e.g., Laser, Microneedling, PRP).</p></article></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(248, 250, 252);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-eyebrow">VISIT CHAMBERS</div><h2 class="zv-h2">Chamber Details</h2><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01794247899">01794247899</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Ibn Sina Diagnostic &amp; Consultation Center (Badda)</h3><p>CHAMBER 01</p></article><article class="zv-card"><h3>Farazy Hospital Ltd. (Rampura)</h3><p>CHAMBER 02</p></article><article class="zv-card"><h3>Aurora Skin &amp; Aesthetics (Panthapath)</h3><p>CHAMBER 03</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. Md. Rashidul Hasan.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Skin Diseases</h3>
-              <p>Acne, Eczema, Psoriasis, Vitiligo, Fungal Infections, and general dermatology.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Hair &amp; Scalp Disorders</h3>
-              <p>Hair Loss, Pattern Baldness, Alopecia, Dandruff, and Hair Transplant Consultation.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Aesthetic Dermatology</h3>
-              <p>Laser Treatment, Chemical Peeling, Botox &amp; Filler, Microneedling, PRP Therapy.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>STD &amp; Venereal Diseases</h3>
-              <p>Confidential and expert treatment for various sexual and venereal diseases.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Dermatosurgery</h3>
-              <p>Scar Surgery, Vitiligo Surgery, Cryosurgery, Nail Surgery, and Keloid Surgery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Nail &amp; Allergy</h3>
-              <p>Treatment for Nail Diseases, Skin Allergies, and related immunological conditions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Muzzammil Hoque</h3>
-              <p>&quot; চমৎকার চিকিৎসা 🔥 &quot;</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>ত্বকের ক্যান্সার: বিস্তারিত তথ্য, লক্ষণ, কারণ ও প্রতিরোধ</h3>
-              <p>ত্বকের ক্যান্সারের প্রধান ধরন, লক্ষণ এবং প্রতিরোধের উপায় সম্পর্কে বিস্তারিত জানুন। শুরুতে শনাক্ত করা গেলে এটি নিরাময়যোগ্য।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>গরমে ত্বকের যত্ন: ফ্রেশ, উজ্জ্বল আর ব্রণমুক্ত থাকার সহজ টিপস!</h3>
-              <p>গরমে ত্বক সতেজ ও গ্লোয়িং রাখা সম্ভব। প্রতিদিনের রূপচর্চায় কিছু সহজ টিপস মেনে চললে ব্রণ ও কালচে দাগ থেকে মুক্তি পাবেন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>স্কিন ট্যাগ (Skin Tag): কী, কেন হয় এবং এর চিকিৎসা</h3>
-              <p>ত্বকের ওপর ছোট ছোট মাংসপিণ্ড ঝুলে থাকতে দেখেছেন নিশ্চয়ই? স্কিন ট্যাগ সম্পর্কে বিস্তারিত তথ্য এবং এর চিকিৎসার উপায় জানুন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Quick Links</h3>
-              <p>Live Treatment Contact Us</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Resources</h3>
-              <p>Terms &amp; Condition Patient Guidelines</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Education</h3>
-              <p>MBBS Dhaka Medical College (DMC) DDV (Diploma in Dermatology &amp; Venereology) University of Dhaka FCPS (Dermatology &amp; Venereology) Bangladesh College of Physicians and Surgeons (BCPS)</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>International Professional Training</h3>
-              <p>Advanced clinical training in Dermatology from recognized medical institutions globally:</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Fellowship Training Institutes</h3>
-              <p>Dhaka Medical College Hospital, Dhaka, Bangladesh Saheed Suhrawardy Medical College Hospital, Dhaka, Bangladesh Bangabandhu Sheikh Mujib Medical University, Dhaka, Bangladesh Ramatibodi Hospital, Mahidol University, Bangkok, Thailand Chennai Skin Foundation &amp; Yesudian Research Institute, Chennai, India Institute of LASER &amp; Aesthetic Medicine (ILAMED) Mumbai, India Post Graduate Institute Medical &amp; Research (PGIMER), Chandigarh, India National Skin Center, Mandalay, Singapore SP Derma Center, Madurai, India</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Professional Memberships</h3>
-              <p>European Academy of Dermatology &amp; Venereology (EADV) American Academy of Dermatology (AAD) South Asian Society for Sexual Medicine (SASSM) Hair Research Society of India Bangladesh Dermatological Society (BDS) Society of Dermatologic Surgeons of Bangladesh (SDSB) Bangladesh Academy Of Dermatology (BAD)</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:#ffffff;--sec-fg:rgb(107, 99, 117);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Ibn Sina Diagnostic &amp; Consultation Center (Badda)</h3><p>Cha-72/1, Progoti Soroni, North Badda, Dhaka-1212 09610-009614</p></div><div class="zv-chamber-box"><h3>Farazy Hospital Ltd. (Rampura)</h3><p>Block-E, House#15-19, Banasree Main Rd, Rampura, Dhaka-1219 01766-111137, 09606-990000</p></div><div class="zv-chamber-box"><h3>Aurora Skin &amp; Aesthetics (Panthapath)</h3><p>29/3, Ena Shakur Tower (Level-05), West Panthapath, Dhaka-1205 (Adjacent to Square Hospital, Above Dutch Bangla Bank) Hotline: +880 9613002211, Mobile: 01743-266515</p></div><div class="zv-chamber-box"><h3>Experience</h3><p>Professor &amp; Head, Department of Dermatology US-Bangla Medical College &amp; Hospital, Dhaka (Present) Consultant Dermatologist Farazy Hospital, Rampura (Present) Consultant Dermatologist Ibn Sina Diagnostic &amp; Consultation Center, Badda (Present) Consultant Dermatologist Aurora Skin &amp; Aesthetics, Panthapath (Present)</p></div><div class="zv-chamber-box"><h3>Chamber Details</h3><p>Terms &amp; Condition</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01794247899">&#128222; 01794247899</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09610009614">&#128222; 09610-009614</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09606990000">&#128222; 09606-990000</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Ibn Sina Diagnostic &amp; Consultation Center (Badda)</h3>
-              <p>Cha-72/1, Progoti Soroni, North Badda, Dhaka-1212 09610-009614</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01794247899">&#128222; 01794247899</a><a class="btn btn-outline btn-sm" href="tel:09610009614">&#128222; 09610-009614</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Farazy Hospital Ltd. (Rampura)</h3>
-              <p>Block-E, House#15-19, Banasree Main Rd, Rampura, Dhaka-1219 01766-111137, 09606-990000</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01794247899">&#128222; 01794247899</a><a class="btn btn-outline btn-sm" href="tel:09610009614">&#128222; 09610-009614</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Aurora Skin &amp; Aesthetics (Panthapath)</h3>
-              <p>29/3, Ena Shakur Tower (Level-05), West Panthapath, Dhaka-1205 (Adjacent to Square Hospital, Above Dutch Bangla Bank) Hotline: +880 9613002211, Mobile: 01743-266515</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01794247899">&#128222; 01794247899</a><a class="btn btn-outline btn-sm" href="tel:09610009614">&#128222; 09610-009614</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Experience</h3>
-              <p>Professor &amp; Head, Department of Dermatology US-Bangla Medical College &amp; Hospital, Dhaka (Present) Consultant Dermatologist Farazy Hospital, Rampura (Present) Consultant Dermatologist Ibn Sina Diagnostic &amp; Consultation Center, Badda (Present) Consultant Dermatologist Aurora Skin &amp; Aesthetics, Panthapath (Present)</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01794247899">&#128222; 01794247899</a><a class="btn btn-outline btn-sm" href="tel:09610009614">&#128222; 09610-009614</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber Details</h3>
-              <p>Terms &amp; Condition</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01794247899">&#128222; 01794247899</a><a class="btn btn-outline btn-sm" href="tel:09610009614">&#128222; 09610-009614</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber Details</h3>
-              <p>Patient Guidelines</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01794247899">&#128222; 01794247899</a><a class="btn btn-outline btn-sm" href="tel:09610009614">&#128222; 09610-009614</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. Md. Rashidul Hasan&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. Md. Rashidul Hasan" data-wa="https://wa.me/8801794247899?text=Assalamu Alaikum, I would like to book an appointment." data-phone="01794247899">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Ibn Sina Diagnostic &amp; Consultation Center (Badda)">Ibn Sina Diagnostic &amp; Consultation Center (Badda)</option><option value="Farazy Hospital Ltd. (Rampura)">Farazy Hospital Ltd. (Rampura)</option><option value="Aurora Skin &amp; Aesthetics (Panthapath)">Aurora Skin &amp; Aesthetics (Panthapath)</option><option value="Experience">Experience</option><option value="Chamber Details">Chamber Details</option><option value="Chamber Details">Chamber Details</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Ibn Sina Diagnostic &amp; Consultation Center (Badda)">Ibn Sina Diagnostic &amp; Consultation Center (Badda)</option><option value="Farazy Hospital Ltd. (Rampura)">Farazy Hospital Ltd. (Rampura)</option><option value="Aurora Skin &amp; Aesthetics (Panthapath)">Aurora Skin &amp; Aesthetics (Panthapath)</option><option value="Experience">Experience</option><option value="Chamber Details">Chamber Details</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:01794247899">&#128222; 01794247899</a><a class="phone-chip" href="tel:09610009614">&#128222; 09610-009614</a><a class="phone-chip" href="tel:09606990000">&#128222; 09606-990000</a><a class="phone-chip" href="mailto:admin@profdrrashidulhasan.com">&#9993; admin@profdrrashidulhasan.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-        <section class="section" id="reviews">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Patient Feedback</span>
-              <h2 class="section-title">What Patients Say</h2>
-            </div>
-            <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;&quot; One of the best Dermatologist I have ever seen in my life.He has well behave &amp; sharp eyes on any critical disease. &quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Raihan Amin</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;&quot; যথেষ্ট গুণী একজন মানুষ যেমন তার কথাবার্তা বা আচরণ তেমন তাঁর চিকিৎসার হাত। একজন রোগী তাঁর সাথে কথা বললে অর্ধেক রোগ তখনই ভালো হয়ে যা... &quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Maksud Bhuiyan</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;&quot; Dr. Rashidul Sir is one of best doctors I&#x27;ve come across in my life. He&#x27;s not only good with his treatments but also a very honest... &quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Tomal Moulik</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;&quot; Sir is the Best. As a person and as a Doctor. Very few people in the world are like Sir. ❤ &quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; S. M. Shibly Noman</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;&quot; very polite person and best doctor &quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Md Nazmul Hasan</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;&quot; Sir,Assalamualikum. Thank u so much like an uncommon post. I&#x27;m saying so uncommon bcz we usually think Acne may not occur on chest... &quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Michael Leon</div>
-        </article></div>
-          </div>
-        </section>
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">0 +</h3><p>Best Dermatologist in Dhaka</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Professor Dr. Md. Rashidul Hasan - Dermatologist</h3><p>MBBS, (DMC), DDV (DU), FCPS (SKIN &amp; VD)</p><p>Skin &amp; Venereal Disease Specialist Professor &amp; Head of the department US Bangla Medical College Hospital</p><p>Higher Training in (UK, Netherland, Italy, Singapore, China, Turkiye, Egypt, Australia, Malaysia, Thailand, India, UAE, SOUTH Korea and Morocco)</p><p>He is a distinguished dermatologist with extensive experience in diagnosing and treating diseases related to the skin, hair, nails, allergies, and sexually transmitted infections. He completed his MBBS from Dhaka Medical College, DDV from Dhaka University, and FCPS from BCPS.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Before &amp; After Gallery</h3><p>Explore the transformative results of our advanced dermatological treatments. Real patients, real progress.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">What Patients Say</h3><p>Listen to what patients have to say about their experience with his dermatological treatments. Patient health and happiness are his priority.</p><p>&quot; One of the best Dermatologist I have ever seen in my life.He has well behave &amp; sharp eyes on any critical disease. &quot;</p><p>&quot; যথেষ্ট গুণী একজন মানুষ যেমন তার কথাবার্তা বা আচরণ তেমন তাঁর চিকিৎসার হাত। একজন রোগী তাঁর সাথে কথা বললে অর্ধেক রোগ তখনই ভালো হয়ে যা... &quot;</p><p>&quot; Dr. Rashidul Sir is one of best doctors I&#x27;ve come across in my life. He&#x27;s not only good with his treatments but also a very honest... &quot;</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. Md. Rashidul Hasan</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Dermatology &amp; Venereology (চর্মরোগ)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 01794247899 / 09610-009614</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. Md. Rashidul Hasan</h3>
+          <div style="font-size:14px;color:#94a3b8;">Dermatology &amp; Venereology (চর্মরোগ)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 01794247899 / 09610-009614</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/Dr.Md.RashidulHasan/reviews" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.youtube.com/@drmdrashidulhasan-skinspec6519" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://profdrrashidulhasan.com" target="_blank" rel="noopener">Original Site (profdrrashidulhasan.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://profdrrashidulhasan.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (profdrrashidulhasan.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. Md. Rashidul Hasan. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:01794247899">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801794247899?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

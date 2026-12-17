@@ -7,342 +7,175 @@
   <meta name="description" content="ঢাকা মেডিকেল কলেজের নিউরোসার্জারির অধ্যাপক। ব্রেইন, স্পাইন ও স্ট্রোকের অস্ত্রোপচার ও এন্ডোভাসকুলার চিকিৎসা। উত্তরা ও ধানমন্ডি চেম্বার। সিরিয়াল: ০১৮৪৪-১৭৭৫৭১">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #3730a3;
-      --accent-dark: #312e81;
-      --accent-soft: #eef2ff;
-      --accent-rgb: 55, 48, 163;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(0, 0, 0);
+      --site-hdr-bg: rgba(255, 255, 255, 0.98);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(36, 118, 184);
+      --site-accent-fg: #ffffff;
+      --site-radius: 12px;
+      --site-card-radius: 16px;
+      --site-font-body: "Times New Roman", 'Hind Siliguri', sans-serif;
+      --site-font-head: "Noto Sans Bengali", "Hind Siliguri", sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #041 &bull; Source: doctorshafiqulislam.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#041 &bull; Original Design Preserved &amp; Upgraded from doctorshafiqulislam.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://doctorshafiqulislam.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://doctorshafiqulislam.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.I</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. Md. Shafiqul Islam</div>
-          <div class="brand-spec">Neurosurgery &bull; নিউরোসার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/041-doctorshafiqulislam-com/m_b9c6e21c79.webp" alt="Prof. Dr. Md. Shafiqul Islam" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.I</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. Md. Shafiqul Islam</div>
+          <div class="zv-brand-spec">Neurosurgery &bull; নিউরোসার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">হোম</a><a href="#chambers">বায়ো</a><a href="#chambers">সার্ভিস</a><a href="#chambers">ইমেজ</a><a href="#chambers">ভিডিও</a><a href="#chambers">ব্লগ</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801844177571">Call +8801844177571</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801844177571">+8801844177571</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">নিউরোসার্জারি &bull; Neurosurgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. Md. Shafiqul Islam</p>
-          <h1 class="hero-title">প্রফেসর ডাঃ মোঃ শফিকুল ইসলাম</h1>
-          <p class="hero-designation">প্রফেসর ডাঃ মোঃ শফিকুল ইসলাম — নিউরো সার্জন, ঢাকা</p>
-          
-          <p class="hero-sub">ঢাকা মেডিকেল কলেজের নিউরোসার্জারির অধ্যাপক। ব্রেইন, স্পাইন ও স্ট্রোকের অস্ত্রোপচার ও এন্ডোভাসকুলার চিকিৎসা। উত্তরা ও ধানমন্ডি চেম্বার। সিরিয়াল: ০১৮৪৪-১৭৭৫৭১</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801844177571">&#128222; Call Serial: +8801844177571</a><a class="btn btn-whatsapp" href="https://wa.me/8801844177571?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Neurosurgery (নিউরোসার্জারি)</span><span><strong>Primary Chamber:</strong> স্ট্রোক: লক্ষণ চিনুন, দ্রুত হাসপাতালে যান</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/041-doctorshafiqulislam-com/portrait.webp" alt="Prof. Dr. Md. Shafiqul Islam" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.I</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. Md. Shafiqul Islam</div>
-              <div class="portrait-caption-sub">Neurosurgery</div>
+    <section id="sec-0" class="zv-sec is-hero is-dark" style="--sec-bg:rgb(18, 52, 90);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">অধ্যাপক, নিউরোসার্জারি বিভাগ · ঢাকা মেডিকেল কলেজ</div><h1 class="zv-h1">প্রফেসর ডাঃ মোঃ শফিকুল ইসলাম</h1><div class="zv-prose"><p>মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুতন্ত্রের রোগের অস্ত্রোপচার এবং মস্তিষ্কের রক্তনালির রোগে আধুনিক এন্ডোভাসকুলার চিকিৎসা দিয়ে থাকেন। ঢাকা মেডিকেল কলেজে অধ্যাপনার পাশাপাশি উত্তরা ও ধানমন্ডিতে নিয়মিত রোগী দেখেন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801844177571">&#128222; +8801844177571</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801844177571?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/041-doctorshafiqulislam-com/m_b4770696eb.webp" alt="সেমিনারে বক্তব্য প্রদান করছেন প্রফেসর ডাঃ মোঃ শফিকুল ইসলাম" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. Md. Shafiqul Islam</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুর সুস্থতায়</p><p>মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুতন্ত্রের রোগের অস্ত্রোপচার এবং মস্তিষ্কের রক্তনালির রোগে আধুনিক এন্ডোভাসকুলার চিকিৎসা দিয়ে থাকেন। ঢাকা মেডিকেল কলেজে অধ্যাপনার পাশাপাশি উত্তরা ও ধানমন্ডিতে নিয়মিত রোগী দেখেন।</p><p>আজ বৃহস্পতিবার — ডাক্তার যেখানে রোগী দেখবেন</p><p>প্রফেসর ডাঃ মোঃ শফিকুল ইসলাম একজন নিউরো সার্জন ও নিউরো এন্ডোভাসকুলার সার্জন। তিনি বর্তমানে ঢাকা মেডিকেল কলেজের নিউরোসার্জারি বিভাগে অধ্যাপক হিসেবে কর্মরত।</p><p>তাঁর শিক্ষাগত যোগ্যতা এমবিবিএস, এমএস এবং জাপান থেকে অর্জিত পিএইচডি। মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুতন্ত্রের রোগের অস্ত্রোপচার এবং রক্তনালির ভেতর দিয়ে মস্তিষ্কের রক্তনালির রোগের চিকিৎসা (এন্ডোভাসকুলার চিকিৎসা) তাঁর কাজের প্রধান ক্ষেত্র।</p><p>মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুর বিভিন্ন রোগে অস্ত্রোপচারভিত্তিক চিকিৎসা এবং অস্ত্রোপচারের আগে-পরে পরামর্শ।</p><p>বড় কাটাছেঁড়া ছাড়াই রক্তনালির ভেতর দিয়ে ক্যাথেটারের সাহায্যে মস্তিষ্কের রক্তনালির রোগের চিকিৎসা।</p><p>সেমিনার, আলোচনা সভা ও পেশাগত অনুষ্ঠানের কিছু মুহূর্ত।</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/041-doctorshafiqulislam-com/gallery_1.webp" alt="Prof. Dr. Md. Shafiqul Islam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/041-doctorshafiqulislam-com/gallery_2.webp" alt="Prof. Dr. Md. Shafiqul Islam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/041-doctorshafiqulislam-com/gallery_3.webp" alt="Prof. Dr. Md. Shafiqul Islam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>এমএস (নিউরোসার্জারি)</span></li><li><span class="edu-bullet"></span><span>পিএইচডি — জাপান</span></li><li><span class="edu-bullet"></span><span>অধ্যাপক, নিউরোসার্জারি বিভাগ, ঢাকা মেডিকেল কলেজ</span></li><li><span class="edu-bullet"></span><span>নিউরো সার্জন ও নিউরো এন্ডোভাসকুলার সার্জন</span></li><li><span class="edu-bullet"></span><span>আন্তর্জাতিক জার্নালে প্রকাশিত ১১টি গবেষণা প্রবন্ধ (PubMed-এ তালিকাভুক্ত)</span></li><li><span class="edu-bullet"></span><span>Stroke, AJNR, Surgical Neurology সহ নিউরোসার্জারি ও নিউরোরেডিওলজির জার্নালে প্রকাশনা</span></li><li><span class="edu-bullet"></span><span>জাপানের হিরোসাকি ইউনিভার্সিটিতে পিএইচডি গবেষণা — সেরিব্রাল অ্যানিউরিজম, সাবঅ্যারাকনয়েড হেমোরেজ ও ভ্যাসোস্পাজম</span></li><li><span class="edu-bullet"></span><span>শিক্ষাগত যোগ্যতা, পেশাগত পদবি এবং গবেষণা ও প্রকাশনার তথ্য।</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(38, 52, 69);"><div class="zv-wrap">
+            <div class="zv-eyebrow">বায়ো</div><h2 class="zv-h2">ডাক্তারের পরিচিতি</h2><div class="zv-prose"><p>প্রফেসর ডাঃ মোঃ শফিকুল ইসলাম একজন নিউরো সার্জন ও নিউরো এন্ডোভাসকুলার সার্জন। তিনি বর্তমানে ঢাকা মেডিকেল কলেজের নিউরোসার্জারি বিভাগে অধ্যাপক হিসেবে কর্মরত।</p><p>তাঁর শিক্ষাগত যোগ্যতা এমবিবিএস, এমএস এবং জাপান থেকে অর্জিত পিএইচডি। মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুতন্ত্রের রোগের অস্ত্রোপচার এবং রক্তনালির ভেতর দিয়ে মস্তিষ্কের রক্তনালির রোগের চিকিৎসা (এন্ডোভাসকুলার চিকিৎসা) তাঁর কাজের প্রধান ক্ষেত্র।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">বায়ো পড়ুন</a></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(242, 246, 251);--sec-fg:rgb(38, 52, 69);"><div class="zv-wrap">
+            <div class="zv-eyebrow">সার্ভিস</div><h2 class="zv-h2">চিকিৎসাসেবা ও বিশেষ ক্ষেত্র</h2><div class="zv-prose"><p>মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুতন্ত্রের রোগের অস্ত্রোপচার এবং মস্তিষ্কের রক্তনালির রোগের বিশেষায়িত চিকিৎসা।</p><p>মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুর বিভিন্ন রোগে অস্ত্রোপচারভিত্তিক চিকিৎসা এবং অস্ত্রোপচারের আগে-পরে পরামর্শ।</p><p>বড় কাটাছেঁড়া ছাড়াই রক্তনালির ভেতর দিয়ে ক্যাথেটারের সাহায্যে মস্তিষ্কের রক্তনালির রোগের চিকিৎসা।</p><p>ব্রেইন টিউমার, মাথায় আঘাতজনিত রক্তক্ষরণ ও মস্তিষ্কের অন্যান্য জটিল সমস্যার অস্ত্রোপচার।</p><p>ডিস্ক প্রল্যাপ্স, স্নায়ুতে চাপ, মেরুদণ্ডের আঘাত ও টিউমারের মতো সমস্যার চিকিৎসা।</p><p>মস্তিষ্কে রক্তক্ষরণ, অ্যানিউরিজম ও রক্তনালির অস্বাভাবিকতা নির্ণয় এবং চিকিৎসা পরিকল্পনা।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">সব সার্ভিস</a></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(38, 52, 69);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">ইমেজ</div><h2 class="zv-h2">পেশাগত কার্যক্রম ও ছবি</h2><div class="zv-prose"><p>সেমিনার, আলোচনা সভা ও পেশাগত অনুষ্ঠানের কিছু মুহূর্ত।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">সব ছবি</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/041-doctorshafiqulislam-com/m_0b151e963a.webp" alt="সম্মাননা স্মারক প্রদান অনুষ্ঠান" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/041-doctorshafiqulislam-com/m_109c780152.webp" alt="সেমিনারে বক্তব্য প্রদান" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/041-doctorshafiqulislam-com/m_f79e5829e7.webp" alt="আলোচনা সভায় বক্তব্য প্রদান" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/041-doctorshafiqulislam-com/m_e07215f852.webp" alt="অনুষ্ঠানে বক্তব্য প্রদান" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-4" class="zv-sec  is-dark" style="--sec-bg:rgb(18, 52, 90);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">ভিডিও</div><h2 class="zv-h2">ভিডিও ও বক্তব্য</h2><div class="zv-prose"><p>রোগী সচেতনতা, সেমিনার ও আলোচনার ভিডিও।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">সব ভিডিও</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/041-doctorshafiqulislam-com/m_68bef14492.jpg" alt="Prof. Dr. Md. Shafiqul Islam" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/041-doctorshafiqulislam-com/m_3cc0bbf9b4.jpg" alt="Prof. Dr. Md. Shafiqul Islam" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/041-doctorshafiqulislam-com/m_00fe7be12b.jpg" alt="Prof. Dr. Md. Shafiqul Islam" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(38, 52, 69);"><div class="zv-wrap">
+            <div class="zv-eyebrow">ব্লগ</div><h2 class="zv-h2">স্বাস্থ্য বিষয়ক লেখা</h2><div class="zv-prose"><p>স্নায়ুরোগের লক্ষণ, কখন বিশেষজ্ঞ দেখাবেন এবং চিকিৎসা সম্পর্কে সহজ ভাষায় লেখা।</p><p>মস্তিষ্কে বা এর আশপাশে কোষের অস্বাভাবিক বৃদ্ধিকে ব্রেইন টিউমার বলে। সব টিউমার ক্যানসার নয়; অনেক টিউমার ধীরে বাড়ে এবং সময়মতো শনাক্ত হলে চিকিৎসাযোগ্য।</p><p>মস্তিষ্কে রক্ত চলাচল হঠাৎ বন্ধ হয়ে গেলে কিংবা রক্তনালি ফেটে রক্তক্ষরণ হলে স্ট্রোক হয়। এটি একটি জরুরি অবস্থা; দ্রুত চিকিৎসা শুরু হলে ক্ষতি কমানো সম্ভব।</p><p>মস্তিষ্কের রক্তনালির দেয়াল দুর্বল হয়ে বেলুনের মতো ফুলে ওঠাকে অ্যানিউরিজম বলে। এটি ফেটে গেলে মস্তিষ্কে মারাত্মক রক্তক্ষরণ হতে পারে।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">সব লেখা</a><a class="zv-btn zv-btn-outline" href="#chambers">স্বাস্থ্য সচেতনতা</a></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(245, 248, 252);--sec-fg:rgb(38, 52, 69);"><div class="zv-wrap">
+            <div class="zv-eyebrow">চেম্বার ও অ্যাপয়েন্টমেন্ট</div><h2 class="zv-h2">কোথায় ও কখন রোগী দেখেন</h2><div class="zv-prose"><p>উত্তরা ও ধানমন্ডির দুটি চেম্বারে সপ্তাহে ছয় দিন রোগী দেখেন। দুই চেম্বারের সিরিয়াল একই নম্বরে।</p><p>দুই চেম্বারের সিরিয়াল একটিই নম্বরে</p><p>তথ্য পাঠালে চেম্বার থেকে ফোন করে আপনার সিরিয়াল নিশ্চিত করা হবে।</p><p>ধন্যবাদ। চেম্বার থেকে শিগগির ফোন করে তারিখ ও সিরিয়াল নিশ্চিত করা হবে।</p><p>জরুরি সিরিয়ালের জন্য কল করুন: 01844-177571</p><p>চেম্বারে যাওয়ার আগে ফোন করে সময় নিশ্চিত করে নিন। ছুটির দিনে বা বিশেষ পরিস্থিতিতে সূচি পরিবর্তন হতে পারে।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801844177571">কল করুন</a><a class="zv-btn zv-btn-outline" href="#chambers">ম্যাপ দেখুন</a></div><div class="zv-grid-3"><article class="zv-card"><p>রবি, মঙ্গল ও বৃহস্পতিবার</p></article><article class="zv-card"><p>বিকাল ৩:০০টা – বিকাল ৫:০০টা</p></article><article class="zv-card"><p>বাসা নং ২৪ ও ২৬, লেক ড্রাইভ রোড, সেক্টর ৭, উত্তরা মডেল টাউন, উত্তরা, ঢাকা–১২৩০</p></article><article class="zv-card"><p>শনি, সোম ও বুধবার</p></article><article class="zv-card"><p>বিকাল ৩:০০টা – সন্ধ্যা ৬:০০টা</p></article><article class="zv-card"><p>ভবন ০৬, রুম ৬০২, রোড ২, ধানমন্ডি, ঢাকা</p></article><article class="zv-card"><p>ফোন করে চেম্বার ও দিন বেছে নিন</p></article><article class="zv-card"><p>সিরিয়াল নম্বর ও সময় জেনে নিন</p></article><article class="zv-card"><p>রিপোর্ট ও প্রেসক্রিপশন সঙ্গে আনুন</p></article></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(245, 248, 252);--sec-fg:rgb(38, 52, 69);"><div class="zv-wrap">
+            <div class="zv-eyebrow">জিজ্ঞাসা</div><h2 class="zv-h2">সাধারণ জিজ্ঞাসা</h2><div class="zv-prose"><p>রোগী ও পরিবারের সদস্যদের সবচেয়ে বেশি জানতে চাওয়া প্রশ্নের উত্তর।</p><p>সিরিয়াল বা চেম্বার সম্পর্কে যেকোনো প্রশ্নে সরাসরি ফোন করুন।</p><p>০১৮৪৪-১৭৭৫৭১ নম্বরে ফোন করে সিরিয়াল নিতে পারবেন। ফোনে কোন চেম্বারে এবং কোন দিন দেখাতে চান তা জানিয়ে দিন। দুটি চেম্বারের জন্য একই নম্বর।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801844177571">০১৮৪৪-১৭৭৫৭১</a><a class="zv-btn zv-btn-primary" href="tel:+8801844177571">০১৮৪৪-১৭৭৫৭১</a></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. Md. Shafiqul Islam.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>এক নজরে</h3>
-              <p>প্রফেসর ডাঃ মোঃ শফিকুল ইসলাম একজন নিউরো সার্জন ও নিউরো এন্ডোভাসকুলার সার্জন। তিনি বর্তমানে ঢাকা মেডিকেল কলেজের নিউরোসার্জারি বিভাগে অধ্যাপক হিসেবে কর্মরত। তাঁর শিক্ষাগত যোগ্যতা এমবিবিএস, এমএস এবং জাপান থেকে অর্জিত পিএইচডি। মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুতন্ত্রের রোগের অস্ত্রোপচার এবং রক্তনালির ভেতর দিয়ে মস্তিষ্কের রক্তনালির রোগের চিকিৎসা (এন্ডোভাসকুলার চিকিৎসা) তাঁর কাজের প্রধান ক্ষেত্র।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>নিউরোসার্জারি</h3>
-              <p>মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুর বিভিন্ন রোগে অস্ত্রোপচারভিত্তিক চিকিৎসা এবং অস্ত্রোপচারের আগে-পরে পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>নিউরো এন্ডোভাসকুলার সার্জারি</h3>
-              <p>বড় কাটাছেঁড়া ছাড়াই রক্তনালির ভেতর দিয়ে ক্যাথেটারের সাহায্যে মস্তিষ্কের রক্তনালির রোগের চিকিৎসা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>ব্রেইন সার্জারি</h3>
-              <p>ব্রেইন টিউমার, মাথায় আঘাতজনিত রক্তক্ষরণ ও মস্তিষ্কের অন্যান্য জটিল সমস্যার অস্ত্রোপচার।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>স্পাইন ও স্পাইনাল কর্ড</h3>
-              <p>ডিস্ক প্রল্যাপ্স, স্নায়ুতে চাপ, মেরুদণ্ডের আঘাত ও টিউমারের মতো সমস্যার চিকিৎসা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>ব্রেইন ও রক্তনালির রোগ</h3>
-              <p>মস্তিষ্কে রক্তক্ষরণ, অ্যানিউরিজম ও রক্তনালির অস্বাভাবিকতা নির্ণয় এবং চিকিৎসা পরিকল্পনা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>নিউরোভাসকুলার রোগ</h3>
-              <p>স্ট্রোক-সম্পর্কিত জটিলতা, AVM ও ক্যারোটিড ধমনি সরু হয়ে যাওয়ার মতো রোগে বিশেষায়িত চিকিৎসা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>ব্রেইন টিউমার: যে লক্ষণগুলো অবহেলা করবেন না</h3>
-              <p>মস্তিষ্কে বা এর আশপাশে কোষের অস্বাভাবিক বৃদ্ধিকে ব্রেইন টিউমার বলে। সব টিউমার ক্যানসার নয়; অনেক টিউমার ধীরে বাড়ে এবং সময়মতো শনাক্ত হলে চিকিৎসাযোগ্য।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>ব্রেইন অ্যানিউরিজম কী এবং কেন সতর্ক থাকবেন</h3>
-              <p>মস্তিষ্কের রক্তনালির দেয়াল দুর্বল হয়ে বেলুনের মতো ফুলে ওঠাকে অ্যানিউরিজম বলে। এটি ফেটে গেলে মস্তিষ্কে মারাত্মক রক্তক্ষরণ হতে পারে।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>সিরিয়ালের নম্বর</h3>
-              <p>ফোন করে সিরিয়াল ও সময় নিশ্চিত করুন</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>শিক্ষাগত যোগ্যতা</h3>
-              <p>এমবিবিএস এমএস (নিউরোসার্জারি) পিএইচডি — জাপান প্রতিষ্ঠানের নাম ও সাল শীঘ্রই যুক্ত করা হবে।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>পেশাগত ও একাডেমিক পরিচিতি</h3>
-              <p>অধ্যাপক, নিউরোসার্জারি বিভাগ, ঢাকা মেডিকেল কলেজ নিউরো সার্জন ও নিউরো এন্ডোভাসকুলার সার্জন পূর্ববর্তী কর্মস্থল ও পেশাগত সংগঠনের সদস্যপদ শীঘ্রই যুক্ত করা হবে।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>অর্জন, গবেষণা ও প্রকাশনা</h3>
-              <p>আন্তর্জাতিক জার্নালে প্রকাশিত ১১টি গবেষণা প্রবন্ধ (PubMed-এ তালিকাভুক্ত) Stroke, AJNR, Surgical Neurology সহ নিউরোসার্জারি ও নিউরোরেডিওলজির জার্নালে প্রকাশনা জাপানের হিরোসাকি ইউনিভার্সিটিতে পিএইচডি গবেষণা — সেরিব্রাল অ্যানিউরিজম, সাবঅ্যারাকনয়েড হেমোরেজ ও ভ্যাসোস্পাজম</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>চিকিৎসা পরিকল্পনা</h3>
-              <p>পরীক্ষা ও পর্যালোচনার পর ওষুধ, অস্ত্রোপচার বা এন্ডোভাসকুলার চিকিৎসার পরামর্শ দেওয়া হয়।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>মস্তিষ্ক ও স্নায়ুর টিউমার</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>মাথা ও মেরুদণ্ডের আঘাত</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>স্ট্রোক: লক্ষণ চিনুন, দ্রুত হাসপাতালে যান</h3><p>মস্তিষ্কে রক্ত চলাচল হঠাৎ বন্ধ হয়ে গেলে কিংবা রক্তনালি ফেটে রক্তক্ষরণ হলে স্ট্রোক হয়। এটি একটি জরুরি অবস্থা; দ্রুত চিকিৎসা শুরু হলে ক্ষতি কমানো সম্ভব।</p></div><div class="zv-chamber-box"><h3>হাই কেয়ার জেনারেল হসপিটাল লিঃ</h3><p>রোগী দেখার দিন রবি, মঙ্গল ও বৃহস্পতিবার রবি, মঙ্গল ও বৃহস্পতিবার সময় বিকাল ৩:০০টা – বিকাল ৫:০০টা বিকাল ৩:০০টা – বিকাল ৫:০০টা ঠিকানা বাসা নং ২৪ ও ২৬, লেক ড্রাইভ রোড, সেক্টর ৭, উত্তরা মডেল টাউন, উত্তরা, ঢাকা–১২৩০ কপি করুন বাসা নং ২৪ ও ২৬, লেক ড্রাইভ রোড, সেক্টর ৭, উত্তরা মডেল টাউন, উত্তরা, ঢাকা–১২৩০</p></div><div class="zv-chamber-box"><h3>পপুলার মেডিকেল কলেজ হাসপাতাল</h3><p>রোগী দেখার দিন শনি, সোম ও বুধবার শনি, সোম ও বুধবার সময় বিকাল ৩:০০টা – সন্ধ্যা ৬:০০টা বিকাল ৩:০০টা – সন্ধ্যা ৬:০০টা ঠিকানা ভবন ০৬, রুম ৬০২, রোড ২, ধানমন্ডি, ঢাকা কপি করুন ভবন ০৬, রুম ৬০২, রোড ২, ধানমন্ডি, ঢাকা</p></div><div class="zv-chamber-box"><h3>চেম্বারের ঠিকানা</h3><p>হাই কেয়ার জেনারেল হসপিটাল লিঃ বাসা নং ২৪ ও ২৬, লেক ড্রাইভ রোড, সেক্টর ৭, উত্তরা মডেল টাউন, উত্তরা, ঢাকা–১২৩০ পপুলার মেডিকেল কলেজ হাসপাতাল ভবন ০৬, রুম ৬০২, রোড ২, ধানমন্ডি, ঢাকা</p></div><div class="zv-chamber-box"><h3>ফোনে সিরিয়াল নিন</h3><p>০১৮৪৪-১৭৭৫৭১ নম্বরে কল করে পছন্দের চেম্বার ও দিন ঠিক করুন।</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801844177571">&#128222; +8801844177571</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>স্ট্রোক: লক্ষণ চিনুন, দ্রুত হাসপাতালে যান</h3>
-              <p>মস্তিষ্কে রক্ত চলাচল হঠাৎ বন্ধ হয়ে গেলে কিংবা রক্তনালি ফেটে রক্তক্ষরণ হলে স্ট্রোক হয়। এটি একটি জরুরি অবস্থা; দ্রুত চিকিৎসা শুরু হলে ক্ষতি কমানো সম্ভব।</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801844177571">&#128222; +8801844177571</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>হাই কেয়ার জেনারেল হসপিটাল লিঃ</h3>
-              <p>রোগী দেখার দিন রবি, মঙ্গল ও বৃহস্পতিবার রবি, মঙ্গল ও বৃহস্পতিবার সময় বিকাল ৩:০০টা – বিকাল ৫:০০টা বিকাল ৩:০০টা – বিকাল ৫:০০টা ঠিকানা বাসা নং ২৪ ও ২৬, লেক ড্রাইভ রোড, সেক্টর ৭, উত্তরা মডেল টাউন, উত্তরা, ঢাকা–১২৩০ কপি করুন বাসা নং ২৪ ও ২৬, লেক ড্রাইভ রোড, সেক্টর ৭, উত্তরা মডেল টাউন, উত্তরা, ঢাকা–১২৩০</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801844177571">&#128222; +8801844177571</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>পপুলার মেডিকেল কলেজ হাসপাতাল</h3>
-              <p>রোগী দেখার দিন শনি, সোম ও বুধবার শনি, সোম ও বুধবার সময় বিকাল ৩:০০টা – সন্ধ্যা ৬:০০টা বিকাল ৩:০০টা – সন্ধ্যা ৬:০০টা ঠিকানা ভবন ০৬, রুম ৬০২, রোড ২, ধানমন্ডি, ঢাকা কপি করুন ভবন ০৬, রুম ৬০২, রোড ২, ধানমন্ডি, ঢাকা</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801844177571">&#128222; +8801844177571</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বারের ঠিকানা</h3>
-              <p>হাই কেয়ার জেনারেল হসপিটাল লিঃ বাসা নং ২৪ ও ২৬, লেক ড্রাইভ রোড, সেক্টর ৭, উত্তরা মডেল টাউন, উত্তরা, ঢাকা–১২৩০ পপুলার মেডিকেল কলেজ হাসপাতাল ভবন ০৬, রুম ৬০২, রোড ২, ধানমন্ডি, ঢাকা</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801844177571">&#128222; +8801844177571</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>ফোনে সিরিয়াল নিন</h3>
-              <p>০১৮৪৪-১৭৭৫৭১ নম্বরে কল করে পছন্দের চেম্বার ও দিন ঠিক করুন।</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801844177571">&#128222; +8801844177571</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>রিপোর্ট নিয়ে চেম্বারে আসুন</h3>
-              <p>আগের প্রেসক্রিপশন, CT বা MRI রিপোর্ট ও ওষুধের তালিকা সঙ্গে আনুন।</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801844177571">&#128222; +8801844177571</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. Md. Shafiqul Islam&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. Md. Shafiqul Islam" data-wa="https://wa.me/8801844177571?text=Assalamu Alaikum, I would like to book an appointment." data-phone="+8801844177571">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="স্ট্রোক: লক্ষণ চিনুন, দ্রুত হাসপাতালে যান">স্ট্রোক: লক্ষণ চিনুন, দ্রুত হাসপাতালে যান</option><option value="হাই কেয়ার জেনারেল হসপিটাল লিঃ">হাই কেয়ার জেনারেল হসপিটাল লিঃ</option><option value="পপুলার মেডিকেল কলেজ হাসপাতাল">পপুলার মেডিকেল কলেজ হাসপাতাল</option><option value="চেম্বারের ঠিকানা">চেম্বারের ঠিকানা</option><option value="ফোনে সিরিয়াল নিন">ফোনে সিরিয়াল নিন</option><option value="রিপোর্ট নিয়ে চেম্বারে আসুন">রিপোর্ট নিয়ে চেম্বারে আসুন</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="স্ট্রোক: লক্ষণ চিনুন, দ্রুত হাসপাতালে যান">স্ট্রোক: লক্ষণ চিনুন, দ্রুত হাসপাতালে যান</option><option value="হাই কেয়ার জেনারেল হসপিটাল লিঃ">হাই কেয়ার জেনারেল হসপিটাল লিঃ</option><option value="পপুলার মেডিকেল কলেজ হাসপাতাল">পপুলার মেডিকেল কলেজ হাসপাতাল</option><option value="চেম্বারের ঠিকানা">চেম্বারের ঠিকানা</option><option value="ফোনে সিরিয়াল নিন">ফোনে সিরিয়াল নিন</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801844177571">&#128222; +8801844177571</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">প্রফেসর ডাঃ মোঃ শফিকুল ইসলাম</h3><p>মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুতন্ত্রের রোগের অস্ত্রোপচার এবং মস্তিষ্কের রক্তনালির রোগে আধুনিক এন্ডোভাসকুলার চিকিৎসা দিয়ে থাকেন। ঢাকা মেডিকেল কলেজে অধ্যাপনার পাশাপাশি উত্তরা ও ধানমন্ডিতে নিয়মিত রোগী দেখেন।</p><p>আজ বৃহস্পতিবার — ডাক্তার যেখানে রোগী দেখবেন</p><p>হাই কেয়ার জেনারেল হসপিটাল লিঃ, উত্তরা</p><p>বিকাল ৩:০০টা – বিকাল ৫:০০টা · যাওয়ার আগে ফোন করে নিশ্চিত হোন</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">পেশাগত কার্যক্রম ও ছবি</h3><p>সেমিনার, আলোচনা সভা ও পেশাগত অনুষ্ঠানের কিছু মুহূর্ত।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">ভিডিও ও বক্তব্য</h3><p>রোগী সচেতনতা, সেমিনার ও আলোচনার ভিডিও।</p><p>মস্তিষ্কের অ্যানিউরিজমে Flow Diverter Stent — সময়মতো চিকিৎসায় কমতে পারে প্রাণঘাতী ঝুঁকি</p><p>বিশ্ব স্ট্রোক দিবস: স্ট্রোকের লক্ষণ ও প্রতিকারের উপায় জানুন</p><p>মাথায় কোনো বড় কাটাছেঁড়া ছাড়াই কি ব্রেইন টিউমার অপারেশন সম্ভব?</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">স্বাস্থ্য বিষয়ক লেখা</h3><p>স্নায়ুরোগের লক্ষণ, কখন বিশেষজ্ঞ দেখাবেন এবং চিকিৎসা সম্পর্কে সহজ ভাষায় লেখা।</p><p>ব্রেইন টিউমার: যে লক্ষণগুলো অবহেলা করবেন না</p><p>মস্তিষ্কে বা এর আশপাশে কোষের অস্বাভাবিক বৃদ্ধিকে ব্রেইন টিউমার বলে। সব টিউমার ক্যানসার নয়; অনেক টিউমার ধীরে বাড়ে এবং সময়মতো শনাক্ত হলে চিকিৎসাযোগ্য।</p><p>স্ট্রোক: লক্ষণ চিনুন, দ্রুত হাসপাতালে যান</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. Md. Shafiqul Islam</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Neurosurgery (নিউরোসার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801844177571</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. Md. Shafiqul Islam</h3>
+          <div style="font-size:14px;color:#94a3b8;">Neurosurgery (নিউরোসার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801844177571</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/profdrmdshafiqulislam/" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.youtube.com/@drshafiqns" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://www.linkedin.com/in/drshafiqulislam/" target="_blank" rel="noopener">Linkedin Profile &#8599;</a></li><li><a href="https://doctorshafiqulislam.com" target="_blank" rel="noopener">Original Site (doctorshafiqulislam.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://doctorshafiqulislam.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (doctorshafiqulislam.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. Md. Shafiqul Islam. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801844177571">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801844177571?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

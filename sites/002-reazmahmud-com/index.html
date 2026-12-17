@@ -7,316 +7,161 @@
   <meta name="description" content="Joint replacement, fracture, spine and arthroscopy care in Rayerbag, Dhaka. Book a chamber visit with Dr. Reaz Mahmud.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0047e5;
-      --accent-dark: #0033ab;
-      --accent-soft: #eef4ff;
-      --accent-rgb: 0, 71, 229;
+      --site-bg: oklch(0.99 0.005 210);
+      --site-fg: oklch(0.24 0.045 250);
+      --site-hdr-bg: oklch(0.99 0.005 210);
+      --site-hdr-fg: #0f172a;
+      --site-accent: oklch(0.38 0.078 245);
+      --site-accent-fg: #ffffff;
+      --site-radius: 10px;
+      --site-card-radius: 16px;
+      --site-font-body: "Anek Bangla", ui-sans-serif, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Anek Bangla", ui-sans-serif, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #002 &bull; Source: reazmahmud.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#002 &bull; Original Design Preserved &amp; Upgraded from reazmahmud.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://reazmahmud.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://reazmahmud.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.M</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Reaz Mahmud</div>
-          <div class="brand-spec">Orthopaedic &amp; Trauma Surgery &bull; অর্থোপেডিক</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.M</div>
+        <div>
+          <div class="zv-brand-name">Dr. Reaz Mahmud</div>
+          <div class="zv-brand-spec">Orthopaedic &amp; Trauma Surgery &bull; অর্থোপেডিক</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#chambers">ডা. রিয়াজ মাহমুদ ORTHO</a><a href="#top">হোম</a><a href="#sec-1">পরিচিতি</a><a href="#sec-2">বিশেষত্ব</a><a href="#chambers">গ্যালারি</a><a href="#chambers">ভিডিও</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801898201466">Call +8801898201466</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801898201466">+8801898201466</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">অর্থোপেডিক &bull; Orthopaedic &amp; Trauma Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Reaz Mahmud</p>
-          <h1 class="hero-title">চলাফেরাই জীবন। আসুন, তা ফিরিয়ে আনি।</h1>
-          <p class="hero-designation">Dr. Reaz Mahmud — Orthopedic Surgeon in Dhaka</p>
-          
-          <p class="hero-sub">Joint replacement, fracture, spine and arthroscopy care in Rayerbag, Dhaka. Book a chamber visit with Dr. Reaz Mahmud.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801898201466">&#128222; Call Serial: +8801898201466</a><a class="btn btn-whatsapp" href="https://wa.me/8801898201466" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</span><span><strong>Primary Chamber:</strong> চেম্বারে আসুন</span><span><strong>Email:</strong> info@reazmahmud.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/002-reazmahmud-com/portrait.jpg" alt="Dr. Reaz Mahmud" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.M</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Reaz Mahmud</div>
-              <div class="portrait-caption-sub">Orthopaedic &amp; Trauma Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:oklch(0.99 0.005 210);--sec-fg:oklch(0.24 0.045 250);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">অর্থোপেডিক • Orthopaedic &amp; Trauma Surgery</div><h1 class="zv-h1">চলাফেরাই জীবন। আসুন, তা ফিরিয়ে আনি।</h1><div class="zv-prose"><p>অর্থোপেডিকস · ঢাকা</p><p>জয়েন্ট রিপ্লেসমেন্ট, হাড় ভাঙা ও মেরুদণ্ডের চিকিৎসা — প্রতিটি ধাপ আপনার ভাষায় সহজ করে বুঝিয়ে দেওয়া হয়।</p><p>চিকিৎসা অভিজ্ঞতা</p><p>সম্পন্ন অস্ত্রোপচার</p><p>সেবা পাওয়া রোগী</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801898201466">&#128222; +8801898201466</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801898201466" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/002-reazmahmud-com/m_7c8e0f554b.jpg" alt="Dr. Reaz Mahmud" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Reaz Mahmud</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>জয়েন্ট রিপ্লেসমেন্ট, হাড় ভাঙা ও মেরুদণ্ডের চিকিৎসা — প্রতিটি ধাপ আপনার ভাষায় সহজ করে বুঝিয়ে দেওয়া হয়।</p><p>চারটি বিশেষায়িত ক্ষেত্র, একটিই সেবার মান।</p><p>বাতজনিত ক্ষয়প্রাপ্ত হাঁটু ও কোমরের সম্পূর্ণ বা আংশিক প্রতিস্থাপন — দীর্ঘস্থায়ী ফলাফল ও দ্রুত হাঁটার লক্ষ্যে পরিকল্পিত।</p><p>জরুরি ও জটিল হাড় ভাঙার চিকিৎসা — সড়ক দুর্ঘটনার আঘাত থেকে শুরু করে জোড়া না লাগা হাড়ের সংশোধন পর্যন্ত।</p><p>কোনো অনিশ্চয়তা নয়। চেম্বার ছাড়ার আগেই পরবর্তী ধাপ জানবেন।</p><p>পূর্ণ ইতিহাস ও সরাসরি পরীক্ষা — বেশিরভাগ রোগ নির্ণয় এখানেই শুরু।</p><p>এক্স-রে, এমআরআই বা সিটি আপনার সামনেই দেখানো হয়, যাতে আপনি নিজে বুঝতে পারেন।</p><p>নির্বাচিত এক্স-রে ও অস্ত্রোপচারের ফলাফল।</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/002-reazmahmud-com/gallery_1.jpg" alt="Dr. Reaz Mahmud clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Clinical Profile</h3>
-          <ul class="edu-list">
-            <li><span class="edu-bullet"></span><span><strong>Specialist:</strong> Orthopaedic &amp; Trauma Surgery</span></li>
-            <li><span class="edu-bullet"></span><span><strong>Bangla Specialty:</strong> অর্থোপেডিক</span></li>
-            <li><span class="edu-bullet"></span><span><strong>Digital Profile:</strong> Verified &amp; Redesigned with Zavyik Signature UI/UX</span></li>
-          </ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-2"><article class="zv-card"><p>অনলাইন অ্যাপয়েন্টমেন্ট</p></article><article class="zv-card"><p>ডা. রিয়াজ মাহমুদ</p></article></div>
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/002-reazmahmud-com/m_971fc7b486.jpg" alt="ডা. রিয়াজ মাহমুদ" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:oklch(0.99 0.005 210);--sec-fg:oklch(0.24 0.045 250);"><div class="zv-wrap">
+            <h2 class="zv-h2">যেসব চিকিৎসা করি</h2><div class="zv-prose"><p>চারটি বিশেষায়িত ক্ষেত্র, একটিই সেবার মান।</p></div><div class="zv-grid-2"><article class="zv-card"><h3>জয়েন্ট রিপ্লেসমেন্ট</h3><p>বাতজনিত ক্ষয়প্রাপ্ত হাঁটু ও কোমরের সম্পূর্ণ বা আংশিক প্রতিস্থাপন — দীর্ঘস্থায়ী ফলাফল ও দ্রুত হাঁটার লক্ষ্যে পরিকল্পিত।</p></article><article class="zv-card"><h3>ট্রমা ও ফ্র্যাকচার</h3><p>জরুরি ও জটিল হাড় ভাঙার চিকিৎসা — সড়ক দুর্ঘটনার আঘাত থেকে শুরু করে জোড়া না লাগা হাড়ের সংশোধন পর্যন্ত।</p></article><article class="zv-card"><h3>স্পাইন কেয়ার</h3><p>ঘাড় ও কোমর ব্যথা, ডিস্ক প্রলাপস ও সায়াটিকা — আগে বিনা অস্ত্রোপচার চিকিৎসা, প্রয়োজনে সার্জারি।</p></article><article class="zv-card"><h3>আর্থ্রোস্কোপি ও খেলাধুলার আঘাত</h3><p>হাঁটু ও কাঁধের কিহোল সার্জারি — এসিএল পুনর্গঠন, মেনিস্কাস মেরামত এবং বারবার কাঁধ সরে যাওয়ার চিকিৎসা।</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:oklab(0.95 -0.0147224 -0.0085 / 0.4);--sec-fg:oklch(0.24 0.045 250);"><div class="zv-wrap">
+            <h2 class="zv-h2">আপনার চিকিৎসার ধাপ</h2><div class="zv-prose"><p>কোনো অনিশ্চয়তা নয়। চেম্বার ছাড়ার আগেই পরবর্তী ধাপ জানবেন।</p></div><div class="zv-grid-2"><article class="zv-card"><h3>শোনা ও পরীক্ষা</h3><p>পূর্ণ ইতিহাস ও সরাসরি পরীক্ষা — বেশিরভাগ রোগ নির্ণয় এখানেই শুরু।</p></article><article class="zv-card"><h3>ইমেজিং ও রোগ নির্ণয়</h3><p>এক্স-রে, এমআরআই বা সিটি আপনার সামনেই দেখানো হয়, যাতে আপনি নিজে বুঝতে পারেন।</p></article><article class="zv-card"><h3>একসাথে পরিকল্পনা</h3><p>ওষুধ, ফিজিওথেরাপি নাকি সার্জারি — বিকল্প, খরচ ও সুস্থ হওয়ার সময় স্পষ্টভাবে জানানো হয়।</p></article><article class="zv-card"><h3>সুস্থতা ও ফলো-আপ</h3><p>লিখিত পুনর্বাসন সূচি ও নিয়মিত ফলো-আপ, যতক্ষণ না আপনি স্বাভাবিক হন।</p></article></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:oklch(0.99 0.005 210);--sec-fg:oklch(0.24 0.045 250);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <h2 class="zv-h2">অপারেশন থিয়েটার থেকে</h2><div class="zv-prose"><p>নির্বাচিত এক্স-রে ও অস্ত্রোপচারের ফলাফল।</p></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/002-reazmahmud-com/m_131fce85df.jpg" alt="ট্রমা সার্জারি" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/002-reazmahmud-com/m_231212215d.jpg" alt="এসিএল পুনর্গঠন" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/002-reazmahmud-com/m_e0379f921c.jpg" alt="সম্পূর্ণ হাঁটু প্রতিস্থাপন" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/002-reazmahmud-com/m_a7af6abec4.jpg" alt="স্পাইন ফিক্সেশন" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:oklch(0.99 0.005 210);--sec-fg:oklch(0.24 0.045 250);"><div class="zv-wrap">
+            <h2 class="zv-h2">রোগীদের কথা</h2><div class="zv-prose"><p>চেম্বারে চিকিৎসা নেওয়া মানুষের সুস্থ হওয়ার গল্প।</p></div><div class="zv-grid-3"><article class="zv-card"><p>রাশেদুল ইসলাম</p></article><article class="zv-card"><p>শাখাওয়াত হোসেন</p></article><article class="zv-card"><p>বাঁকা উরুর হাড়ের অপারেশন (দুর্ঘটনায় অপর পা হারানো)</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:oklch(0.99 0.005 210);--sec-fg:oklch(0.24 0.045 250);"><div class="zv-wrap">
+            <h2 class="zv-h2">রোগীদের জন্য লেখা</h2><div class="zv-prose"><p>সবচেয়ে বেশি জিজ্ঞাসিত প্রশ্নের সহজ উত্তর।</p></div><div class="zv-faq-list"><div class="zv-faq-item"><button class="zv-faq-q" type="button"><span>কখন হাঁটু প্রতিস্থাপন ভাববেন?</span><span class="zv-faq-icon">+</span></button><div class="zv-faq-a">হাঁটুর ব্যথা মানেই অস্ত্রোপচার নয়। কখন প্রতিস্থাপনের কথা ভাবা দরকার, তার লক্ষণগুলো জেনে নিন।</div></div><div class="zv-faq-item"><button class="zv-faq-q" type="button"><span>ফ্র্যাকচারের প্রথম ৪৮ ঘণ্টা</span><span class="zv-faq-icon">+</span></button><div class="zv-faq-a">হাড় ভাঙার পর প্রথম কয়েক ঘণ্টায় যা করা হয়, তার উপর হাড় কতটা ভালোভাবে জোড়া লাগবে তা অনেকটাই নির্ভর করে।</div></div><div class="zv-faq-item"><button class="zv-faq-q" type="button"><span>কোমরব্যথা: কোন লক্ষণগুলো বিপদসংকেত?</span><span class="zv-faq-icon">+</span></button><div class="zv-faq-a">বেশিরভাগ কোমরব্যথা গুরুতর রোগ নয়। তবে কিছু লক্ষণে দেরি না করে ডাক্তার দেখানো জরুরি।</div></div></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:oklch(0.99 0.005 210);--sec-fg:oklch(0.24 0.045 250);"><div class="zv-wrap">
+            <h2 class="zv-h2">চেম্বারে আসুন</h2><div class="zv-prose"><p>ইসলামিয়া হাসপাতাল বাংলাদেশ পিএলসি, রায়েরবাগ, ঢাকা ইসলামিয়া জেনারেল হাসপাতাল ডেমরা, ফার্মের মোড়, কোনাপাড়া, ঢাকা</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">চেম্বার</a><a class="zv-btn zv-btn-outline" href="#chambers">অনলাইন অ্যাপয়েন্টমেন্ট</a></div><div class="zv-grid-3"><article class="zv-card"><p>অনলাইন অ্যাপয়েন্টমেন্ট</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Reaz Mahmud.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>শোনা ও পরীক্ষা</h3>
-              <p>পূর্ণ ইতিহাস ও সরাসরি পরীক্ষা — বেশিরভাগ রোগ নির্ণয় এখানেই শুরু।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>ইমেজিং ও রোগ নির্ণয়</h3>
-              <p>এক্স-রে, এমআরআই বা সিটি আপনার সামনেই দেখানো হয়, যাতে আপনি নিজে বুঝতে পারেন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>একসাথে পরিকল্পনা</h3>
-              <p>ওষুধ, ফিজিওথেরাপি নাকি সার্জারি — বিকল্প, খরচ ও সুস্থ হওয়ার সময় স্পষ্টভাবে জানানো হয়।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>সুস্থতা ও ফলো-আপ</h3>
-              <p>লিখিত পুনর্বাসন সূচি ও নিয়মিত ফলো-আপ, যতক্ষণ না আপনি স্বাভাবিক হন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>জয়েন্ট রিপ্লেসমেন্ট</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>ট্রমা ও ফ্র্যাকচার</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>স্পাইন কেয়ার</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>আর্থ্রোস্কোপি ও খেলাধুলার আঘাত</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>0 1 শোনা ও পরীক্ষা পূর্ণ ইতিহাস ও সরাসরি পরীক্ষা — বেশিরভাগ রোগ নির্ণয় এখানেই শুরু।</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>0 4 সুস্থতা ও ফলো-আপ লিখিত পুনর্বাসন সূচি ও নিয়মিত ফলো-আপ, যতক্ষণ না আপনি স্বাভাবিক হন।</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:oklch(0.99 0.005 210);--sec-fg:oklch(0.24 0.045 250);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>চেম্বারে আসুন</h3><p>ইসলামিয়া হাসপাতাল বাংলাদেশ পিএলসি, রায়েরবাগ, ঢাকা ইসলামিয়া জেনারেল হাসপাতাল ডেমরা, ফার্মের মোড়, কোনাপাড়া, ঢাকা</p></div><div class="zv-chamber-box"><h3>চেম্বারে আসুন</h3><p>ডা. রিয়াজ মাহমুদ</p></div><div class="zv-chamber-box"><h3>চেম্বারে আসুন</h3><p>অর্থোপেডিক সার্জন — ঢাকা</p></div><div class="zv-chamber-box"><h3>চেম্বারে আসুন</h3><p>এমবিবিএস (সিওমেক), বিসিএস (স্বাস্থ্য), ডি-অর্থো (বিএমইউ), এফআইসিএস (আমেরিকা) সিনিয়র কনসালটেন্ট (অর্থোপেডিক সার্জারি)</p></div><div class="zv-chamber-box"><h3>চেম্বারে আসুন</h3><p>ইসলামিয়া জেনারেল হাসপাতাল ডেমরা, ফার্মের মোড়, কোনাপাড়া, ঢাকা</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801898201466">&#128222; +8801898201466</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>চেম্বারে আসুন</h3>
-              <p>ইসলামিয়া হাসপাতাল বাংলাদেশ পিএলসি, রায়েরবাগ, ঢাকা ইসলামিয়া জেনারেল হাসপাতাল ডেমরা, ফার্মের মোড়, কোনাপাড়া, ঢাকা</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801898201466">&#128222; +8801898201466</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বারে আসুন</h3>
-              <p>ডা. রিয়াজ মাহমুদ</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801898201466">&#128222; +8801898201466</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বারে আসুন</h3>
-              <p>অর্থোপেডিক সার্জন — ঢাকা</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801898201466">&#128222; +8801898201466</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বারে আসুন</h3>
-              <p>এমবিবিএস (সিওমেক), বিসিএস (স্বাস্থ্য), ডি-অর্থো (বিএমইউ), এফআইসিএস (আমেরিকা) সিনিয়র কনসালটেন্ট (অর্থোপেডিক সার্জারি)</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801898201466">&#128222; +8801898201466</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বারে আসুন</h3>
-              <p>ইসলামিয়া জেনারেল হাসপাতাল ডেমরা, ফার্মের মোড়, কোনাপাড়া, ঢাকা</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801898201466">&#128222; +8801898201466</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বারে আসুন</h3>
-              <p>আসার আগে ফোন করে সিরিয়াল নিশ্চিত করুন — দীর্ঘ অপেক্ষা এড়াতে পারবেন।</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801898201466">&#128222; +8801898201466</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Reaz Mahmud&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Reaz Mahmud" data-wa="https://wa.me/8801898201466" data-phone="+8801898201466">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="চেম্বারে আসুন">চেম্বারে আসুন</option><option value="চেম্বারে আসুন">চেম্বারে আসুন</option><option value="চেম্বারে আসুন">চেম্বারে আসুন</option><option value="চেম্বারে আসুন">চেম্বারে আসুন</option><option value="চেম্বারে আসুন">চেম্বারে আসুন</option><option value="চেম্বারে আসুন">চেম্বারে আসুন</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="চেম্বারে আসুন">চেম্বারে আসুন</option><option value="চেম্বারে আসুন">চেম্বারে আসুন</option><option value="চেম্বারে আসুন">চেম্বারে আসুন</option><option value="চেম্বারে আসুন">চেম্বারে আসুন</option><option value="চেম্বারে আসুন">চেম্বারে আসুন</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801898201466">&#128222; +8801898201466</a><a class="phone-chip" href="mailto:info@reazmahmud.com">&#9993; info@reazmahmud.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">চলাফেরাই জীবন। আসুন, তা ফিরিয়ে আনি।</h3><p>জয়েন্ট রিপ্লেসমেন্ট, হাড় ভাঙা ও মেরুদণ্ডের চিকিৎসা — প্রতিটি ধাপ আপনার ভাষায় সহজ করে বুঝিয়ে দেওয়া হয়।</p><p>এমবিবিএস (সিওমেক), বিসিএস (স্বাস্থ্য), ডি-অর্থো (বিএমইউ), এফআইসিএস (আমেরিকা) সিনিয়র কনসালটেন্ট (অর্থোপেডিক সার্জারি)</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">রোগীদের কথা</h3><p>চেম্বারে চিকিৎসা নেওয়া মানুষের সুস্থ হওয়ার গল্প।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">রোগীদের জন্য লেখা</h3><p>সবচেয়ে বেশি জিজ্ঞাসিত প্রশ্নের সহজ উত্তর।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">ডা. রিয়াজ মাহমুদ</h3><p>এমবিবিএস (সিওমেক), বিসিএস (স্বাস্থ্য), ডি-অর্থো (বিএমইউ), এফআইসিএস (আমেরিকা) সিনিয়র কনসালটেন্ট (অর্থোপেডিক সার্জারি)</p><p>ঢাকায় জন্মগ্রহণকারী ডা. রিয়াজ মাহমুদ বর্তমানে গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের অধীনে সিনিয়র কনসালট্যান্ট (অর্থোপেডিক সার্জারি) হিসেবে কর্মরত। পেশাগত জীবনে তিনি স্বাস্থ্যব্যবস্থার প্রতিটি স্তরে — প্রান্তিক পর্যায় থেকে টারশিয়ারি হাসপাতাল পর্যন্ত — সেবা দিয়েছেন, যা তাঁর চিকিৎসাদৃষ্টিকে সমৃদ্ধ করেছে।</p><p>বছর অর্থোপেডিক ও ট্রমা সার্জারিতে</p><p>দেশ ও বিদেশে বিভিন্ন একাডেমিক কার্যক্রমে অংশ নিয়ে ডা. মাহমুদ অর্থোপেডিক সার্জারিতে উৎকর্ষের পথে এগিয়ে চলেছেন।</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Reaz Mahmud</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801898201466</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Reaz Mahmud</h3>
+          <div style="font-size:14px;color:#94a3b8;">Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801898201466</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/dr.reaz.ortho" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.youtube.com/@dr.reazmahmud" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://www.linkedin.com/in/dr-reaz-mahmud/" target="_blank" rel="noopener">Linkedin Profile &#8599;</a></li><li><a href="https://www.instagram.com/dr.reaz.ortho" target="_blank" rel="noopener">Instagram Profile &#8599;</a></li><li><a href="https://reazmahmud.com" target="_blank" rel="noopener">Original Site (reazmahmud.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://reazmahmud.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (reazmahmud.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Reaz Mahmud. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801898201466">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801898201466" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

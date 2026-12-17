@@ -7,242 +7,147 @@
   <meta name="description" content="Trusted Pain Medicine Specialist in Dhaka, Bangladesh">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playfair+Display:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0047e5;
-      --accent-dark: #0033ab;
-      --accent-soft: #eef4ff;
-      --accent-rgb: 0, 71, 229;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(51, 51, 51);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(56, 189, 248);
+      --site-accent-fg: #0b1324;
+      --site-radius: 15px;
+      --site-card-radius: 16px;
+      --site-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji", 'Hind Siliguri', sans-serif;
+      --site-font-head: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji", 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #127 &bull; Source: drashrafulhaqueprince.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#127 &bull; Original Design Preserved &amp; Upgraded from drashrafulhaqueprince.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drashrafulhaqueprince.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drashrafulhaqueprince.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.P</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. A. K. M. Ashraful Haque Prince</div>
-          <div class="brand-spec">Interventional Pain Medicine &bull; পেইন মেডিসিন</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.P</div>
+        <div>
+          <div class="zv-brand-name">Dr. A. K. M. Ashraful Haque Prince</div>
+          <div class="zv-brand-spec">Interventional Pain Medicine &bull; পেইন মেডিসিন</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#sec-0">Home</a><a href="#sec-1">About</a><a href="#chambers">Chambers</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801580591790">Call +8801580591790</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801580591790">+8801580591790</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">পেইন মেডিসিন &bull; Interventional Pain Medicine</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. A. K. M. Ashraful Haque Prince</p>
-          <h1 class="hero-title">Dr. A. K. M. Ashraful Haque Prince</h1>
-          <p class="hero-designation">Dr. A. K. M. Ashraful Haque Prince – Pain Medicine Specialist – Trusted Pain Medicine Specialist in Dhaka, Bangladesh</p>
-          
-          <p class="hero-sub">Trusted Pain Medicine Specialist in Dhaka, Bangladesh</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801580591790">&#128222; Call Serial: +8801580591790</a><a class="btn btn-whatsapp" href="https://wa.me/8801580591790" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Interventional Pain Medicine (পেইন মেডিসিন)</span><span><strong>Primary Chamber:</strong> Dhaka Medical College Hospital &amp; Pain Care</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/127-drashrafulhaqueprince-com/portrait.jpg" alt="Dr. A. K. M. Ashraful Haque Prince" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.P</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. A. K. M. Ashraful Haque Prince</div>
-              <div class="portrait-caption-sub">Interventional Pain Medicine</div>
+    <section id="sec-0" class="zv-sec is-hero is-dark" style="--sec-bg:rgb(11, 60, 93);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">Pain Medicine Specialist - Dhaka Medical College Hospital</div><h1 class="zv-h1">Expert Pain Care &amp; Personalized Treatment</h1><div class="zv-prose"><p>Internationally trained pain medicine specialist providing advanced, non-surgical treatment for back pain, neck pain, sciatica, knee pain, and chronic pain conditions.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801580591790">&#128222; +8801580591790</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801580591790" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. A. K. M. Ashraful Haque Prince</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Trusted Pain Medicine Specialist in Dhaka, Bangladesh</p><p>Internationally trained pain medicine specialist providing advanced, non-surgical treatment for back pain, neck pain, sciatica, knee pain, and chronic pain conditions.</p></div>
             
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Pain Medicine Specialist - Dhaka Medical College Hospital</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
-    
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. A. K. M. Ashraful Haque Prince.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Pain Medicine Specialist - Dhaka Medical College Hospital</h3>
+            <div class="zv-multi-imgs" style="max-width:760px;margin:26px auto 0;"><img src="../../assets/doctors/127-drashrafulhaqueprince-com/portrait.jpg" alt="Dr. A. K. M. Ashraful Haque Prince" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  is-dark" style="--sec-bg:rgb(11, 60, 93);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                
+              </div>
               
-            </article></div>
-          </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/127-drashrafulhaqueprince-com/m_8ed887a4d0.jpg" alt="Dr. A. K. M. Ashraful Haque Prince" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
             
-            <article class="chamber-card">
-              <h3>Dhaka Medical College Hospital &amp; Pain Care</h3>
-              <p>Pain Medicine Specialist — Dhaka Medical College Hospital, Dhaka. For chamber appointment &amp; serial: +8801580591790</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801580591790">&#128222; +8801580591790</a></div>
-            </article>
+            </div></section>
+    
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(51, 51, 51);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Dhaka Medical College Hospital &amp; Pain Care</h3><p>Pain Medicine Specialist — Dhaka Medical College Hospital, Dhaka. For chamber appointment &amp; serial: +8801580591790</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801580591790">&#128222; +8801580591790</a></div>
           </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. A. K. M. Ashraful Haque Prince&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. A. K. M. Ashraful Haque Prince" data-wa="https://wa.me/8801580591790" data-phone="+8801580591790">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Dhaka Medical College Hospital &amp; Pain Care">Dhaka Medical College Hospital &amp; Pain Care</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Dhaka Medical College Hospital &amp; Pain Care">Dhaka Medical College Hospital &amp; Pain Care</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801580591790">&#128222; +8801580591790</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Home</h3><p>Pain Medicine Specialist - Dhaka Medical College Hospital</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. A. K. M. Ashraful Haque Prince</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Interventional Pain Medicine (পেইন মেডিসিন)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801580591790</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. A. K. M. Ashraful Haque Prince</h3>
+          <div style="font-size:14px;color:#94a3b8;">Interventional Pain Medicine (পেইন মেডিসিন)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801580591790</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://drashrafulhaqueprince.com" target="_blank" rel="noopener">Original Site (drashrafulhaqueprince.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drashrafulhaqueprince.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drashrafulhaqueprince.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. A. K. M. Ashraful Haque Prince. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801580591790">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801580591790" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

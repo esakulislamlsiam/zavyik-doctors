@@ -7,368 +7,142 @@
   <meta name="description" content="Dr. Ibrahim Khalilullah, Consultant Vascular &amp; Endovascular Surgeon at Labaid Cardiac Hospital, Dhanmondi, Dhaka. Varicose veins, diabetic foot, AV fistula, PAD, DVT. Call 01302995599.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&amp;family=Inter:wght@400;600;700;800&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #be123c;
-      --accent-dark: #9f1239;
-      --accent-soft: #fff1f2;
-      --accent-rgb: 190, 18, 60;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(29, 36, 51);
+      --site-hdr-bg: rgba(255, 255, 255, 0.94);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(184, 34, 15);
+      --site-accent-fg: #ffffff;
+      --site-radius: 999px;
+      --site-card-radius: 20px;
+      --site-font-body: Inter, "Hind Siliguri", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Inter, "Hind Siliguri", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #030 &bull; Source: sanovascularbd.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#030 &bull; Original Design Preserved &amp; Upgraded from sanovascularbd.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://sanovascularbd.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://sanovascularbd.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.K</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Ibrahim Khalilullah</div>
-          <div class="brand-spec">Vascular &amp; Endovascular Surgery &bull; ভাস্কুলার সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.K</div>
+        <div>
+          <div class="zv-brand-name">Dr. Ibrahim Khalilullah</div>
+          <div class="zv-brand-spec">Vascular &amp; Endovascular Surgery &bull; ভাস্কুলার সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#sec-9">About</a><a href="#sec-2">Services</a><a href="#chambers">Chambers</a><a href="#sec-1">Patient Guides</a><a href="#sec-8">Blog</a><a href="#sec-9">Aboutপরিচিতি</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:01302995599">Call 01302995599</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:01302995599">01302995599</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">ভাস্কুলার সার্জারি &bull; Vascular &amp; Endovascular Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Ibrahim Khalilullah</p>
-          <h1 class="hero-title">Dr. Ibrahim Khalilullah ডা. ইব্রাহীম খলিলুল্লাহ্</h1>
-          <p class="hero-designation">Sano Vascular - Dr. Ibrahim Khalilullah, Vascular &amp; Endovascular Surgeon | Dhanmondi, Dhaka</p>
-          <div class="degree-tags"><span class="degree-tag">MS (Vascular Surgery), 2025</span><span class="degree-tag">MBBS, 2017</span></div>
-          <p class="hero-sub">Dr. Ibrahim Khalilullah, Consultant Vascular &amp; Endovascular Surgeon at Labaid Cardiac Hospital, Dhanmondi, Dhaka. Varicose veins, diabetic foot, AV fistula, PAD, DVT. Call 01302995599.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:01302995599">&#128222; Call Serial: 01302995599</a><a class="btn btn-whatsapp" href="https://wa.me/8801302995599" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Vascular &amp; Endovascular Surgery (ভাস্কুলার সার্জারি)</span><span><strong>Primary Chamber:</strong> Dhaka · Labaid Cardiac Hospital</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/030-sanovascularbd-com/portrait.webp" alt="Dr. Ibrahim Khalilullah" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.K</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Ibrahim Khalilullah</div>
-              <div class="portrait-caption-sub">Vascular &amp; Endovascular Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(20, 39, 74);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">WELCOME TO SANO VASCULAR</div><h1 class="zv-h1">DR. IBRAHIM KHALILULLAH</h1><div class="zv-degrees"><span class="zv-degree-pill">MS (Vascular Surgery), 2025</span><span class="zv-degree-pill">MBBS, 2017</span></div><div class="zv-prose"><p>Consultant Vascular &amp; Endovascular Surgeon Labaid Cardiac Hospital, Dhanmondi, Dhaka</p><p>VASCULAR · ENDOVASCULAR · LIMB SALVAGE</p><p>Restoring blood circulation is about restoring quality of life, mobility and peace of mind. With 7+ years of dedicated experience, I provide advanced, gentle and effective vascular care: helping you walk without pain, saving limbs from amputation, and securing reliable dialysis access.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01302995599">&#128222; 01302995599</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801302995599" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Ibrahim Khalilullah</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Consultant Vascular &amp; Endovascular Surgeon কনসালটেন্ট ভাসকুলার ও এন্ডোভাসকুলার সার্জন Labaid Cardiac Hospital, Dhanmondi, Dhaka ল্যাবএইড কার্ডিয়াক হাসপাতাল, ধানমন্ডি, ঢাকা</p><p>Vascular · Endovascular · Limb Salvage ভাসকুলার · এন্ডোভাসকুলার · অঙ্গ রক্ষা</p><p>Restoring blood circulation is about restoring quality of life, mobility and peace of mind. With 7+ years of dedicated experience, I provide advanced, gentle and effective vascular care: helping you walk without pain, saving limbs from amputation, and securing reliable dialysis access. রক্তসঞ্চালন ফিরিয়ে আনা মানে জীবনমান, চলাফেরা ও মানসিক শান্তি ফিরিয়ে দেওয়া। ৭ বছরের বেশি অভিজ্ঞতায় আমি আধুনিক, কোমল ও কার্যকর ভাসকুলার চিকিৎসা দিই: ব্যথাহীন হাঁটা, অঙ্গ কাটা পড়া থেকে রক্ষা এবং ডায়ালাইসিসের নির্ভরযোগ্য পথ।</p><p>Minimally invasive first, open surgery when it is the better choice for you. যেখানে সম্ভব, আধুনিক ও কম কাটাছেঁড়ার চিকিৎসা।</p><p>EVLA, Radiofrequency Ablation (RFA) and VenaSeal™ glue closure: minimal downtime, quick recovery.</p><p>AV fistula creation (including pediatric), permacath, fistuloplasty, and thrombectomy to rescue blocked fistulas.</p><p>Real cases and procedures. Patient images and videos are shared with their consent. বাস্তব কেস ও প্রসিডিউর। রোগীর ছবি ও ভিডিও তাঁদের সম্মতিতে প্রকাশিত।</p><p>Long-standing venous ulcer (CVI C6) treated with radiofrequency ablation: before, and one week after.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/030-sanovascularbd-com/gallery_1.webp" alt="Dr. Ibrahim Khalilullah clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/030-sanovascularbd-com/gallery_2.webp" alt="Dr. Ibrahim Khalilullah clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/030-sanovascularbd-com/gallery_3.webp" alt="Dr. Ibrahim Khalilullah clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>MS (Vascular Surgery), 2025</span></li><li><span class="edu-bullet"></span><span>MBBS, 2017</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            
+            <div class="zv-multi-imgs" style="max-width:760px;margin:26px auto 0;"><img src="../../assets/doctors/030-sanovascularbd-com/portrait.webp" alt="Dr. Ibrahim Khalilullah" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(29, 36, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">কনসালটেন্ট: ল্যাবএইড কার্ডিয়াক হাসপাতাল, ঢাকা ও কুইন্স হাসপাতাল, সিলেট</div><h2 class="zv-h2">My Approach to Patient Care</h2><div class="zv-prose"><p>Restoring blood circulation is about far more than surgical mechanics. It is about restoring quality of life, mobility and peace of mind: helping a patient walk without pain, saving a limb from amputation, or securing reliable access for life-sustaining dialysis.</p></div><div class="zv-grid-2"><article class="zv-card"><p>MS (Vascular Surgery), 2025 · Bangladesh Medical University (BMU), Shahbag, Dhaka</p></article><article class="zv-card"><p>MBBS, 2017 · Jalalabad Ragib-Rabeya Medical College, Sylhet</p></article><article class="zv-card"><p>BM&amp;DC Reg. No. A-87182</p></article><article class="zv-card"><p>Consultant at Labaid Cardiac Hospital, Dhaka and Queen&#x27;s Hospital, Sylhet</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(244, 247, 252);--sec-fg:rgb(29, 36, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">যেখানে সম্ভব, আধুনিক ও কম কাটাছেঁড়ার চিকিৎসা।</div><h2 class="zv-h2">Our Vascular Services</h2><div class="zv-prose"><p>Minimally invasive first, open surgery when it is the better choice for you.</p><p>EVLA, Radiofrequency Ablation (RFA) and VenaSeal™ glue closure: minimal downtime, quick recovery.</p><p>AV fistula creation (including pediatric), permacath, fistuloplasty, and thrombectomy to rescue blocked fistulas.</p><p>Revascularization and wound care for diabetic and venous ulcers, to heal wounds and avoid amputation.</p><p>Angiography, balloon angioplasty and stenting, bypass grafting, acute limb ischemia, and carotid disease.</p><p>Aortic and arterial aneurysms, emergency repair of vascular injuries, AVM and vascular tumors.</p></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(29, 36, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">আমাদের কাজের বাস্তব মুহূর্ত। রোগীর ছবি তাঁদের সম্মতিতে প্রকাশিত।</div><h2 class="zv-h2">In the Operating Room &amp; Clinic</h2><div class="zv-prose"><p>Real moments from our work. Patient images are shared with their consent.</p></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(244, 247, 252);--sec-fg:rgb(29, 36, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">বাস্তব কেস ও প্রসিডিউর। রোগীর ছবি ও ভিডিও তাঁদের সম্মতিতে প্রকাশিত।</div><h2 class="zv-h2">Results &amp; Procedure Videos</h2><div class="zv-prose"><p>Real cases and procedures. Patient images and videos are shared with their consent.</p><p>Long-standing venous ulcer (CVI C6) treated with radiofrequency ablation: before, and one week after.</p><p>Animation showing how RFA closes a leaking varicose vein from the inside.</p><p>Duplex-guided RFA procedure for varicose vein treatment.</p><p>Angiogram before and after fistuloplasty, restoring flow in a blocked dialysis fistula.</p><p>Contrast study of the leg arteries to map blockages and plan treatment.</p></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(29, 36, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Sat–Wed: 10 AM–1 PM &amp; 5–7 PM · Thu &amp; Fri closed</div><h2 class="zv-h2">Chambers &amp; Appointment</h2><div class="zv-prose"><p>House 1, Road 4, Dhanmondi, Dhaka 1205 Level 4, Room 424 Sat–Wed: 10 AM–1 PM &amp; 5–7 PM · Thu &amp; Fri closed Serial: 10606 · 01302995599 Open in Google Maps →</p><p>Subidbazar, Sylhet Level 2, Room 207 Every Thursday &amp; Friday Serial: 01711434051</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:10606">10606</a><a class="zv-btn zv-btn-primary" href="tel:01302995599">01302995599</a></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(244, 247, 252);--sec-fg:rgb(29, 36, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">ফর্ম পূরণ করলে আপনার অনুরোধসহ হোয়াটসঅ্যাপ খুলবে। আমরা সময় নিশ্চিত করব।</div><h2 class="zv-h2">Request an Appointment</h2><div class="zv-prose"><p>Fill in the form and it opens WhatsApp with your request. Our team will confirm your time.</p><p>⚠ For emergencies (sudden cold painful limb, severe bleeding) go to the nearest emergency department.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">WhatsApp →</a></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(29, 36, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">General education only, not a substitute for examination.</div><h2 class="zv-h2">Patient Guides</h2><div class="zv-prose"><p>General education only, not a substitute for examination.</p></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(29, 36, 51);"><div class="zv-wrap">
+            <h2 class="zv-h2">Vascular Blog for Patients</h2><div class="zv-prose"><p>Plain-language articles on vascular health. General education only, not a substitute for examination.</p><p>আমাদের পা থেকে রক্তকে মাধ্যাকর্ষণ শক্তির বিরুদ্ধে ওপরের দিকে (হৃৎপিণ্ডে) ঠেলে তুলতে হয়। এর জন্য পায়ের রক্তনালী বা রগের ভেতরের ছোট ছোট ভাল্ভ এবং কাফ মাসল (Calf muscle pump) পাম্পের মতো কাজ করে।</p><p>কিন্তু যখন কেউ একটানা অনেকক্ষণ দাঁড়িয়ে বা বসে কাজ করেন:</p><p>ভ্যারিকোস ভেইন কেবল সৌন্দর্যের সমস্যা নয়। আপনি যদি ঝুঁকিপূর্ণ পেশায় থাকেন, তবে নিচের লক্ষণগুলো দেখা দিলে সতর্ক হোন:</p><p>আপনার পেশা যদি দীর্ঘক্ষণ দাঁড়িয়ে বা বসে করার মতো হয়, তবে প্রতিদিনের কিছু অভ্যাসে এই ঝুঁকি কমানো যায়:</p><p>জীবনযাত্রার পরিবর্তন বা কম্প্রেশন মোজায় কাজ না হলে, সার্জারির জন্য আর অপারেশন থিয়েটার বা চিড় কেটে রক্তনালী বা রগ টেনে বের করার প্রয়োজন হয় না। বর্তমানে আধুনিক ও ব্যথামুক্ত চিকিৎসা রয়েছে:</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">ভাস্কুলার সার্জারি বিভাগের সেবাসমূহ</a><a class="zv-btn zv-btn-primary" href="https://wa.me/8801302995599">০১৩০২ ৯৯ ৫৫ ৯৯ (WhatsApp)</a></div><div class="zv-grid-3"><article class="zv-card"><p>Post Thrombotic Syndrome এর চিকিৎসা (4 layer Bandage, Venous Stenting, Balloon Angioplasty)</p></article><article class="zv-card"><p>Vascular Malformation (VM, AVM)-এর আধুনিক চিকিৎসা (Selective Chemical embolisation, Duplex guided foam sclerotherapy, Excision)</p></article><article class="zv-card"><p>Graduated Elastic Compression Stocking, Pneumatic Compression Device, Lifestyle modification</p></article></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(244, 247, 252);--sec-fg:rgb(29, 36, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Quick answers to common questions about vascular care.</div><h2 class="zv-h2">Frequently Asked Questions</h2><div class="zv-prose"><p>Quick answers to common questions about vascular care.</p></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Ibrahim Khalilullah.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Varicose Vein Treatment ভেরিকোজ ভেইনের চিকিৎসা</h3>
-              <p>EVLA, Radiofrequency Ablation (RFA) and VenaSeal™ glue closure: minimal downtime, quick recovery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>AV Fistula &amp; Dialysis Access ডায়ালাইসিস ফিস্টুলা</h3>
-              <p>AV fistula creation (including pediatric), permacath, fistuloplasty, and thrombectomy to rescue blocked fistulas.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Diabetic Foot &amp; Limb Salvage ডায়াবেটিক ফুট ও অঙ্গ রক্ষা</h3>
-              <p>Revascularization and wound care for diabetic and venous ulcers, to heal wounds and avoid amputation.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Arterial Disease (PAD, CLI) ধমনীর রোগ</h3>
-              <p>Angiography, balloon angioplasty and stenting, bypass grafting, acute limb ischemia, and carotid disease.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Aneurysm &amp; Vascular Trauma অ্যানিউরিজম ও ট্রমা</h3>
-              <p>Aortic and arterial aneurysms, emergency repair of vascular injuries, AVM and vascular tumors.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>DVT, Lymphoedema &amp; Duplex ডিভিটি, ফোলা ও ডুপ্লেক্স</h3>
-              <p>DVT and post-thrombotic care, lymphoedema, thoracic outlet syndrome, vasculitis, embolization and vascular duplex study.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Vasculogenic Erectile Dysfunction ভাস্কুলার ইরেকটাইল ডিসফাংশন</h3>
-              <p>Specialized diagnostics—including penile duplex ultrasound and angiograms—pinpoint the specific blood-flow cause, guiding modern, tailored treatments to restore function and confidence. Options range from targeted therapies (ICI, P-Shot, and Stem Cell Therapy) to advanced endovascular solutions for arterial insufficiency or venous leaks.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Venous Ulcer Healed in 1 Week After RFA RFA-এর ১ সপ্তাহে ভেনাস আলসার সেরে ওঠা</h3>
-              <p>Long-standing venous ulcer (CVI C6) treated with radiofrequency ablation: before, and one week after.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>How Radiofrequency Ablation Works রেডিওফ্রিকোয়েন্সি অ্যাব্লেশন (RFA) যেভাবে কাজ করে</h3>
-              <p>Animation showing how RFA closes a leaking varicose vein from the inside.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Radiofrequency Ablation (RFA) for Varicose Veins ভেরিকোজ ভেইনের RFA অপারেশন</h3>
-              <p>Duplex-guided RFA procedure for varicose vein treatment.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Peripheral Angiogram (PAG) পেরিফেরাল অ্যাঞ্জিওগ্রাম (PAG)</h3>
-              <p>Contrast study of the leg arteries to map blockages and plan treatment.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>৫. জরুরি ভাস্কুলার সার্জারি</h3>
-              <p>দুর্ঘটনায় রক্তনালী কেটে গেলে জরুরি চিকিৎসা ও অপারেশন হঠাৎ হাত-পা ফুলে যাওয়া ও Deep Vein Thrombosis (DVT)-এর চিকিৎসা হাত-পায়ের রক্তপ্রবাহ বাধাগ্রস্ত হলে জরুরি চিকিৎসা (Acute Limb Ischemia) জরুরী প্রয়োজনে: ০১৩০২ ৯৯ ৫৫ ৯৯ (WhatsApp)</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(29, 36, 51);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Dhaka · Labaid Cardiac Hospital</h3><p>House 1, Road 4, Dhanmondi, Dhaka 1205 Level 4, Room 424 Sat–Wed: 10 AM–1 PM &amp; 5–7 PM · Thu &amp; Fri closed শনি–বুধ: সকাল ১০টা–দুপুর ১টা ও বিকাল ৫টা–সন্ধ্যা ৭টা · বৃহস্পতি ও শুক্র বন্ধ Serial: 10606 · 01302995599 Open in Google Maps →</p></div><div class="zv-chamber-box"><h3>Sylhet · Queen&#x27;s Hospital</h3><p>Subidbazar, Sylhet Level 2, Room 207 Every Thursday &amp; Friday প্রতি বৃহস্পতি ও শুক্রবার Serial: 01711434051</p></div><div class="zv-chamber-box"><h3>রোগী দেখার সময়</h3><p>সকাল ১০টা – দুপুর ১টা এবং বিকেল ৫টা – সন্ধ্যা ৭টা (বৃহস্পতিবার ও শুক্রবার বন্ধ)। ৪র্থ তলা (রুম নং ৪২৪)। ল্যাবএইড কার্ডিয়াক হাসপাতাল , বাড়ি ১, রোড ৪, ধানমন্ডি, ঢাকা ১২০৫। সিরিয়ালের জন্য কল করুন: ১০৬০৬</p></div><div class="zv-chamber-box"><h3>In the Operating Room &amp; Clinic অপারেশন থিয়েটার ও চেম্বারে</h3><p>Real moments from our work. Patient images are shared with their consent. আমাদের কাজের বাস্তব মুহূর্ত। রোগীর ছবি তাঁদের সম্মতিতে প্রকাশিত।</p></div><div class="zv-chamber-box"><h3>Chambers &amp; Appointment চেম্বার ও সিরিয়াল</h3><p>House 1, Road 4, Dhanmondi, Dhaka 1205 Level 4, Room 424 Sat–Wed: 10 AM–1 PM &amp; 5–7 PM · Thu &amp; Fri closed শনি–বুধ: সকাল ১০টা–দুপুর ১টা ও বিকাল ৫টা–সন্ধ্যা ৭টা · বৃহস্পতি ও শুক্র বন্ধ Serial: 10606 · 01302995599 Open in Google Maps →</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01302995599">&#128222; 01302995599</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01711434051">&#128222; 01711434051</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:10606">&#128222; 10606</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Dhaka · Labaid Cardiac Hospital</h3>
-              <p>House 1, Road 4, Dhanmondi, Dhaka 1205 Level 4, Room 424 Sat–Wed: 10 AM–1 PM &amp; 5–7 PM · Thu &amp; Fri closed শনি–বুধ: সকাল ১০টা–দুপুর ১টা ও বিকাল ৫টা–সন্ধ্যা ৭টা · বৃহস্পতি ও শুক্র বন্ধ Serial: 10606 · 01302995599 Open in Google Maps →</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01302995599">&#128222; 01302995599</a><a class="btn btn-outline btn-sm" href="tel:01711434051">&#128222; 01711434051</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Sylhet · Queen&#x27;s Hospital</h3>
-              <p>Subidbazar, Sylhet Level 2, Room 207 Every Thursday &amp; Friday প্রতি বৃহস্পতি ও শুক্রবার Serial: 01711434051</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01302995599">&#128222; 01302995599</a><a class="btn btn-outline btn-sm" href="tel:01711434051">&#128222; 01711434051</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>রোগী দেখার সময়</h3>
-              <p>সকাল ১০টা – দুপুর ১টা এবং বিকেল ৫টা – সন্ধ্যা ৭টা (বৃহস্পতিবার ও শুক্রবার বন্ধ)। ৪র্থ তলা (রুম নং ৪২৪)। ল্যাবএইড কার্ডিয়াক হাসপাতাল , বাড়ি ১, রোড ৪, ধানমন্ডি, ঢাকা ১২০৫। সিরিয়ালের জন্য কল করুন: ১০৬০৬</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01302995599">&#128222; 01302995599</a><a class="btn btn-outline btn-sm" href="tel:01711434051">&#128222; 01711434051</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>In the Operating Room &amp; Clinic অপারেশন থিয়েটার ও চেম্বারে</h3>
-              <p>Real moments from our work. Patient images are shared with their consent. আমাদের কাজের বাস্তব মুহূর্ত। রোগীর ছবি তাঁদের সম্মতিতে প্রকাশিত।</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01302995599">&#128222; 01302995599</a><a class="btn btn-outline btn-sm" href="tel:01711434051">&#128222; 01711434051</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chambers &amp; Appointment চেম্বার ও সিরিয়াল</h3>
-              <p>House 1, Road 4, Dhanmondi, Dhaka 1205 Level 4, Room 424 Sat–Wed: 10 AM–1 PM &amp; 5–7 PM · Thu &amp; Fri closed শনি–বুধ: সকাল ১০টা–দুপুর ১টা ও বিকাল ৫টা–সন্ধ্যা ৭টা · বৃহস্পতি ও শুক্র বন্ধ Serial: 10606 · 01302995599 Open in Google Maps →</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01302995599">&#128222; 01302995599</a><a class="btn btn-outline btn-sm" href="tel:01711434051">&#128222; 01711434051</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chambers &amp; Appointment চেম্বার ও সিরিয়াল</h3>
-              <p>Subidbazar, Sylhet Level 2, Room 207 Every Thursday &amp; Friday প্রতি বৃহস্পতি ও শুক্রবার Serial: 01711434051</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01302995599">&#128222; 01302995599</a><a class="btn btn-outline btn-sm" href="tel:01711434051">&#128222; 01711434051</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Ibrahim Khalilullah&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Ibrahim Khalilullah" data-wa="https://wa.me/8801302995599" data-phone="01302995599">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Dhaka · Labaid Cardiac Hospital">Dhaka · Labaid Cardiac Hospital</option><option value="Sylhet · Queen&#x27;s Hospital">Sylhet · Queen&#x27;s Hospital</option><option value="রোগী দেখার সময়">রোগী দেখার সময়</option><option value="In the Operating Room &amp; Clinic অপারেশন থিয়েটার ও চেম্বারে">In the Operating Room &amp; Clinic অপারেশন থিয়েটার ও চেম্বারে</option><option value="Chambers &amp; Appointment চেম্বার ও সিরিয়াল">Chambers &amp; Appointment চেম্বার ও সিরিয়াল</option><option value="Chambers &amp; Appointment চেম্বার ও সিরিয়াল">Chambers &amp; Appointment চেম্বার ও সিরিয়াল</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Dhaka · Labaid Cardiac Hospital">Dhaka · Labaid Cardiac Hospital</option><option value="Sylhet · Queen&#x27;s Hospital">Sylhet · Queen&#x27;s Hospital</option><option value="রোগী দেখার সময়">রোগী দেখার সময়</option><option value="In the Operating Room &amp; Clinic অপারেশন থিয়েটার ও চেম্বারে">In the Operating Room &amp; Clinic অপারেশন থিয়েটার ও চেম্বারে</option><option value="Chambers &amp; Appointment চেম্বার ও সিরিয়াল">Chambers &amp; Appointment চেম্বার ও সিরিয়াল</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:01302995599">&#128222; 01302995599</a><a class="phone-chip" href="tel:01711434051">&#128222; 01711434051</a><a class="phone-chip" href="tel:10606">&#128222; 10606</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-        <section class="section" id="reviews">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Patient Feedback</span>
-              <h2 class="section-title">What Patients Say</h2>
-            </div>
-            <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Restoring blood circulation is about far more than surgical mechanics. It is about restoring quality of life, mobility and peace of mind: helping a patient walk without pain, saving a limb from amputation, or securing reliable access for life-sustaining dialysis. রক্তসঞ্চালন ফিরিয়ে আনা শুধু অস্ত্রোপচার নয়; এটি রোগীর জীবনমান, চলাফেরা ও মানসিক শান্তি ফিরিয়ে দেওয়া। ব্যথাহীন হাঁটা, অঙ্গ কাটা পড়া থেকে রক্ষা, কিংবা ডায়ালাইসিসের নির্ভরযোগ্য পথ তৈরি, এটাই আমাদের লক্ষ্য।&rdquo;</p>
-          <div class="testimonial-author">&mdash; Verified Patient</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;General education only, not a substitute for examination.&rdquo;</p>
-          <div class="testimonial-author">&mdash; Verified Patient</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Visible twisted veins, heaviness, night cramps, swelling, skin darkening or an ulcer near the ankle are signs of venous disease. A duplex scan maps the faulty veins. Most patients can be treated with laser, radiofrequency or VenaSeal™ and walk the same day. Compression stockings and leg elevation help symptoms but do not remove diseased veins.&rdquo;</p>
-          <div class="testimonial-author">&mdash; Verified Patient</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Check both feet daily, wear well-fitted shoes, never walk barefoot, keep sugar controlled, and do not ignore a small blister or cut. See a vascular surgeon early if a wound is slow to heal, the foot is cold, pale or painful at rest, or there is black skin. Restoring blood flow is often what saves the limb.&rdquo;</p>
-          <div class="testimonial-author">&mdash; Verified Patient</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Do not take blood pressure, draw blood or carry heavy weight on the fistula arm. Feel for the &quot;thrill&quot; daily; if it weakens or stops, or the arm swells or becomes painful, contact us immediately. A narrowed or blocked fistula can often be reopened with balloon fistuloplasty or thrombectomy without making a new one.&rdquo;</p>
-          <div class="testimonial-author">&mdash; Verified Patient</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Calf pain that appears on walking and eases on rest (claudication), cold feet, hair loss, non-healing toe wounds, or rest pain at night can mean blocked leg arteries. Smoking cessation, sugar, pressure and cholesterol control, and a walking program are the base; angioplasty, stenting or bypass restore flow when needed.&rdquo;</p>
-          <div class="testimonial-author">&mdash; Verified Patient</div>
-        </article></div>
-          </div>
-        </section>
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>কখন ভাস্কুলার সার্জনের কাছে যাবেন?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">পায়ের ব্যথা বা ফুলে যাওয়াকে কাজের স্বাভাবিক ক্লান্তি ভেবে অবহেলা করবেন না। পায়ে কালচে দাগ, মাংসপেশিতে তীব্র টান বা ঘা (Venous Ulcer) দেখা দিলে দেরি না করে দ্রুত একজন অভিজ্ঞ ভাস্কুলার অ্যান্ড এন্ডোভেনাস সার্জনের (Vascular and Endovascular Surgeon) পরামর্শ নিন। ডুপ্লেক্স আল্ট্রাসাউন্ড (Duplex Ultrasound) পরীক্ষার মাধ্যমে রক্তনালী বা রগের সঠিক অবস্থা নির্ণয় করে আধুনিক চিকিৎসা গ্রহণ করুন।</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Ibrahim Khalilullah ডা. ইব্রাহীম খলিলুল্লাহ্</h3><p>Consultant Vascular &amp; Endovascular Surgeon কনসালটেন্ট ভাসকুলার ও এন্ডোভাসকুলার সার্জন Labaid Cardiac Hospital, Dhanmondi, Dhaka ল্যাবএইড কার্ডিয়াক হাসপাতাল, ধানমন্ডি, ঢাকা</p><p>Vascular · Endovascular · Limb Salvage ভাসকুলার · এন্ডোভাসকুলার · অঙ্গ রক্ষা</p><p>Restoring blood circulation is about restoring quality of life, mobility and peace of mind. With 7+ years of dedicated experience, I provide advanced, gentle and effective vascular care: helping you walk without pain, saving limbs from amputation, and securing reliable dialysis access. রক্তসঞ্চালন ফিরিয়ে আনা মানে জীবনমান, চলাফেরা ও মানসিক শান্তি ফিরিয়ে দেওয়া। ৭ বছরের বেশি অভিজ্ঞতায় আমি আধুনিক, কোমল ও কার্যকর ভাসকুলার চিকিৎসা দিই: ব্যথাহীন হাঁটা, অঙ্গ কাটা পড়া থেকে রক্ষা এবং ডায়ালাইসিসের নির্ভরযোগ্য পথ।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Vascular Blog for Patients রোগীদের জন্য ভাস্কুলার ব্লগ</h3><p>Plain-language articles on vascular health. General education only, not a substitute for examination. রক্তনালীর স্বাস্থ্য নিয়ে সহজ ভাষায় লেখা। এটি সাধারণ তথ্য, পরীক্ষার বিকল্প নয়।</p><p>দীর্ঘক্ষণ দাঁড়িয়ে বা বসে কাজ করা পেশাজীবীদের ভ্যারিকোস ভেইন (Varicose Veins): কারণ, লক্ষণ ও আধুনিক চিকিৎসা</p><p>দীর্ঘক্ষণ দাঁড়িয়ে বা বসে কাজ করলে কেন এই সমস্যা হয়?</p><p>আমাদের পা থেকে রক্তকে মাধ্যাকর্ষণ শক্তির বিরুদ্ধে ওপরের দিকে (হৃৎপিণ্ডে) ঠেলে তুলতে হয়। এর জন্য পায়ের রক্তনালী বা রগের ভেতরের ছোট ছোট ভাল্ভ এবং কাফ মাসল (Calf muscle pump) পাম্পের মতো কাজ করে।</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Ibrahim Khalilullah</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Vascular &amp; Endovascular Surgery (ভাস্কুলার সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 01302995599 / 01711434051</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Ibrahim Khalilullah</h3>
+          <div style="font-size:14px;color:#94a3b8;">Vascular &amp; Endovascular Surgery (ভাস্কুলার সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 01302995599 / 01711434051</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/share/1dj5es4LWA/" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.instagram.com/sanovascular" target="_blank" rel="noopener">Instagram Profile &#8599;</a></li><li><a href="https://sanovascularbd.com" target="_blank" rel="noopener">Original Site (sanovascularbd.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://sanovascularbd.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (sanovascularbd.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Ibrahim Khalilullah. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:01302995599">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801302995599" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

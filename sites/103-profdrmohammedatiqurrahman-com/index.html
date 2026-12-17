@@ -7,367 +7,163 @@
   <meta name="description" content="Prof. Dr. Muhammed Atiqur Rahman — Professor of Respiratory Medicine, Dhaka Medical College &amp; Hospital. Senior Consultant (Pulmonology), Labaid Specialized Hospital, Dhanmondi. MBBS (DMC), MD (Chest Diseases), FCCP (America).">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;family=Noto+Serif+Bengali:wght@300;400;500;600;700;800;900&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0e7490;
-      --accent-dark: #155e75;
-      --accent-soft: #ecfeff;
-      --accent-rgb: 14, 116, 144;
+      --site-bg: #ffffff;
+      --site-fg: rgb(107, 99, 117);
+      --site-hdr-bg: rgba(255, 255, 255, 0.92);
+      --site-hdr-fg: #0f172a;
+      --site-accent: #0047e5;
+      --site-accent-fg: #ffffff;
+      --site-radius: 10px;
+      --site-card-radius: 16px;
+      --site-font-body: Inter, "Noto Serif Bengali", serif, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Inter, "Noto Serif Bengali", serif, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #103 &bull; Source: profdrmohammedatiqurrahman.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#103 &bull; Original Design Preserved &amp; Upgraded from profdrmohammedatiqurrahman.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://profdrmohammedatiqurrahman.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://profdrmohammedatiqurrahman.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.R</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. Muhammed Atiqur Rahman</div>
-          <div class="brand-spec">Respiratory &amp; Chest Medicine &bull; বক্ষব্যাধি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.R</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. Muhammed Atiqur Rahman</div>
+          <div class="zv-brand-spec">Respiratory &amp; Chest Medicine &bull; বক্ষব্যাধি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">About Doctor</a><a href="#chambers">Breathing Exercise</a><a href="#chambers">Chest Diseases</a><a href="#chambers">Diagnostic Tests</a><a href="#chambers">Lung Screener</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:09611530530">Call 09611530530</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:09611530530">09611530530</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">বক্ষব্যাধি &bull; Respiratory &amp; Chest Medicine</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. Muhammed Atiqur Rahman</p>
-          <h1 class="hero-title">Prof. Dr. Muhammed Atiqur Rahman</h1>
-          <p class="hero-designation">Prof. Dr. Muhammed Atiqur Rahman | Pulmonologist &amp; Chest Specialist in Dhaka</p>
-          <div class="degree-tags"><span class="degree-tag">MBBS (DMC), MD (Chest), FCCP (USA)</span><span class="degree-tag">MBBS (DMC)</span><span class="degree-tag">MD (Chest Diseases)</span><span class="degree-tag">American Fellow</span></div>
-          <p class="hero-sub">Prof. Dr. Muhammed Atiqur Rahman — Professor of Respiratory Medicine, Dhaka Medical College &amp; Hospital. Senior Consultant (Pulmonology), Labaid Specialized Hospital, Dhanmondi. MBBS (DMC), MD (Chest Diseases), FCCP (America).</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:09611530530">&#128222; Call Serial: 09611530530</a><a class="btn btn-whatsapp" href="https://wa.me/8809611530530" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Respiratory &amp; Chest Medicine (বক্ষব্যাধি)</span><span><strong>Primary Chamber:</strong> Chamber Hours at Labaid</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/103-profdrmohammedatiqurrahman-com/portrait.png" alt="Prof. Dr. Muhammed Atiqur Rahman" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.R</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. Muhammed Atiqur Rahman</div>
-              <div class="portrait-caption-sub">Respiratory &amp; Chest Medicine</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:#ffffff;--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">Senior Pulmonologist &amp; Chest Specialist</div><h1 class="zv-h1">Prof. Dr. Muhammed Atiqur Rahman</h1><div class="zv-degrees"><span class="zv-degree-pill">MBBS (DMC), MD (Chest), FCCP (USA)</span><span class="zv-degree-pill">MBBS (DMC)</span><span class="zv-degree-pill">MD (Chest Diseases)</span><span class="zv-degree-pill">American Fellow</span></div><div class="zv-prose"><p>Professor, Department of Respiratory Medicine at Dhaka Medical College &amp; Hospital (DMCH) &amp; Senior Consultant at Labaid Specialized Hospital, Dhanmondi.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:09611530530">&#128222; 09611530530</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8809611530530" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/103-profdrmohammedatiqurrahman-com/m_b51d01086a.png" alt="Prof. Dr. Muhammed Atiqur Rahman - Pulmonologist &amp; Chest Specialist" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. Muhammed Atiqur Rahman</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Labaid Specialized Hospital, Dhanmondi</p><p>House 1 &amp; 6, Road 4, Mirpur Road, Dhanmondi, Dhaka</p><p>Professor, Department of Respiratory Medicine at Dhaka Medical College &amp; Hospital (DMCH) &amp; Senior Consultant at Labaid Specialized Hospital , Dhanmondi.</p><p>Prof. Dr. Muhammed Atiqur Rahman is an acclaimed Pulmonologist and Respiratory Medicine Specialist in Dhaka with over 22 years of clinical excellence. Committed to providing evidence-based, compassionate care for complex asthma, COPD, chronic persistent cough, tuberculosis, sleep apnea, and interventional bronchoscopy.</p><p>Advanced management of chronic asthma, COPD, ILD, lung infections and pulmonary rehabilitation.</p><p>Video fiberoptic bronchoscopy, pleural fluid drainage, BAL washings, and biopsy procedures.</p><p>অ্যাজমা, সিওপিডি, বুক চেপে ধরা এবং দীর্ঘস্থায়ী কাশির পর ফুসফুসকে পূর্ণ শক্তিতে ফিরিয়ে আনতে আন্তর্জাতিক গাইডলাইন অনুযায়ী বিশেষজ্ঞ ডাক্তারের নির্দেশিত শ্বাস-প্রশ্বাসের অনুশীলন।</p><p>বক্স ব্রিদিং (ফুসফুস সম্প্রসারণ ও স্ট্রেস রিলিফ)</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/103-profdrmohammedatiqurrahman-com/gallery_1.png" alt="Prof. Dr. Muhammed Atiqur Rahman clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>About Doctor</span></li><li><span class="edu-bullet"></span><span>Breathing Exercise</span></li><li><span class="edu-bullet"></span><span>Chest Diseases &amp; Care</span></li><li><span class="edu-bullet"></span><span>Diagnostic Tests</span></li><li><span class="edu-bullet"></span><span>Asthma &amp; COPD Screener</span></li><li><span class="edu-bullet"></span><span>Inhaler Technique Guide</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>Patients Treated</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(251, 252, 254);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-eyebrow">22+ Years</div><h2 class="zv-h2">Prof. Dr. Muhammed Atiqur Rahman</h2><div class="zv-prose"><p>Prof. Dr. Muhammed Atiqur Rahman is an acclaimed Pulmonologist and Respiratory Medicine Specialist in Dhaka with over 22 years of clinical excellence. Committed to providing evidence-based, compassionate care for complex asthma, COPD, chronic persistent cough, tuberculosis, sleep apnea, and interventional bronchoscopy.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View Full Profile &amp; Biography</a></div><div class="zv-grid-2"><article class="zv-card"><h3>Comprehensive Chest Care</h3><p>Advanced management of chronic asthma, COPD, ILD, lung infections and pulmonary rehabilitation.</p></article><article class="zv-card"><h3>Interventional Pulmonology</h3><p>Video fiberoptic bronchoscopy, pleural fluid drainage, BAL washings, and biopsy procedures.</p></article><article class="zv-card"><h3>Sleep Apnea &amp; Snoring Lab</h3><p>Polysomnography (Sleep Study), CPAP titration therapy, and nocturnal airway health care.</p></article><article class="zv-card"><h3>Chamber Hours at Labaid</h3><p>Saturday – Thursday: 5:00 PM – 9:00 PM (Friday Closed). Chamber serial prior booking advised.</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/103-profdrmohammedatiqurrahman-com/m_06ed83aaa0.png" alt="Prof. Dr. Muhammed Atiqur Rahman - Pulmonologist &amp; Chest Specialist in Dhaka" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:#ffffff;--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PULMONARY REHABILITATION &amp; LUNG EXERCISE</div><h2 class="zv-h2">ফুসফুসের কার্যক্ষমতা বৃদ্ধির ইন্টারেক্টিভ ব্রিদিং এক্সারসাইজ</h2><div class="zv-prose"><p>অ্যাজমা, সিওপিডি, বুক চেপে ধরা এবং দীর্ঘস্থায়ী কাশির পর ফুসফুসকে পূর্ণ শক্তিতে ফিরিয়ে আনতে আন্তর্জাতিক গাইডলাইন অনুযায়ী বিশেষজ্ঞ ডাক্তারের নির্দেশিত শ্বাস-প্রশ্বাসের অনুশীলন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Sound On</a><a class="zv-btn zv-btn-outline" href="#chambers">Start Exercise (শুরু করুন)</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Pursed-Lip Breathing</h3><p>সবচেয়ে দ্রুত কার্যকর</p></article><article class="zv-card"><h3>Box Breathing (4-4-4-4)</h3><p>ফুসফুসের ক্ষমতা বৃদ্ধি</p></article><article class="zv-card"><h3>4-7-8 Relaxing Method</h3><p>স্নায়ু ও শ্বাসনালী শিথিলকরণ</p></article><article class="zv-card"><h3>Diaphragmatic Breathing</h3><p>প্রধান শ্বাস-পেশি শক্তিশালীকরণ</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/103-profdrmohammedatiqurrahman-com/m_06ed83aaa0.png" alt="0" loading="lazy" onerror="this.remove()"><h3>0</h3><p>Pursed-Lip Breathing</p></article></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(251, 252, 254);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CLINICAL EXPERTISE &amp; SERVICES</div><h2 class="zv-h2">Specialized Respiratory &amp; Chest Conditions</h2><div class="zv-prose"><p>Providing evidence-based diagnostic evaluation, long-term therapeutic care, and personalized pulmonary health management.</p><p>ফুসফুসের সঠিক কার্যকারিতা নিশ্চিত করতে বিশেষজ্ঞ বক্ষব্যাধি ডাক্তারের পরামর্শ নিন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">সিরিয়াল বুকিং করুন</a><a class="zv-btn zv-btn-primary" href="tel:09611530530">09611-530530</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Bronchial Asthma &amp; Allergy</h3><p>COMMON &amp; TREATABLE</p></article><article class="zv-card"><h3>COPD (Chronic Bronchitis &amp; Emphysema)</h3><p>CHRONIC CARE</p></article><article class="zv-card"><h3>Tuberculosis (TB) &amp; Chest Infections</h3><p>CURABLE DISEASE</p></article><article class="zv-card"><h3>Pneumonia &amp; Severe Lung Infection</h3><p>URGENT CARE</p></article><article class="zv-card"><h3>Sleep Apnea &amp; Snoring Disorders</h3><p>SLEEP MEDICINE</p></article><article class="zv-card"><h3>Interstitial Lung Disease (ILD) &amp; Fibrosis</h3><p>SPECIALIZED FIELD</p></article><article class="zv-card"><h3>Chronic Cough &amp; Hemoptysis (Blood in Cough)</h3><p>RED FLAG SYMPTOM</p></article><article class="zv-card"><h3>Pleural Effusion (Fluid Around Lungs)</h3><p>PROCEDURAL CARE</p></article><article class="zv-card"><h3>Lung Cancer Early Screening &amp; Evaluation</h3><p>EARLY DETECTION</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">ADVANCED INVESTIGATIONS</div><h2 class="zv-h2">Pulmonary Diagnostic &amp; Procedural Services</h2><div class="zv-prose"><p>Accurate diagnosis is the cornerstone of effective respiratory care. Explore our specialized pulmonary function tests and clinical procedures.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Spirometry &amp; PFT স্পাইরোমেট্রি ও পিএফটি</a><a class="zv-btn zv-btn-outline" href="#chambers">Bronchoscopy ভিডিও ব্রঙ্কোস্কোপি</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>Spirometry &amp; Pulmonary Function Test (PFT)</h3><p>SELECT DIAGNOSTIC TEST:</p></article></div>
+            </div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:#ffffff;--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">FREE PATIENT SCREENING TOOL</div><h2 class="zv-h2">Interactive Respiratory Health Self-Assessment</h2><div class="zv-prose"><p>ক্লিনিক্যালি স্বীকৃত নির্দেশিকার ওপর ভিত্তি করে তৈরি। নিজের লক্ষণগুলো যাচাই করে ফুসফুসের বর্তমান অবস্থা এবং করণীয় সম্পর্কে দ্রুত ধারণা নিন।</p><p>উত্তর দিতে নিচের ৫টি প্রশ্নের প্রতিটি থেকে একটি অপশন নির্বাচন করুন (GINA Guidelines-aligned)।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Asthma Control Test (ACT)</a><a class="zv-btn zv-btn-outline" href="#chambers">COPD &amp; Smoker’s Lung Screener</a></div>
+            </div>
+            
+            </div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">PATIENT EDUCATION &amp; SAFETY GUIDE</div><h2 class="zv-h2">ইনহেলার ও নেবুলাইজার ব্যবহারের সঠিক নিয়ম</h2><div class="zv-prose"><p>গবেষণায় দেখা গেছে ৭০-৮০% রোগী ভুল নিয়মে ইনহেলার ব্যবহার করায় কাঙ্ক্ষিত উপকার পান না। সঠিক টেকনিক জেনে ফুসফুসের সর্বোচ্চ সুরক্ষা নিশ্চিত করুন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">MDI with Spacer স্পেসারসহ ইনহেলার</a><a class="zv-btn zv-btn-outline" href="#chambers">DPI / Rotahaler রোটাহেলার ও ক্যাপসুল</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>স্পেসারসহ এমডিআই ইনহেলার ব্যবহারের নিয়ম</h3><p>সবচেয়ে কার্যকর ও প্রচলিত</p></article></div>
+            </div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-eyebrow">MEDICAL AWARENESS &amp; FACT CHECK</div><h2 class="zv-h2">ফুসফুস ও শ্বাসরোগ নিয়ে প্রচলিত ভুল ধারণা বনাম সত্য</h2><div class="zv-prose"><p>জনসচেতনতা বৃদ্ধি এবং সঠিক চিকিৎসা গ্রহণে সহায়তা করতে বক্ষব্যাধি বিশেষজ্ঞ অধ্যাপক ডা. মো. আতিকুর রহমানের ক্লিনিক্যাল তথ্যভিত্তিক দিকনির্দেশনা।</p><p>ভ্রান্ত তথ্যে বিশ্বাস না করে সঠিক সময়ে বক্ষব্যাধি বিশেষজ্ঞের মতামত নিয়ে নিজের ও পরিবারের ফুসফুস সুরক্ষিত রাখুন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">সকল ফ্যাক্ট (All)</a><a class="zv-btn zv-btn-outline" href="#chambers">ইনহেলার ও অ্যাজমা</a></div><div class="zv-grid-3"><article class="zv-card"><h3>ডাক্তারের বিশেষ পরামর্শ:</h3><p>ইনহেলার সম্পর্কিত ভ্রান্তি</p></article><article class="zv-card"><h3>ডাক্তারের বিশেষ পরামর্শ:</h3><p>প্রিভেন্টার ও নিয়ন্ত্রণ</p></article><article class="zv-card"><h3>ডাক্তারের বিশেষ পরামর্শ:</h3><p>স্লিপ মেডিসিন</p></article><article class="zv-card"><h3>ডাক্তারের বিশেষ পরামর্শ:</h3><p>লাইফস্টাইল ও ফিটনেস</p></article><article class="zv-card"><h3>ডাক্তারের বিশেষ পরামর্শ:</h3><p>সংক্রমণ ও নিরাময়</p></article><article class="zv-card"><h3>ডাক্তারের বিশেষ পরামর্শ:</h3><p>অ্যান্টিবায়োটিক সচেতনতা</p></article></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:#ffffff;--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PATIENT RECOVERY STORIES</div><h2 class="zv-h2">What Our Patients Say</h2><div class="zv-prose"><p>Discover real experiences and recovery feedback from patients treated by Prof. Dr. Muhammed Atiqur Rahman.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">All Reviews</a><a class="zv-btn zv-btn-outline" href="#chambers">Asthma &amp; Allergy</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Nusrat Jahan</h3><p>Asthma &amp; Allergy</p></article><article class="zv-card"><h3>Abul Kalam Azad</h3><p>Critical Pulmonology</p></article><article class="zv-card"><h3>Farhana Yasmin</h3><p>COPD &amp; Smoker Care</p></article><article class="zv-card"><h3>Tariqul Islam</h3><p>Asthma &amp; Allergy</p></article><article class="zv-card"><h3>Mahfuzur Rahman</h3><p>COPD &amp; Smoker Care</p></article><article class="zv-card"><h3>Dr. Anisur Rahman</h3><p>Chest Infections &amp; TB</p></article><article class="zv-card"><h3>Ashraful Alam</h3><p>Critical Pulmonology</p></article><article class="zv-card"><h3>Engineer S. M. Farhad</h3><p>Asthma &amp; Allergy</p></article><article class="zv-card"><h3>Kamrul Hasan Bhuiyan</h3><p>COPD &amp; Smoker Care</p></article><article class="zv-card"><h3>Shahana Begum</h3><p>Chest Infections &amp; TB</p></article></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(107, 99, 117);"><div class="zv-wrap">
+            <h2 class="zv-h2">Frequently Asked Questions</h2><div class="zv-prose"><p>Find answers to the most common questions regarding chamber visits, appointments, and respiratory consultations.</p></div><div class="zv-grid-3"><article class="zv-card"><p>Where is Prof. Dr. Muhammed Atiqur Rahman&#x27;s chamber located? The chamber is located at Labaid Specialized Hospital, Dhanmondi (House # 1 &amp; 6, Road # 4, Mirpur Road, Dhanmondi-32, Dhaka-1205, Bangladesh).</p></article><article class="zv-card"><p>What are the consultation hours and visiting days? Consultation hours are from 5:00 PM to 9:00 PM, Saturday through Thursday. The chamber is closed on Fridays.</p></article><article class="zv-card"><p>How can I book an appointment or get a chamber serial? You can book an appointment by calling 09611 530 530 or Labaid Hotline at 10606. You can also request a serial online through the appointment booking page.</p></article><article class="zv-card"><p>What pulmonary conditions does Prof. Dr. Muhammed Atiqur Rahman specialize in? Prof. Dr. Muhammed Atiqur Rahman specializes in Bronchial Asthma, COPD, Tuberculosis (TB), Pneumonia, Interventional Bronchoscopy, Interstitial Lung Disease (ILD), Pleural Effusion, Sleep Apnea, ARDS, and Chronic Cough investigation.</p></article><article class="zv-card"><p>What should I bring for my first chest / lung consultation? Please bring your previous medical records, recent Chest X-rays, HRCT scans, Spirometry (PFT) reports, blood test results, and all currently prescribed inhalers or medicines so the doctor can evaluate your condition comprehensively.</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. Muhammed Atiqur Rahman.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Comprehensive Chest Care</h3>
-              <p>Advanced management of chronic asthma, COPD, ILD, lung infections and pulmonary rehabilitation.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Interventional Pulmonology</h3>
-              <p>Video fiberoptic bronchoscopy, pleural fluid drainage, BAL washings, and biopsy procedures.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Sleep Apnea &amp; Snoring Lab</h3>
-              <p>Polysomnography (Sleep Study), CPAP titration therapy, and nocturnal airway health care.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>পার্সড-লিপ ব্রিদিং (অ্যাজমা ও সিওপিডি)</h3>
-              <p>নাক দিয়ে ধীরে ধীরে ২ সেকেন্ড শ্বাস নিন এবং ঠোঁট শিস দেওয়ার মতো গোল করে ৪ সেকেন্ডে ধীরে শ্বাস ছাড়ুন। এটি ফুসফুসে আটকে থাকা বাতাস সম্পূর্ণ বের করে দেয়।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Bronchial Asthma &amp; Allergy</h3>
-              <p>Expert diagnosis and personalized action plans for acute attacks, childhood and adult asthma, exercise-induced asthma, and allergic triggers. Wheezing sound in chest Difficulty breathing at night Tightness in the chest Persistent allergic cough</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>COPD (Chronic Bronchitis &amp; Emphysema)</h3>
-              <p>Comprehensive staging, pulmonary rehabilitation, smoking cessation guidance, and inhaler optimization to restore breathing capacity. Longstanding smoker’s cough Daily sputum production Shortness of breath on mild walking Frequent seasonal chest flare-ups</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Tuberculosis (TB) &amp; Chest Infections</h3>
-              <p>Early gene-expert &amp; sputum diagnosis, DOTS-compliant regimen supervision, and post-TB fibrosis and lung recovery management. Cough persisting &gt;2 weeks Low-grade evening fever Drenching night sweats Unexplained loss of weight and appetite</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Pneumonia &amp; Severe Lung Infection</h3>
-              <p>Targeted antibiotic therapy and hospital care protocols for bacterial, viral, atypical pneumonia, and post-viral lung consolidations. High fever with chills Cough with purulent green/yellow phlegm Sharp pleuritic chest pain with breathing Rapid shallow breathing</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Sleep Apnea &amp; Snoring Disorders</h3>
-              <p>Diagnosis of Obstructive Sleep Apnea (OSA) via Sleep Study (Polysomnography), CPAP therapy titration, and airway health management. Loud irregular snoring Choking or gasping awake at night Severe daytime drowsiness &amp; fatigue Morning headaches &amp; dry throat</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Interstitial Lung Disease (ILD) &amp; Fibrosis</h3>
-              <p>High-resolution CT correlation, autoimmune and environmental dust exposure evaluation, anti-fibrotic therapy, and ambulatory oxygen planning. Persistent dry cough without phlegm Progressive breathlessness over months Velcro-like crackles in lungs Clubbing of fingernails</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Chronic Cough &amp; Hemoptysis (Blood in Cough)</h3>
-              <p>Systematic clinical workup for cough lasting over 8 weeks, GERD-associated cough, bronchiectasis, and immediate hemoptysis control. Cough lasting months without relief Blood streaks or clots in sputum Throat clearing sensation Hoarseness of voice</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Lung Cancer Early Screening &amp; Evaluation</h3>
-              <p>Low-dose CT screening for high-risk smokers, pulmonary nodule follow-up, bronchoscopy biopsy referral, and multidisciplinary chest care. Change in long-standing smoker’s cough Unexplained shortness of breath Chest wall and shoulder pain Unintentional weight loss</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Asthma Control Test™ (অ্যাজমা কন্ট্রোল ক্যালকুলেটর)</h3>
-              <p>উত্তর দিতে নিচের ৫টি প্রশ্নের প্রতিটি থেকে একটি অপশন নির্বাচন করুন (GINA Guidelines-aligned)।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>স্পেসারসহ এমডিআই ইনহেলার ব্যবহারের নিয়ম</h3>
-              <p>স্পেসার ব্যবহার করলে ওষুধের কণা সরাসরি ফুসফুসের গভীরে পৌঁছায় এবং গলায় বা মুখে ওষুধ জমে পার্শ্বপ্রতিক্রিয়া হওয়ার ঝুঁকি বহুলাংশে হ্রাস পায়।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>ধাপে ধাপে নির্দেশনা (Step-by-Step Instructions):</h3>
-              <p>ইনহেলারের মুখের ক্যাপ খুলে ৫-১০ সেকেন্ড উল্লম্বভাবে ঝাঁকিয়ে নিন এবং স্পেসারের মুখে দৃঢ়ভাবে আটকান। সোজা হয়ে বসুন বা দাঁড়ান। মুখ দিয়ে স্বাভাবিকভাবে ধীরে ধীরে গভীর নিঃশ্বাস ছেড়ে ফুসফুস খালি করুন। স্পেসারের মাউথপিস ঠোঁট দিয়ে চেপে ধরুন। ক্যানিস্টারে একবার চাপ দিন এবং স্পেসার থেকে ধীরে ধীরে গভীর শ্বাস নিন। মুখ থেকে স্পেসার সরিয়ে অন্তত ১০ সেকেন্ড দম ধরে রাখুন। স্টেরয়েড ইনহেলার হলে পানি দিয়ে মুখ কুলি করুন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Specialist Care</h3>
-              <p>Bronchial Asthma &amp; Allergy COPD &amp; Chronic Bronchitis Diagnostic Bronchoscopy Tuberculosis (TB) Management Pleural Effusion &amp; Aspiration Sleep Apnea &amp; Polysomnography Interstitial Lung Disease (ILD)</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:#ffffff;--sec-fg:rgb(107, 99, 117);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Chamber Hours at Labaid</h3><p>Saturday – Thursday: 5:00 PM – 9:00 PM (Friday Closed). Chamber serial prior booking advised.</p></div><div class="zv-chamber-box"><h3>পার্সড-লিপ ব্রিদিং (অ্যাজমা ও সিওপিডি)</h3><p>নাক দিয়ে ধীরে ধীরে ২ সেকেন্ড শ্বাস নিন এবং ঠোঁট শিস দেওয়ার মতো গোল করে ৪ সেকেন্ডে ধীরে শ্বাস ছাড়ুন। এটি ফুসফুসে আটকে থাকা বাতাস সম্পূর্ণ বের করে দেয়। “প্রতিদিন সকালে ও সন্ধ্যায় অন্তত ৫ মিনিট করে এই ব্রিদিং প্র্যাকটিস ফুসফুসের অ্যালভিওলাইগুলো প্রসারিত রাখে, ব্রঙ্কিয়াল মাংসপেশির খিঁচুনি দূর করে এবং ইনহেলারের ওষুধের কার্যকারিতা দ্বিগুণ করে তোলে।”</p></div><div class="zv-chamber-box"><h3>Pleural Effusion (Fluid Around Lungs)</h3><p>Ultrasound-guided diagnostic and therapeutic thoracentesis, pleural biopsy, and underlying etiology diagnosis (infection, TB, malignancy). Sudden onset chest heaviness Pain when inhaling deeply Severe breathlessness lying flat Dry irritation cough</p></div><div class="zv-chamber-box"><h3>Quick Links</h3><p>About Doctor Chest Diseases Diagnostic Tests Asthma &amp; COPD Screener Inhaler Technique Guide Myths vs Facts Patient Recovery Stories Chamber FAQs</p></div><div class="zv-chamber-box"><h3>Chamber &amp; Location</h3><p>House # 1 &amp; 6, Road # 4, Mirpur Road, Dhanmondi-32, Dhaka-1205</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09611530530">&#128222; 09611530530</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:10606">&#128222; 10606</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Chamber Hours at Labaid</h3>
-              <p>Saturday – Thursday: 5:00 PM – 9:00 PM (Friday Closed). Chamber serial prior booking advised.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09611530530">&#128222; 09611530530</a><a class="btn btn-outline btn-sm" href="tel:10606">&#128222; 10606</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>পার্সড-লিপ ব্রিদিং (অ্যাজমা ও সিওপিডি)</h3>
-              <p>নাক দিয়ে ধীরে ধীরে ২ সেকেন্ড শ্বাস নিন এবং ঠোঁট শিস দেওয়ার মতো গোল করে ৪ সেকেন্ডে ধীরে শ্বাস ছাড়ুন। এটি ফুসফুসে আটকে থাকা বাতাস সম্পূর্ণ বের করে দেয়। “প্রতিদিন সকালে ও সন্ধ্যায় অন্তত ৫ মিনিট করে এই ব্রিদিং প্র্যাকটিস ফুসফুসের অ্যালভিওলাইগুলো প্রসারিত রাখে, ব্রঙ্কিয়াল মাংসপেশির খিঁচুনি দূর করে এবং ইনহেলারের ওষুধের কার্যকারিতা দ্বিগুণ করে তোলে।”</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09611530530">&#128222; 09611530530</a><a class="btn btn-outline btn-sm" href="tel:10606">&#128222; 10606</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Pleural Effusion (Fluid Around Lungs)</h3>
-              <p>Ultrasound-guided diagnostic and therapeutic thoracentesis, pleural biopsy, and underlying etiology diagnosis (infection, TB, malignancy). Sudden onset chest heaviness Pain when inhaling deeply Severe breathlessness lying flat Dry irritation cough</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09611530530">&#128222; 09611530530</a><a class="btn btn-outline btn-sm" href="tel:10606">&#128222; 10606</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Quick Links</h3>
-              <p>About Doctor Chest Diseases Diagnostic Tests Asthma &amp; COPD Screener Inhaler Technique Guide Myths vs Facts Patient Recovery Stories Chamber FAQs</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09611530530">&#128222; 09611530530</a><a class="btn btn-outline btn-sm" href="tel:10606">&#128222; 10606</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber &amp; Location</h3>
-              <p>House # 1 &amp; 6, Road # 4, Mirpur Road, Dhanmondi-32, Dhaka-1205</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09611530530">&#128222; 09611530530</a><a class="btn btn-outline btn-sm" href="tel:10606">&#128222; 10606</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Professor &amp; Senior Consultant</h3>
-              <p>Department of Respiratory Medicine Dhaka Medical College &amp; Hospital (DMCH)</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09611530530">&#128222; 09611530530</a><a class="btn btn-outline btn-sm" href="tel:10606">&#128222; 10606</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. Muhammed Atiqur Rahman&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. Muhammed Atiqur Rahman" data-wa="https://wa.me/8809611530530" data-phone="09611530530">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Chamber Hours at Labaid">Chamber Hours at Labaid</option><option value="পার্সড-লিপ ব্রিদিং (অ্যাজমা ও সিওপিডি)">পার্সড-লিপ ব্রিদিং (অ্যাজমা ও সিওপিডি)</option><option value="Pleural Effusion (Fluid Around Lungs)">Pleural Effusion (Fluid Around Lungs)</option><option value="Quick Links">Quick Links</option><option value="Chamber &amp; Location">Chamber &amp; Location</option><option value="Professor &amp; Senior Consultant">Professor &amp; Senior Consultant</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Chamber Hours at Labaid">Chamber Hours at Labaid</option><option value="পার্সড-লিপ ব্রিদিং (অ্যাজমা ও সিওপিডি)">পার্সড-লিপ ব্রিদিং (অ্যাজমা ও সিওপিডি)</option><option value="Pleural Effusion (Fluid Around Lungs)">Pleural Effusion (Fluid Around Lungs)</option><option value="Quick Links">Quick Links</option><option value="Chamber &amp; Location">Chamber &amp; Location</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:09611530530">&#128222; 09611530530</a><a class="phone-chip" href="tel:10606">&#128222; 10606</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>শ্বাসকষ্ট, দীর্ঘস্থায়ী কাশি বা বুকে ব্যথায় ভুগছেন?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">ফুসফুসের সঠিক কার্যকারিতা নিশ্চিত করতে বিশেষজ্ঞ বক্ষব্যাধি ডাক্তারের পরামর্শ নিন।</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>ফুসফুস বা শ্বাসকষ্টের চিকিৎসা নিয়ে কোনো দ্বিধাদ্বন্দ্ব আছে?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">ভ্রান্ত তথ্যে বিশ্বাস না করে সঠিক সময়ে বক্ষব্যাধি বিশেষজ্ঞের মতামত নিয়ে নিজের ও পরিবারের ফুসফুস সুরক্ষিত রাখুন।</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Need Expert Chest &amp; Respiratory Consultation?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Direct chamber serial booking at Labaid Specialized Hospital, Dhanmondi, Dhaka.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Why Choose Prof. Dr. Atiqur Rahman?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Professor of Respiratory Medicine at DMCH MD (Chest Diseases) &amp; FCCP (America) 22+ Years of Clinical Pulmonology Excellence Advanced Bronchoscopy &amp; Critical Care</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Prof. Dr. Muhammed Atiqur Rahman</h3><p>Professor, Department of Respiratory Medicine at Dhaka Medical College &amp; Hospital (DMCH) &amp; Senior Consultant at Labaid Specialized Hospital , Dhanmondi.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Prof. Dr. Muhammed Atiqur Rahman</h3><p>Prof. Dr. Muhammed Atiqur Rahman is an acclaimed Pulmonologist and Respiratory Medicine Specialist in Dhaka with over 22 years of clinical excellence. Committed to providing evidence-based, compassionate care for complex asthma, COPD, chronic persistent cough, tuberculosis, sleep apnea, and interventional bronchoscopy.</p><p>Comprehensive Chest Care</p><p>Advanced management of chronic asthma, COPD, ILD, lung infections and pulmonary rehabilitation.</p><p>Interventional Pulmonology</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">ফুসফুসের কার্যক্ষমতা বৃদ্ধির ইন্টারেক্টিভ ব্রিদিং এক্সারসাইজ</h3><p>অ্যাজমা, সিওপিডি, বুক চেপে ধরা এবং দীর্ঘস্থায়ী কাশির পর ফুসফুসকে পূর্ণ শক্তিতে ফিরিয়ে আনতে আন্তর্জাতিক গাইডলাইন অনুযায়ী বিশেষজ্ঞ ডাক্তারের নির্দেশিত শ্বাস-প্রশ্বাসের অনুশীলন।</p><p>পার্সড-লিপ ব্রিদিং (অ্যাজমা ও সিওপিডি)</p><p>Box Breathing (4-4-4-4)</p><p>বক্স ব্রিদিং (ফুসফুস সম্প্রসারণ ও স্ট্রেস রিলিফ)</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Interactive Respiratory Health Self-Assessment</h3><p>ক্লিনিক্যালি স্বীকৃত নির্দেশিকার ওপর ভিত্তি করে তৈরি। নিজের লক্ষণগুলো যাচাই করে ফুসফুসের বর্তমান অবস্থা এবং করণীয় সম্পর্কে দ্রুত ধারণা নিন।</p><p>Asthma Control Test™ (অ্যাজমা কন্ট্রোল ক্যালকুলেটর)</p><p>উত্তর দিতে নিচের ৫টি প্রশ্নের প্রতিটি থেকে একটি অপশন নির্বাচন করুন (GINA Guidelines-aligned)।</p><p>গত ৪ সপ্তাহে আপনার অ্যাজমার কারণে কর্মক্ষেত্রে, পড়ালেখায় বা ঘরে স্বাভাবিক কাজে কতটা ব্যাঘাত ঘটেছে?</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. Muhammed Atiqur Rahman</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Respiratory &amp; Chest Medicine (বক্ষব্যাধি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 09611530530 / 10606</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. Muhammed Atiqur Rahman</h3>
+          <div style="font-size:14px;color:#94a3b8;">Respiratory &amp; Chest Medicine (বক্ষব্যাধি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 09611530530 / 10606</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://profdrmohammedatiqurrahman.com" target="_blank" rel="noopener">Original Site (profdrmohammedatiqurrahman.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://profdrmohammedatiqurrahman.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (profdrmohammedatiqurrahman.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. Muhammed Atiqur Rahman. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:09611530530">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8809611530530" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

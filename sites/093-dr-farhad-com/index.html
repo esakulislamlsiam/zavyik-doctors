@@ -7,342 +7,152 @@
   <meta name="description" content="Dr. Md. Farhad Hossen — Liver, Gastroenterology &amp; Medicine Specialist (Hepatologist), Dhaka &amp; Bhola. Book an appointment.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #047857;
-      --accent-dark: #065f46;
-      --accent-soft: #ecfdf5;
-      --accent-rgb: 4, 120, 87;
+      --site-bg: rgb(247, 244, 239);
+      --site-fg: rgb(36, 59, 55);
+      --site-hdr-bg: rgba(247, 244, 239, 0.82);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(9, 58, 52);
+      --site-accent-fg: #ffffff;
+      --site-radius: 100px;
+      --site-card-radius: 16px;
+      --site-font-body: Inter, system-ui, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Fraunces, Georgia, serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #093 &bull; Source: dr-farhad.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#093 &bull; Original Design Preserved &amp; Upgraded from dr-farhad.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://dr-farhad.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://dr-farhad.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.H</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Md. Farhad Hossen</div>
-          <div class="brand-spec">Gastroenterology &amp; Hepatology &bull; গ্যাস্ট্রো ও লিভার</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/093-dr-farhad-com/m_e530861ee0.png" alt="Dr. Md. Farhad Hossen" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.H</div>
+        <div>
+          <div class="zv-brand-name">Dr. Md. Farhad Hossen</div>
+          <div class="zv-brand-spec">Gastroenterology &amp; Hepatology &bull; গ্যাস্ট্রো ও লিভার</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">About</a><a href="#sec-2">Services</a><a href="#chambers">Chambers</a><a href="#chambers">Health Tips</a><a href="#sec-5">Videos</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:09610009626">Call 09610009626</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:09610009626">09610009626</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">গ্যাস্ট্রো ও লিভার &bull; Gastroenterology &amp; Hepatology</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Md. Farhad Hossen</p>
-          <h1 class="hero-title">Dr. Md. Farhad Hossen</h1>
-          <p class="hero-designation">Liver &amp; Gastro Specialist · Dhaka</p>
-          <div class="degree-tags"><span class="degree-tag">Dr. Md. Farhad Hossen — Liver, Gastroenterology &amp; Medicine | Dhaka</span><span class="degree-tag">Dr. Md. Farhad Hossen</span><span class="degree-tag">MBBS · BCS (Health) · MD in Hepatology (BSMMU) · Therapeutic Endoscopist</span><span class="degree-tag">Dr. Md. Farhad Hossen is a dedicated physician specializing in hepatology, gastroenterology, and internal medicine, with over a decade of clinical experience.</span></div>
-          <p class="hero-sub">Dr. Md. Farhad Hossen — Liver, Gastroenterology &amp; Medicine Specialist (Hepatologist), Dhaka &amp; Bhola. Book an appointment.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:09610009626">&#128222; Call Serial: 09610009626</a><a class="btn btn-whatsapp" href="https://wa.me/8801915869981" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Gastroenterology &amp; Hepatology (গ্যাস্ট্রো ও লিভার)</span><span><strong>Primary Chamber:</strong> Specialist expertise</span><span><strong>Email:</strong> farhad4hossen@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/093-dr-farhad-com/gallery_1.png" alt="Dr. Md. Farhad Hossen" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.H</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Md. Farhad Hossen</div>
-              <div class="portrait-caption-sub">Gastroenterology &amp; Hepatology</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(247, 244, 239);--sec-fg:rgb(36, 59, 55);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">Specialist in Hepatology, Gastroenterology and Medicine</div><h1 class="zv-h1">Dr. Md. Farhad Hossen</h1><div class="zv-degrees"><span class="zv-degree-pill">Dr. Md. Farhad Hossen — Liver, Gastroenterology &amp; Medicine | Dhaka</span><span class="zv-degree-pill">Dr. Md. Farhad Hossen</span><span class="zv-degree-pill">MBBS · BCS (Health) · MD in Hepatology (BSMMU) · Therapeutic Endoscopist</span><span class="zv-degree-pill">Dr. Md. Farhad Hossen is a dedicated physician specializing in hepatology, gastroenterology, and internal medicine, with over a decade of clinical experience.</span></div><div class="zv-prose"><p>Dr. Md. Farhad Hossen is a dedicated physician specializing in hepatology, gastroenterology, and internal medicine, with over a decade of clinical experience.</p><p>Following completion of his MBBS internship in 2015, he pursued postgraduate training in internal medicine (MRCP &amp; FCPS Part I), before completing his MD in Hepatology in 2025. Throughout his professional journey, he has served at several renowned healthcare institutions, including United Hospital, Dhaka Medical College Hospital, Cumilla Medical College Hospital, and Bangladesh Medical University. He is currently serving at Sir Salimullah Medical College Mitford Hospital. Dr. Farhad is committed to delivering compassionate, evidence-based care for patients with liver diseases, gastrointestinal disorders, and other medical conditions.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:09610009626">&#128222; 09610009626</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801915869981" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/093-dr-farhad-com/m_ad27e717d3.png" alt="Dr. Md. Farhad Hossen in a clinic setting" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Md. Farhad Hossen</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Dr. Md. Farhad Hossen is a dedicated physician specializing in hepatology, gastroenterology, and internal medicine, with over a decade of clinical experience.</p><p>Following completion of his MBBS internship in 2015, he pursued postgraduate training in internal medicine (MRCP &amp; FCPS Part I), before completing his MD in Hepatology in 2025. Throughout his professional journey, he has served at several renowned healthcare institutions, including United Hospital, Dhaka Medical College Hospital, Cumilla Medical College Hospital, and Bangladesh Medical University. He is currently serving at Sir Salimullah Medical College Mitford Hospital. Dr. Farhad is committed to delivering compassionate, evidence-based care for patients with liver diseases, gastrointestinal disorders, and other medical conditions.</p><p>A full range of liver, gastro and medicine care under one trusted specialist.</p><p>Diagnosis and treatment of jaundice, hepatitis, fatty liver and cirrhosis.</p><p>Modern, non-surgical liver cancer treatment — transarterial chemoembolization.</p><p>Every patient&#x27;s story is different. Consultations are unhurried, explanations are clear, and every plan is built around your life — not just your reports.</p><p>A careful history and honest conversation about your symptoms and worries.</p><p>The right tests — no more, no less — explained in language you can follow.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/093-dr-farhad-com/gallery_2.png" alt="Dr. Md. Farhad Hossen clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Dr. Md. Farhad Hossen — Liver, Gastroenterology &amp; Medicine | Dhaka</span></li><li><span class="edu-bullet"></span><span>Dr. Md. Farhad Hossen</span></li><li><span class="edu-bullet"></span><span>MBBS · BCS (Health) · MD in Hepatology (BSMMU) · Therapeutic Endoscopist</span></li><li><span class="edu-bullet"></span><span>Dr. Md. Farhad Hossen is a dedicated physician specializing in hepatology, gastroenterology, and internal medicine, with over a decade of clinical experience.</span></li><li><span class="edu-bullet"></span><span>Following completion of his MBBS internship in 2015, he pursued postgraduate training in internal medicine (MRCP &amp; FCPS Part I), before completing his MD in Hepatology in 2025.</span></li><li><span class="edu-bullet"></span><span>MBBS</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(247, 244, 239);--sec-fg:rgb(36, 59, 55);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Areas of focus</div><h2 class="zv-h2">Complete care for liver &amp; digestion</h2><div class="zv-prose"><p>A full range of liver, gastro and medicine care under one trusted specialist.</p></div><div class="zv-grid-3"><article class="zv-card"><h3>Liver Disease Care</h3><p>Diagnosis and treatment of jaundice, hepatitis, fatty liver and cirrhosis.</p></article><article class="zv-card"><h3>Liver Cancer (TACE)</h3><p>Modern, non-surgical liver cancer treatment — transarterial chemoembolization.</p></article><article class="zv-card"><h3>Gastroenterology</h3><p>Treatment of acidity, gastric ulcer and a range of digestive problems.</p></article><article class="zv-card"><h3>Therapeutic Endoscopy</h3><p>Advanced endoscopic procedures for both diagnosis and treatment.</p></article><article class="zv-card"><h3>Hepatitis &amp; Jaundice</h3><p>Evaluation and management of viral hepatitis (B &amp; C) and jaundice.</p></article><article class="zv-card"><h3>General Medicine</h3><p>Advice for common problems including fever, diabetes and hypertension.</p></article></div></div></section><section id="sec-2" class="zv-sec  is-dark" style="--sec-bg:rgb(9, 58, 52);--sec-fg:rgb(220, 237, 233);"><div class="zv-wrap">
+            <div class="zv-eyebrow">The approach</div><h2 class="zv-h2">Care that listens before it treats</h2><div class="zv-prose"><p>Every patient&#x27;s story is different. Consultations are unhurried, explanations are clear, and every plan is built around your life — not just your reports.</p></div><div class="zv-grid-2"><article class="zv-card"><h3>Understand</h3><p>A careful history and honest conversation about your symptoms and worries.</p></article><article class="zv-card"><h3>Investigate</h3><p>The right tests — no more, no less — explained in language you can follow.</p></article><article class="zv-card"><h3>Treat &amp; guide</h3><p>A clear plan, lifestyle guidance and follow-up so you&#x27;re never left guessing.</p></article><article class="zv-card"><p>When symptoms appear, don&#x27;t self-medicate — please consult a specialist.</p></article></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(247, 244, 239);--sec-fg:rgb(36, 59, 55);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Where to find me</div><h2 class="zv-h2">Chambers in Dhaka &amp; Bhola</h2><div class="zv-prose"><p>Consulting at two locations through the week. Please call the serial number to confirm your slot before visiting.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="https://wa.me/8801915869981?text=Hello%2C%20I%20would%20like%20a%20serial%20for%20Ibne%20Sina%20Diagnostic%20%26%20Consultation%20Center.">WhatsApp</a><a class="zv-btn zv-btn-primary" href="tel:09610009626">Call for serial</a></div><div class="zv-grid-2"><article class="zv-card"><h3>Ibne Sina Diagnostic &amp; Consultation Center</h3><p>Regular hours</p></article><article class="zv-card"><h3>Evercare Medical Services</h3><p>Regular hours</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(234, 244, 241);--sec-fg:rgb(36, 59, 55);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Why patients trust him</div><h2 class="zv-h2">Specialist care you can rely on</h2><div class="zv-grid-3"><article class="zv-card"><h3>Specialist expertise</h3><p>MD in Hepatology (BSMMU), with focused training in liver and digestive disease.</p></article><article class="zv-card"><h3>Advanced treatment</h3><p>Modern procedures including therapeutic endoscopy and TACE for liver cancer.</p></article><article class="zv-card"><h3>Care that explains</h3><p>Unhurried consultations with clear guidance — so you understand your condition.</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(247, 244, 239);--sec-fg:rgb(36, 59, 55);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">Videos</div><h2 class="zv-h2">Advice &amp; awareness videos</h2>
+            </div>
+            
+            </div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(247, 244, 239);--sec-fg:rgb(36, 59, 55);"><div class="zv-wrap">
+            <h2 class="zv-h2">The right advice at the right time saves lives</h2><div class="zv-prose"><p>Book a consultation at the chamber nearest you. New patients and second opinions are always welcome.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Book appointment</a><a class="zv-btn zv-btn-primary" href="tel:09610009626">Call serial desk</a></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Md. Farhad Hossen.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Liver Disease Care</h3>
-              <p>Diagnosis and treatment of jaundice, hepatitis, fatty liver and cirrhosis.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Liver Cancer (TACE)</h3>
-              <p>Modern, non-surgical liver cancer treatment — transarterial chemoembolization.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Gastroenterology</h3>
-              <p>Treatment of acidity, gastric ulcer and a range of digestive problems.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Therapeutic Endoscopy</h3>
-              <p>Advanced endoscopic procedures for both diagnosis and treatment.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Hepatitis &amp; Jaundice</h3>
-              <p>Evaluation and management of viral hepatitis (B &amp; C) and jaundice.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>General Medicine</h3>
-              <p>Advice for common problems including fever, diabetes and hypertension.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Understand</h3>
-              <p>A careful history and honest conversation about your symptoms and worries.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Investigate</h3>
-              <p>The right tests — no more, no less — explained in language you can follow.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Treat &amp; guide</h3>
-              <p>A clear plan, lifestyle guidance and follow-up so you&#x27;re never left guessing.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Advanced treatment</h3>
-              <p>Modern procedures including therapeutic endoscopy and TACE for liver cancer.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Care that explains</h3>
-              <p>Unhurried consultations with clear guidance — so you understand your condition.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Liver disease consultation</h3>
-              <p>Full evaluation and treatment of hepatitis, fatty liver, cirrhosis and liver failure.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Viral hepatitis (B &amp; C)</h3>
-              <p>Testing, treatment and long-term management of hepatitis B and C.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Fatty liver</h3>
-              <p>Diet, weight and lifestyle plans for non-alcoholic fatty liver.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Liver cirrhosis</h3>
-              <p>Structured care for cirrhosis and its complications (ascites, bleeding).</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Liver cancer — TACE</h3>
-              <p>Modern non-surgical liver cancer treatment: transarterial chemoembolization.</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(247, 244, 239);--sec-fg:rgb(36, 59, 55);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Specialist expertise</h3><p>MD in Hepatology (BSMMU), with focused training in liver and digestive disease.</p></div><div class="zv-chamber-box"><h3>Endoscopy</h3><p>Modern diagnostic and therapeutic endoscopic procedures.</p></div><div class="zv-chamber-box"><h3>Chambers in Dhaka &amp; Bhola</h3><p>Consulting at two locations through the week. Please call the serial number to confirm your slot before visiting.</p></div><div class="zv-chamber-box"><h3>Find the chamber nearest you</h3><p>Dr. Md. Farhad Hossen consults at two chambers in Dhaka and Bhola. Please call the serial number to reserve your slot.</p></div><div class="zv-chamber-box"><h3>Find the chamber nearest you</h3><p>Timings can change on public holidays or emergencies. A quick call to the serial number confirms the doctor&#x27;s availability before you travel.</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09610009626">&#128222; 09610009626</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801915869981">&#128222; +8801915869981</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Specialist expertise</h3>
-              <p>MD in Hepatology (BSMMU), with focused training in liver and digestive disease.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009626">&#128222; 09610009626</a><a class="btn btn-outline btn-sm" href="tel:+8801915869981">&#128222; +8801915869981</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Endoscopy</h3>
-              <p>Modern diagnostic and therapeutic endoscopic procedures.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009626">&#128222; 09610009626</a><a class="btn btn-outline btn-sm" href="tel:+8801915869981">&#128222; +8801915869981</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chambers in Dhaka &amp; Bhola</h3>
-              <p>Consulting at two locations through the week. Please call the serial number to confirm your slot before visiting.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009626">&#128222; 09610009626</a><a class="btn btn-outline btn-sm" href="tel:+8801915869981">&#128222; +8801915869981</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Find the chamber nearest you</h3>
-              <p>Dr. Md. Farhad Hossen consults at two chambers in Dhaka and Bhola. Please call the serial number to reserve your slot.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009626">&#128222; 09610009626</a><a class="btn btn-outline btn-sm" href="tel:+8801915869981">&#128222; +8801915869981</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Find the chamber nearest you</h3>
-              <p>Timings can change on public holidays or emergencies. A quick call to the serial number confirms the doctor&#x27;s availability before you travel.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009626">&#128222; 09610009626</a><a class="btn btn-outline btn-sm" href="tel:+8801915869981">&#128222; +8801915869981</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Not sure which chamber suits you?</h3>
-              <p>Book appointment</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009626">&#128222; 09610009626</a><a class="btn btn-outline btn-sm" href="tel:+8801915869981">&#128222; +8801915869981</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Md. Farhad Hossen&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Md. Farhad Hossen" data-wa="https://wa.me/8801915869981" data-phone="09610009626">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Specialist expertise">Specialist expertise</option><option value="Endoscopy">Endoscopy</option><option value="Chambers in Dhaka &amp; Bhola">Chambers in Dhaka &amp; Bhola</option><option value="Find the chamber nearest you">Find the chamber nearest you</option><option value="Find the chamber nearest you">Find the chamber nearest you</option><option value="Not sure which chamber suits you?">Not sure which chamber suits you?</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Specialist expertise">Specialist expertise</option><option value="Endoscopy">Endoscopy</option><option value="Chambers in Dhaka &amp; Bhola">Chambers in Dhaka &amp; Bhola</option><option value="Find the chamber nearest you">Find the chamber nearest you</option><option value="Find the chamber nearest you">Find the chamber nearest you</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:09610009626">&#128222; 09610009626</a><a class="phone-chip" href="tel:+8801915869981">&#128222; +8801915869981</a><a class="phone-chip" href="mailto:farhad4hossen@gmail.com">&#9993; farhad4hossen@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Md. Farhad Hossen</h3><p>Dr. Md. Farhad Hossen is a dedicated physician specializing in hepatology, gastroenterology, and internal medicine, with over a decade of clinical experience.</p><p>Following completion of his MBBS internship in 2015, he pursued postgraduate training in internal medicine (MRCP &amp; FCPS Part I), before completing his MD in Hepatology in 2025. Throughout his professional journey, he has served at several renowned healthcare institutions, including United Hospital, Dhaka Medical College Hospital, Cumilla Medical College Hospital, and Bangladesh Medical University. He is currently serving at Sir Salimullah Medical College Mitford Hospital. Dr. Farhad is committed to delivering compassionate, evidence-based care for patients with liver diseases, gastrointestinal disorders, and other medical conditions.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">The right advice at the right time saves lives</h3><p>Book a consultation at the chamber nearest you. New patients and second opinions are always welcome.</p><p>Compassionate, evidence-based care for the liver, digestive system and general medicine in Dhaka &amp; Bhola.</p><p>Ibne Sina Diagnostic, Uttar Jatrabari, Dhaka-1204</p><p>farhad4hossen@gmail.com</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">A specialist who treats people, not just reports</h3><p>Dr. Md. Farhad Hossen is a Liver, Gastroenterology &amp; Medicine specialist associated with Sir Salimullah Medical College &amp; Mitford Hospital, Dhaka.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Devoted to liver &amp; digestive health</h3><p>Dr. Farhad Hossen completed his MBBS and joined the BCS (Health) cadre, then earned his MD in Hepatology from Bangabandhu Sheikh Mujib Medical University (BSMMU).</p><p>He is associated with Sir Salimullah Medical College &amp; Mitford Hospital, Dhaka. As a therapeutic endoscopist, he provides advanced care including TACE (Transarterial Chemoembolization) for liver cancer.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Md. Farhad Hossen</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Gastroenterology &amp; Hepatology (গ্যাস্ট্রো ও লিভার)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 09610009626 / +8801915869981</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Md. Farhad Hossen</h3>
+          <div style="font-size:14px;color:#94a3b8;">Gastroenterology &amp; Hepatology (গ্যাস্ট্রো ও লিভার)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 09610009626 / +8801915869981</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/profile.php?id=61591601652406" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://dr-farhad.com" target="_blank" rel="noopener">Original Site (dr-farhad.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://dr-farhad.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (dr-farhad.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Md. Farhad Hossen. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:09610009626">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801915869981" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

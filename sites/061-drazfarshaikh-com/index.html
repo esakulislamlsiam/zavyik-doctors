@@ -7,371 +7,194 @@
   <meta name="description" content="Experience world-class urological care equipped with advanced technology, unparalleled compassion, and expertise you can trust for your most sensitive heal">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&amp;family=Noto+Serif+Bengali:wght@400;500;600;700;800;900&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0f766e;
-      --accent-dark: #115e59;
-      --accent-soft: #f0fdfa;
-      --accent-rgb: 15, 118, 110;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: oklch(0.208 0.042 265.755);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(4, 76, 60);
+      --site-accent-fg: #ffffff;
+      --site-radius: 12px;
+      --site-card-radius: 16px;
+      --site-font-body: Lato, "Noto Serif Bengali", serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Lato, "Noto Serif Bengali", serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #061 &bull; Source: drazfarshaikh.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#061 &bull; Original Design Preserved &amp; Upgraded from drazfarshaikh.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drazfarshaikh.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drazfarshaikh.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.S</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. Azfar Uddin Shaikh</div>
-          <div class="brand-spec">Urology &amp; Andrology &bull; ইউরোলজি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.S</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. Azfar Uddin Shaikh</div>
+          <div class="zv-brand-spec">Urology &amp; Andrology &bull; ইউরোলজি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">About Doctor</a><a href="#chambers">Blog &amp; Social</a><a href="#chambers">Contact Us</a><a href="#chambers">Book Appointment</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:01731457460">Call 01731457460</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:01731457460">01731457460</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">ইউরোলজি &bull; Urology &amp; Andrology</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. Azfar Uddin Shaikh</p>
-          <h1 class="hero-title">World class Urology &amp; Andrology Clinic In Bangladesh</h1>
-          <p class="hero-designation">Ex North American Consultant Urologist and Andrologist</p>
-          <div class="degree-tags"><span class="degree-tag">MBBS, MS (Urology), MD (USA), FACS (USA)</span></div>
-          <p class="hero-sub">Experience world-class urological care equipped with advanced technology, unparalleled compassion, and expertise you can trust for your most sensitive health needs.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:01731457460">&#128222; Call Serial: 01731457460</a><a class="btn btn-whatsapp" href="https://wa.me/8801731457460?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Urology &amp; Andrology (ইউরোলজি)</span><span><strong>Primary Chamber:</strong> Contact Information</span><span><strong>Email:</strong> appointment@drazfarshaikh.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/061-drazfarshaikh-com/portrait.png" alt="Prof. Dr. Azfar Uddin Shaikh" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.S</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. Azfar Uddin Shaikh</div>
-              <div class="portrait-caption-sub">Urology &amp; Andrology</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:oklab(0.984 -0.00113071 -0.00277876 / 0.3);--sec-fg:oklch(0.208 0.042 265.755);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">BANGLADESH&#x27;S LEADING UROLOGIST</div><h1 class="zv-h1">World class Urology &amp; Andrology Clinic In Bangladesh</h1><div class="zv-degrees"><span class="zv-degree-pill">MBBS, MS (Urology), MD (USA), FACS (USA)</span></div><div class="zv-prose"><p>Experience world-class urological care equipped with advanced technology, unparalleled compassion, and expertise you can trust for your most sensitive health needs.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01731457460">&#128222; 01731457460</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801731457460?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/061-drazfarshaikh-com/m_fd6faa2ae9.png" alt="Prof. Dr. Azfar Uddin Shaikh" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. Azfar Uddin Shaikh</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Experience world-class urological care equipped with advanced technology, unparalleled compassion, and expertise you can trust for your most sensitive health needs.</p><p>Prof. Dr. Azfar Uddin Shaikh is a internationally acclaimed Urological Microsurgeon and Andrologist with over 26 years of dedicated service in advanced microsurgery, endourology, and male infertility treatments.</p><p>Offering state-of-the-art diagnostic and surgical care for complex urological, andrological, and fertility conditions.</p><p>Specialized management for erectile dysfunction, hormone balance, and sexual wellness.</p><p>The only American-trained urological microsurgeon in Bangladesh performing one of the highest numbers of microsurgical varicocelectomies in the world.</p><p>বর্তমান চিকিৎসাবিজ্ঞানে ল্যাপারোস্কোপিক এবং রোবোটিক সার্জারি ইউরোলজি ও এন্ড্রোলজির ক্ষেত্রে এক নতুন যুগের সূচনা করেছে...</p><p>অনেকেই মনে করেন, প্রসাবে জ্বালাপোড়া শুরু হলেই সেটি অবশ্যই ইউরিন ইনফেকশনের লক্ষণ। বাস্তবে বিষয়টি এতটা সহজ নয়...</p><p>নারীদের প্রস্রাবজনিত বিভিন্ন সমস্যা আমাদের দেশে খুবই সাধারণ হলেও অনেকেই লজ্জা, সংকোচ কিংবা ভুল ধারণার কারণে সময়মতো চিকিৎসা নেন না।</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/061-drazfarshaikh-com/gallery_1.jpg" alt="Prof. Dr. Azfar Uddin Shaikh clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/061-drazfarshaikh-com/gallery_2.png" alt="Prof. Dr. Azfar Uddin Shaikh clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/061-drazfarshaikh-com/gallery_3.png" alt="Prof. Dr. Azfar Uddin Shaikh clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>MBBS, MS (Urology), MD (USA), FACS (USA)</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-2"><article class="zv-card"><p>Top 10 urologist performing Highest number of micro surgical urology &amp; Infertility services in the world</p></article><article class="zv-card"><p>Trained in urological microsurgery and andrology and male infertility in India and USA</p></article><article class="zv-card"><p>Book Appointment</p></article><article class="zv-card"><p>26+ YEARS OF EXCELLENCE</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:oklch(0.208 0.042 265.755);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Years of Experience</div><div class="zv-grid-3"><article class="zv-card"><p>Years of Experience</p></article><article class="zv-card"><p>Patients Served</p></article><article class="zv-card"><p>Microsurgeries Performed</p></article><article class="zv-card"><p>Journal Publications</p></article><article class="zv-card"><p>Conferences Attended</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:oklch(0.208 0.042 265.755);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">Ex North American Consultant Urologist and Andrologist</div><h2 class="zv-h2">Prof. Dr. Azfar Uddin Shaikh</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read Full Profile</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/061-drazfarshaikh-com/m_7517486a1b.jpg" alt="Prof. Dr. Azfar Uddin Shaikh performing surgery" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/061-drazfarshaikh-com/m_7517486a1b.jpg" alt="MEET OUR SPECIALIST" loading="lazy" onerror="this.remove()"><h3>MEET OUR SPECIALIST</h3><p>Prof. Dr. Azfar Uddin Shaikh is a internationally acclaimed Urological Microsurgeon and Andrologist with over 26 years of dedicated service in advanced microsurgery, endourology, and male infertility treatments.</p></article></div>
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:oklch(0.208 0.042 265.755);"><div class="zv-wrap">
+            <h2 class="zv-h2">Comprehensive Urological Services</h2><div class="zv-prose"><p>Offering state-of-the-art diagnostic and surgical care for complex urological, andrological, and fertility conditions.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Consult Now</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Andrology</h3><p>Specialized management for erectile dysfunction, hormone balance, and sexual wellness.</p></article><article class="zv-card"><h3>Urological Microsurgery</h3><p>The only American-trained urological microsurgeon in Bangladesh performing one of the highest numbers of microsurgical varicocelectomies in the world.</p></article><article class="zv-card"><h3>Endourology and Kidney Stone</h3><p>Minimally invasive laser procedures for precise, painless removal of kidney &amp; ureter stones.</p></article><article class="zv-card"><h3>General Urology</h3><p>Comprehensive diagnosis and treatment for common urological conditions.</p></article><article class="zv-card"><h3>Male Infertility</h3><p>Advanced MicroTESE, MESA, and sperm retrieval procedures for complex infertility.</p></article><article class="zv-card"><h3>Neuro-urology</h3><p>Advanced diagnosis and management of neurological conditions affecting the urinary tract.</p></article><article class="zv-card"><h3>Uro Oncology</h3><p>Expert surgical management of kidney, bladder, prostate, and testicular cancers.</p></article><article class="zv-card"><h3>Reconstructive Urology</h3><p>Advanced reconstructive surgeries to restore normal function to the urinary tract.</p></article><article class="zv-card"><h3>Pediatric Urology</h3><p>Reconstructive pediatric surgical correction for congenital defects and urinary tract conditions.</p></article><article class="zv-card"><h3>Female Urology</h3><p>Specialized care for female pelvic medicine, incontinence, and urinary tract disorders.</p></article><article class="zv-card"><h3>Laparoscopy &amp; Robotic</h3><p>Minimally invasive laparoscopic and robotic-assisted surgeries for precision and quick recovery.</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:oklch(0.208 0.042 265.755);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/061-drazfarshaikh-com/m_0753e421f0.png" alt="Achievement Banner" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:oklab(0.984 -0.00113071 -0.00277876 / 0.5);--sec-fg:oklch(0.208 0.042 265.755);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Visit Our Chambers</h2><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01754995671">01754995671</a><a class="zv-btn zv-btn-primary" href="tel:01731457460">01731457460</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>AZFAR UROLOGY, ANDROLOGY, MICROSURGERY &amp; FERTILITY CENTER</h3><p>Room No: 456, Anwer Khan Modern Medical College, Road: 8, House: 17, Dhanmondi, Dhaka.</p></article></div>
+            </div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:oklab(0.984 -0.00113071 -0.00277876 / 0.5);--sec-fg:oklch(0.208 0.042 265.755);"><div class="zv-wrap">
+            <div class="zv-eyebrow">August 03, 2026</div><h2 class="zv-h2">Latest Health Articles</h2><div class="zv-grid-2"><article class="zv-card"><h3>HEALTH EDUCATION</h3><p>Latest Health Articles View All Articles</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/061-drazfarshaikh-com/m_e71b887c06.png" alt="ল্যাপারোস্কোপিক ও রোবোটিক সার্জারি – আধুনিক প্রযুক্তিতে নিরাপদ ইউরোলজি চিকিৎসা" loading="lazy" onerror="this.remove()"><h3>ল্যাপারোস্কোপিক ও রোবোটিক সার্জারি – আধুনিক প্রযুক্তিতে নিরাপদ ইউরোলজি চিকিৎসা</h3><p>August 03, 2026</p></article><article class="zv-card"><h3>প্রসাবে জ্বালাপোড়া মানেই কি ইউরিন ইনফেকশন? জেনে নিন প্রকৃত কারণ</h3><p>July 25, 2026</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/061-drazfarshaikh-com/m_f41c347bed.png" alt="ফিমেল ইউরোলজি – নারীদের প্রস্রাবজনিত সমস্যাকে অবহেলা নয়" loading="lazy" onerror="this.remove()"><h3>ফিমেল ইউরোলজি – নারীদের প্রস্রাবজনিত সমস্যাকে অবহেলা নয়</h3><p>July 12, 2026</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/061-drazfarshaikh-com/m_e71b887c06.png" alt="ল্যাপারোস্কোপিক ও রোবোটিক সার্জারি – আধুনিক প্রযুক্তিতে নিরাপদ ইউরোলজি চিকিৎসা" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/061-drazfarshaikh-com/m_f41c347bed.png" alt="ফিমেল ইউরোলজি – নারীদের প্রস্রাবজনিত সমস্যাকে অবহেলা নয়" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:oklch(0.208 0.042 265.755);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <h2 class="zv-h2">Featured Medical Videos</h2>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/061-drazfarshaikh-com/m_8b302a5fa6.jpg" alt="Featured Medical Insight" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>VIDEO GALLERY</h3><p>Featured Medical Videos View All Videos</p></article></div>
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/061-drazfarshaikh-com/m_32727575f9.jpg" alt="Featured Medical Insight" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:oklch(0.208 0.042 265.755);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Patient</div><h2 class="zv-h2">What Our Patients Say</h2><div class="zv-prose"><p>&quot;Prof. Dr. Azfar is incredibly knowledgeable and compassionate. His detailed explanation of my condition and the successful microsurgery completely changed my life. Highly recommended!&quot;</p><p>&quot;I was suffering from chronic kidney stones for years before I visited him. The treatment was advanced, and the care I received at the clinic was world-class. Thank you so much.&quot;</p><p>&quot;Finding a specialist with such an impressive international background in Bangladesh is rare. He handled my complex case with utmost professionalism and care.&quot;</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Give Your Review on Google</a></div><div class="zv-grid-2"><article class="zv-card"><h3>Ahmed Kabir</h3><p>Patient</p></article><article class="zv-card"><h3>Syed Rahman</h3><p>Patient</p></article><article class="zv-card"><h3>Tanvir Hossain</h3><p>Patient</p></article><article class="zv-card"><p>Give Your Review on Google</p></article></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:oklab(0.984 -0.00113071 -0.00277876 / 0.5);--sec-fg:oklch(0.208 0.042 265.755);"><div class="zv-wrap">
+            <h2 class="zv-h2">Frequently Asked Questions</h2><div class="zv-prose"><p>You can book an appointment by calling any of our chamber phone numbers listed in the &#x27;Our Chambers&#x27; section, or by clicking the &#x27;Book Appointment&#x27; button at the top of the page to schedule online.</p><p>Please bring any previous medical records, prescriptions, ultrasound reports, or relevant test results. Also, carry a valid ID and a list of any medications you are currently taking.</p><p>Yes, we offer online video consultations for follow-ups and initial assessments. Please contact our front desk to schedule a telemedicine appointment.</p><p>Success rates vary depending on the specific condition and underlying causes. Prof. Dr. Azfar uses the most advanced microsurgical techniques, which significantly increase the chances of success compared to traditional methods.</p><p>Laser lithotripsy is a minimally invasive procedure performed under anesthesia, meaning you will not feel pain during the surgery. Post-operative discomfort is generally mild and easily managed with prescribed medication.</p></div><div class="zv-grid-3"><article class="zv-card"><p>How do I book an appointment?</p></article><article class="zv-card"><p>What should I bring to my first consultation?</p></article><article class="zv-card"><p>Do you offer telemedicine or online consultations?</p></article><article class="zv-card"><p>What are the success rates for male infertility treatments?</p></article><article class="zv-card"><p>Is kidney stone laser surgery painful?</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. Azfar Uddin Shaikh.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Specialized Treatments</h3>
-              <p>Offering state-of-the-art diagnostic and surgical care for complex urological, andrological, and fertility conditions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Andrology</h3>
-              <p>Specialized management for erectile dysfunction, hormone balance, and sexual wellness.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Urological Microsurgery</h3>
-              <p>The only American-trained urological microsurgeon in Bangladesh performing one of the highest numbers of microsurgical varicocelectomies in the world.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Endourology and Kidney Stone</h3>
-              <p>Minimally invasive laser procedures for precise, painless removal of kidney &amp; ureter stones.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>General Urology</h3>
-              <p>Comprehensive diagnosis and treatment for common urological conditions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Male Infertility</h3>
-              <p>Advanced MicroTESE, MESA, and sperm retrieval procedures for complex infertility.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Neuro-urology</h3>
-              <p>Advanced diagnosis and management of neurological conditions affecting the urinary tract.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Uro Oncology</h3>
-              <p>Expert surgical management of kidney, bladder, prostate, and testicular cancers.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Reconstructive Urology</h3>
-              <p>Advanced reconstructive surgeries to restore normal function to the urinary tract.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Pediatric Urology</h3>
-              <p>Reconstructive pediatric surgical correction for congenital defects and urinary tract conditions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Female Urology</h3>
-              <p>Specialized care for female pelvic medicine, incontinence, and urinary tract disorders.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Laparoscopy &amp; Robotic</h3>
-              <p>Minimally invasive laparoscopic and robotic-assisted surgeries for precision and quick recovery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>AZFAR UROLOGY, ANDROLOGY, MICROSURGERY &amp; FERTILITY CENTER</h3>
-              <p>Room No: 456, Anwer Khan Modern Medical College, Road: 8, House: 17, Dhanmondi, Dhaka.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>AZFAR UROLOGY, ANDROLOGY, MICROSURGERY &amp; FERTILITY CENTER (OFFICE)</h3>
-              <p>The only complete male infertility treatment center in Bangladesh SEL Kabir Center 9th floor House 2/A Road 8 GreenRoad dhanmondi Dhaka</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>ল্যাপারোস্কোপিক ও রোবোটিক সার্জারি – আধুনিক প্রযুক্তিতে নিরাপদ ইউরোলজি চিকিৎসা</h3>
-              <p>বর্তমান চিকিৎসাবিজ্ঞানে ল্যাপারোস্কোপিক এবং রোবোটিক সার্জারি ইউরোলজি ও এন্ড্রোলজির ক্ষেত্রে এক নতুন যুগের সূচনা করেছে...</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>ফিমেল ইউরোলজি – নারীদের প্রস্রাবজনিত সমস্যাকে অবহেলা নয়</h3>
-              <p>নারীদের প্রস্রাবজনিত বিভিন্ন সমস্যা আমাদের দেশে খুবই সাধারণ হলেও অনেকেই লজ্জা, সংকোচ কিংবা ভুল ধারণার কারণে সময়মতো চিকিৎসা নেন না।</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:oklch(0.208 0.042 265.755);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Contact Information</h3><p>Anwer Khan Modern Medical College &amp; Hospital, Dhanmondi, Dhaka 01754 995 671 appointment@drazfarshaikh.com</p></div><div class="zv-chamber-box"><h3>Visit Our Chambers</h3><p>Room No: 456, Anwer Khan Modern Medical College, Road: 8, House: 17, Dhanmondi, Dhaka.</p></div><div class="zv-chamber-box"><h3>Visit Our Chambers</h3><p>Room No: 201, Central Hospital Ltd., Green Road, Dhanmondi, Dhaka.</p></div><div class="zv-chamber-box"><h3>Visit Our Chambers</h3><p>The only complete male infertility treatment center in Bangladesh</p></div><div class="zv-chamber-box"><h3>Visit Our Chambers</h3><p>SEL Kabir Center 9th floor House 2/A Road 8 GreenRoad dhanmondi Dhaka</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01731457460">&#128222; 01731457460</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01754995671">&#128222; 01754995671</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01766316179">&#128222; 01766316179</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01758075656">&#128222; 01758075656</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Contact Information</h3>
-              <p>Anwer Khan Modern Medical College &amp; Hospital, Dhanmondi, Dhaka 01754 995 671 appointment@drazfarshaikh.com</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01731457460">&#128222; 01731457460</a><a class="btn btn-outline btn-sm" href="tel:01754995671">&#128222; 01754995671</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Visit Our Chambers</h3>
-              <p>Room No: 456, Anwer Khan Modern Medical College, Road: 8, House: 17, Dhanmondi, Dhaka.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01731457460">&#128222; 01731457460</a><a class="btn btn-outline btn-sm" href="tel:01754995671">&#128222; 01754995671</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Visit Our Chambers</h3>
-              <p>Room No: 201, Central Hospital Ltd., Green Road, Dhanmondi, Dhaka.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01731457460">&#128222; 01731457460</a><a class="btn btn-outline btn-sm" href="tel:01754995671">&#128222; 01754995671</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Visit Our Chambers</h3>
-              <p>The only complete male infertility treatment center in Bangladesh</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01731457460">&#128222; 01731457460</a><a class="btn btn-outline btn-sm" href="tel:01754995671">&#128222; 01754995671</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Visit Our Chambers</h3>
-              <p>SEL Kabir Center 9th floor House 2/A Road 8 GreenRoad dhanmondi Dhaka</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01731457460">&#128222; 01731457460</a><a class="btn btn-outline btn-sm" href="tel:01754995671">&#128222; 01754995671</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. Azfar Uddin Shaikh&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. Azfar Uddin Shaikh" data-wa="https://wa.me/8801731457460?text=Assalamu Alaikum, I would like to book an appointment." data-phone="01731457460">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Contact Information">Contact Information</option><option value="Visit Our Chambers">Visit Our Chambers</option><option value="Visit Our Chambers">Visit Our Chambers</option><option value="Visit Our Chambers">Visit Our Chambers</option><option value="Visit Our Chambers">Visit Our Chambers</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Contact Information">Contact Information</option><option value="Visit Our Chambers">Visit Our Chambers</option><option value="Visit Our Chambers">Visit Our Chambers</option><option value="Visit Our Chambers">Visit Our Chambers</option><option value="Visit Our Chambers">Visit Our Chambers</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:01731457460">&#128222; 01731457460</a><a class="phone-chip" href="tel:01754995671">&#128222; 01754995671</a><a class="phone-chip" href="tel:01766316179">&#128222; 01766316179</a><a class="phone-chip" href="tel:01758075656">&#128222; 01758075656</a><a class="phone-chip" href="mailto:appointment@drazfarshaikh.com">&#9993; appointment@drazfarshaikh.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-        <section class="section" id="reviews">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Patient Feedback</span>
-              <h2 class="section-title">What Patients Say</h2>
-            </div>
-            <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;&quot;Prof. Dr. Azfar is incredibly knowledgeable and compassionate. His detailed explanation of my condition and the successful microsurgery completely changed my life. Highly recommended!&quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Ahmed Kabir</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;&quot;I was suffering from chronic kidney stones for years before I visited him. The treatment was advanced, and the care I received at the clinic was world-class. Thank you so much.&quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Syed Rahman</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;&quot;Finding a specialist with such an impressive international background in Bangladesh is rare. He handled my complex case with utmost professionalism and care.&quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Tanvir Hossain</div>
-        </article></div>
-          </div>
-        </section>
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>প্রসাবে জ্বালাপোড়া মানেই কি ইউরিন ইনফেকশন? জেনে নিন প্রকৃত কারণ</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">অনেকেই মনে করেন, প্রসাবে জ্বালাপোড়া শুরু হলেই সেটি অবশ্যই ইউরিন ইনফেকশনের লক্ষণ। বাস্তবে বিষয়টি এতটা সহজ নয়...</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">World class Urology &amp; Andrology Clinic In Bangladesh</h3><p>Experience world-class urological care equipped with advanced technology, unparalleled compassion, and expertise you can trust for your most sensitive health needs.</p><p>Ex North American Consultant Urologist and Andrologist</p><p>Top 10 urologist performing Highest number of micro surgical urology &amp; Infertility services in the world</p><p>Trained in urological microsurgery and andrology and male infertility in India and USA</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Prof. Dr. Azfar Uddin Shaikh</h3><p>MBBS, MS (Urology), MD (USA), FACS (USA)</p><p>Prof. Dr. Azfar Uddin Shaikh is a internationally acclaimed Urological Microsurgeon and Andrologist with over 26 years of dedicated service in advanced microsurgery, endourology, and male infertility treatments.</p><p>Specialized Treatments</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Latest Health Articles</h3><p>ল্যাপারোস্কোপিক ও রোবোটিক সার্জারি – আধুনিক প্রযুক্তিতে নিরাপদ ইউরোলজি চিকিৎসা</p><p>বর্তমান চিকিৎসাবিজ্ঞানে ল্যাপারোস্কোপিক এবং রোবোটিক সার্জারি ইউরোলজি ও এন্ড্রোলজির ক্ষেত্রে এক নতুন যুগের সূচনা করেছে...</p><p>প্রসাবে জ্বালাপোড়া মানেই কি ইউরিন ইনফেকশন? জেনে নিন প্রকৃত কারণ</p><p>অনেকেই মনে করেন, প্রসাবে জ্বালাপোড়া শুরু হলেই সেটি অবশ্যই ইউরিন ইনফেকশনের লক্ষণ। বাস্তবে বিষয়টি এতটা সহজ নয়...</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">What Our Patients Say</h3><p>&quot;Prof. Dr. Azfar is incredibly knowledgeable and compassionate. His detailed explanation of my condition and the successful microsurgery completely changed my life. Highly recommended!&quot;</p><p>&quot;I was suffering from chronic kidney stones for years before I visited him. The treatment was advanced, and the care I received at the clinic was world-class. Thank you so much.&quot;</p><p>&quot;Finding a specialist with such an impressive international background in Bangladesh is rare. He handled my complex case with utmost professionalism and care.&quot;</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. Azfar Uddin Shaikh</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Urology &amp; Andrology (ইউরোলজি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 01731457460 / 01754995671</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. Azfar Uddin Shaikh</h3>
+          <div style="font-size:14px;color:#94a3b8;">Urology &amp; Andrology (ইউরোলজি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 01731457460 / 01754995671</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://drazfarshaikh.com" target="_blank" rel="noopener">Original Site (drazfarshaikh.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drazfarshaikh.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drazfarshaikh.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. Azfar Uddin Shaikh. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:01731457460">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801731457460?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

@@ -7,359 +7,152 @@
   <meta name="description" content="Dr. Md. Mahmudul Hasan (MBBS, MS Neurosurgery) is an experienced neurosurgeon in Dhaka treating brain tumors, stroke, slip disc, spine and nerve disorders. Book an appointment at Popular Diagnostic Center, Dhanmondi.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #3730a3;
-      --accent-dark: #312e81;
-      --accent-soft: #eef2ff;
-      --accent-rgb: 55, 48, 163;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(15, 23, 42);
+      --site-hdr-bg: rgba(255, 255, 255, 0.75);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(13, 148, 136);
+      --site-accent-fg: #ffffff;
+      --site-radius: 999px;
+      --site-card-radius: 20px;
+      --site-font-body: "Hind Siliguri", "Hind Siliguri Fallback", Inter, "Inter Fallback", system-ui, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Hind Siliguri", "Hind Siliguri Fallback", Inter, "Inter Fallback", system-ui, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #040 &bull; Source: drmahmudulhasanneuro.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#040 &bull; Original Design Preserved &amp; Upgraded from drmahmudulhasanneuro.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drmahmudulhasanneuro.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drmahmudulhasanneuro.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.H</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Md. Mahmudul Hasan</div>
-          <div class="brand-spec">Neurosurgery &bull; নিউরোসার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.H</div>
+        <div>
+          <div class="zv-brand-name">Dr. Md. Mahmudul Hasan</div>
+          <div class="zv-brand-spec">Neurosurgery &bull; নিউরোসার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">About</a><a href="#chambers">Conditions Treated</a><a href="#chambers">Chambers</a><a href="#sec-5">Blog</a><a href="#chambers">FAQ</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8809666787801">Call +8809666787801</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8809666787801">+8809666787801</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">নিউরোসার্জারি &bull; Neurosurgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Md. Mahmudul Hasan</p>
-          <h1 class="hero-title">ডা. মোঃ মাহমুদুল হাসান Neurosurgeon in Dhaka — Brain, Nerve, Spine ও Stroke Specialist</h1>
-          <p class="hero-designation">Dr. Md. Mahmudul Hasan — Neurosurgeon in Dhaka | Brain, Spine &amp; Stroke</p>
-          <div class="degree-tags"><span class="degree-tag">Dr. Md. Mahmudul Hasan — Neurosurgeon in Dhaka | Brain, Spine &amp; Stroke</span><span class="degree-tag">MBBS, MS (Neurosurgery) · Stroke ও Endovascular Neurosurgery-তে উন্নত প্রশিক্ষণ (DMCH)</span><span class="degree-tag">MBBS, MS (Neurosurgery)</span><span class="degree-tag">Dr. Md. Mahmudul Hasan</span></div>
-          <p class="hero-sub">Dr. Md. Mahmudul Hasan (MBBS, MS Neurosurgery) is an experienced neurosurgeon in Dhaka treating brain tumors, stroke, slip disc, spine and nerve disorders. Book an appointment at Popular Diagnostic Center, Dhanmondi.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8809666787801">&#128222; Call Serial: +8809666787801</a><a class="btn btn-whatsapp" href="https://wa.me/8809666787801?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Md.%20Mahmudul%20Hasan." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Neurosurgery (নিউরোসার্জারি)</span><span><strong>Primary Chamber:</strong> পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/040-drmahmudulhasanneuro-com/portrait.png" alt="Dr. Md. Mahmudul Hasan" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.H</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Md. Mahmudul Hasan</div>
-              <div class="portrait-caption-sub">Neurosurgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">নিউরোসার্জারি • Neurosurgery</div><h1 class="zv-h1">ডা. মোঃ মাহমুদুল হাসান Neurosurgeon in Dhaka — Brain, Nerve, Spine ও Stroke Specialist</h1><div class="zv-degrees"><span class="zv-degree-pill">Dr. Md. Mahmudul Hasan — Neurosurgeon in Dhaka | Brain, Spine &amp; Stroke</span><span class="zv-degree-pill">MBBS, MS (Neurosurgery) · Stroke ও Endovascular Neurosurgery-তে উন্নত প্রশিক্ষণ (DMCH)</span><span class="zv-degree-pill">MBBS, MS (Neurosurgery)</span><span class="zv-degree-pill">Dr. Md. Mahmudul Hasan</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8809666787801">&#128222; +8809666787801</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8809666787801?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Md.%20Mahmudul%20Hasan." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/040-drmahmudulhasanneuro-com/m_fffbb0277f.jpg" alt="Dr. Md. Mahmudul Hasan, Neurosurgeon in Dhaka" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Md. Mahmudul Hasan</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>🧠 Brain · Spine · Nerve · Stroke</p><p>MBBS, MS (Neurosurgery) · Stroke ও Endovascular Neurosurgery-তে উন্নত প্রশিক্ষণ (DMCH)</p><p>Assistant Professor of Neurosurgery, Popular Medical College &amp; Hospital</p><p>ডা. মোঃ মাহমুদুল হাসান একজন অভিজ্ঞ Neurosurgeon, যিনি ঢাকায় Brain, Nerve ও Spine-এর জটিল রোগের আধুনিক চিকিৎসা ও অপারেশন করে থাকেন। তিনি Stroke ও Endovascular Neurosurgery-তে উন্নত প্রশিক্ষণপ্রাপ্ত এবং Popular Medical College &amp; Hospital-এর Neurosurgery বিভাগের Assistant Professor। রোগীদের সর্বোচ্চ মানের চিকিৎসা প্রদানে তিনি প্রতিশ্রুতিবদ্ধ।</p><p>📍 হাউস #১৬, রুম-৬০২ (৬ষ্ঠ তলা), ভবন-৬, বীর উত্তম এম এ রব সড়ক (রোড #২), ধানমন্ডি আর/এ, ঢাকা ১২০৫</p><p>🕒 সময় : সন্ধ্যা ৬টা – রাত ৮টা (রবি, মঙ্গল ও বৃহস্পতিবার)</p><p>Brain, Spine, Nerve ও Stroke নিয়ে সহজ ভাষায় স্বাস্থ্য সচেতনতামূলক লেখা।</p><p>মাঝে মাঝে ঝিনঝিন করা স্বাভাবিক। কিন্তু বারবার বা স্থায়ী অবশভাব স্নায়ুর সমস্যার ইঙ্গিত দিতে পারে।</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/040-drmahmudulhasanneuro-com/gallery_1.webp" alt="Dr. Md. Mahmudul Hasan clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Dr. Md. Mahmudul Hasan — Neurosurgeon in Dhaka | Brain, Spine &amp; Stroke</span></li><li><span class="edu-bullet"></span><span>MBBS, MS (Neurosurgery) · Stroke ও Endovascular Neurosurgery-তে উন্নত প্রশিক্ষণ (DMCH)</span></li><li><span class="edu-bullet"></span><span>MBBS, MS (Neurosurgery)</span></li><li><span class="edu-bullet"></span><span>Dr. Md. Mahmudul Hasan</span></li><li><span class="edu-bullet"></span><span>About Dr. Md. Mahmudul Hasan | Dr. Md. Mahmudul Hasan</span></li><li><span class="edu-bullet"></span><span>MBBS</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/040-drmahmudulhasanneuro-com/m_fffbb0277f.jpg" alt="" loading="lazy" onerror="this.remove()"><p>🧠 Brain · Spine · Nerve · Stroke</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Brain tumor ও জটিল brain surgery</div><div class="zv-grid-2"><article class="zv-card"><p>Brain tumor ও জটিল brain surgery</p></article><article class="zv-card"><p>Stroke ও endovascular neurosurgery</p></article><article class="zv-card"><p>Minimally invasive spine surgery</p></article><article class="zv-card"><p>Nerve disorders ও neurotrauma</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-prose"><p>ডা. মোঃ মাহমুদুল হাসান একজন অভিজ্ঞ Neurosurgeon, যিনি ঢাকায় Brain, Nerve ও Spine-এর জটিল রোগের আধুনিক চিকিৎসা ও অপারেশন করে থাকেন। তিনি Stroke ও Endovascular Neurosurgery-তে উন্নত প্রশিক্ষণপ্রাপ্ত এবং Popular Medical College &amp; Hospital-এর Neurosurgery বিভাগের Assistant Professor। রোগীদের সর্বোচ্চ মানের চিকিৎসা প্রদানে তিনি প্রতিশ্রুতিবদ্ধ।</p></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(248, 250, 252);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-eyebrow">WHAT WE TREAT</div><h2 class="zv-h2">Brain · Spine · Nerve · Stroke · Skull Base</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">🧠 Brain / মস্তিষ্ক 7 টি বিষয়</a><a class="zv-btn zv-btn-outline" href="#chambers">⚡ Stroke &amp; Endovascular / স্ট্রোক 25 টি বিষয়</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Brain / মস্তিষ্ক</h3><p>7 টি বিষয়</p></article><article class="zv-card"><h3>Stroke &amp; Endovascular / স্ট্রোক</h3><p>25 টি বিষয়</p></article><article class="zv-card"><h3>Spine &amp; Back / মেরুদণ্ড</h3><p>12 টি বিষয়</p></article><article class="zv-card"><h3>Nerve / স্নায়ু</h3><p>8 টি বিষয়</p></article><article class="zv-card"><h3>Endoscopic Skull Base / এন্ডোস্কোপিক স্কাল বেস</h3><p>5 টি বিষয়</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CHAMBERS</div><h2 class="zv-h2">যেখানে রোগী দেখেন</h2><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:09666787801">09666-787801</a><a class="zv-btn zv-btn-primary" href="tel:+8801821704220">+880 1821-704220</a></div><div class="zv-grid-3"><article class="zv-card"><h3>পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি</h3><p>প্রধান চেম্বার</p></article><article class="zv-card"><h3>পপুলার মেডিকেল কলেজ — আউটডোর বিশেষায়িত চেম্বার</h3><p>📍 রুম-৬০২ (৬ষ্ঠ তলা), ভবন-৬, রোড #২, ধানমন্ডি আর/এ, ঢাকা</p></article><article class="zv-card"><h3>ব্রাহ্মণবাড়িয়া ট্রমা জেনারেল হাসপাতাল ও ডায়াগনস্টিক সেন্টার</h3><p>📍 কুমারশীল মোড়, ব্রাহ্মণবাড়িয়া</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(248, 250, 252);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-eyebrow">BLOG</div><h2 class="zv-h2">Latest from the blog</h2><div class="zv-prose"><p>Brain, Spine, Nerve ও Stroke নিয়ে সহজ ভাষায় স্বাস্থ্য সচেতনতামূলক লেখা।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">সব দেখুন</a></div><div class="zv-faq-list"><div class="zv-faq-item"><button class="zv-faq-q" type="button"><span>হাত-পা অবশ বা ঝিনঝিন: কারণ ও করণীয়</span><span class="zv-faq-icon">+</span></button><div class="zv-faq-a">Nerve &amp; Headache</div></div><div class="zv-faq-item"><button class="zv-faq-q" type="button"><span>সাধারণ মাথাব্যথা না কি গুরুতর কিছু: কখন সতর্ক হবেন?</span><span class="zv-faq-icon">+</span></button><div class="zv-faq-a">প্রায় সবারই মাথাব্যথা হয়, এবং বেশিরভাগই ক্ষতিকর নয়। গুরুতর লক্ষণগুলো জানা থাকলে দুশ্চিন্তা কমে।</div></div><div class="zv-faq-item"><button class="zv-faq-q" type="button"><span>স্লিপ ডিস্ক ও কোমর ব্যথা: কখন অপারেশন প্রয়োজন?</span><span class="zv-faq-icon">+</span></button><div class="zv-faq-a">Spine &amp; Back Pain</div></div></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Expert neurosurgical পরামর্শ দরকার? আজই consultation বুক করুন।</h2><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8809666787801">এখনই Call করুন</a><a class="zv-btn zv-btn-primary" href="https://wa.me/8809666787801?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Md.%20Mahmudul%20Hasan.">WhatsApp</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>Expert neurosurgical পরামর্শ দরকার? আজই consultation বুক করুন। এখনই Call করুন WhatsApp</p></article></div>
+            </div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Md. Mahmudul Hasan.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>হাত-পা অবশ বা ঝিনঝিন: কারণ ও করণীয়</h3>
-              <p>মাঝে মাঝে ঝিনঝিন করা স্বাভাবিক। কিন্তু বারবার বা স্থায়ী অবশভাব স্নায়ুর সমস্যার ইঙ্গিত দিতে পারে। 3 min read · 2026-06-15T00:00:00+00:00</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Quick links</h3>
-              <p>Conditions Treated Chambers ডাক্তারকে প্রশ্ন করুন</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>এন্ডোভাস্কুলার (Endovascular)</h3>
-              <p>▪ Acute Stroke Care — থ্রম্বোলাইসিস (Thrombolysis) ▪ Acute Stroke Care — মেকানিকাল থ্রম্বেকটমি (MT) ▪ অ্যানিউরিজম কয়েলিং (Aneurysm coiling) ▪ এভিএম/এভিএফ এমবোলাইজেশন (AVM/AVF embolization) ▪ স্পাইনাল এভিএফ এমবোলাইজেশন (Spinal AVF embolization) ▪ ফ্লো ডাইভার্টার (Flow diverter) ▪ ক্যারোটিড স্টেন্টিং (Carotid stenting) ▪ এমএমএ এমবোলাইজেশন (MMA embolization) ▪ সেরেব্রাল ডিএসএ (Cerebral DSA) ▪ স্পাইনাল ডিএসএ (Spinal DSA) ▪ আইপিএস স্যাম্পলিং (IPS sampling)</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>স্ট্রোক সার্জারি (Stroke Surgery)</h3>
-              <p>▪ এক্সটার্নাল ভেন্ট্রিকুলার ড্রেনেজ (EVD) ▪ বার হোল (Burr hole for CSDH) ▪ ডিকম্প্রেসিভ ক্র্যানিয়েক্টমি (DC) ▪ ক্র্যানিওটমি এবং হেমাটোমা ইভাকুয়েশন (Craniotomy &amp; hematoma evacuation) ▪ অ্যানিউরিজম ক্লিপিং (Aneurysm clipping) ▪ এভিএম এক্সিশন (AVM excision) ▪ এক্সট্রাক্রানিয়াল-ইন্ট্রাক্রানিয়াল বাইপাস (Bypass Surgery) ▪ মোয়া মোয়া সার্জারি (Moya moya surgery) ▪ ক্যারোটিড এন্ডার্টারেক্টমি (Carotid endarterectomy) ▪ ভিপি শান্ট (VP shunt)</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>▪ Brain tumor চিকিৎসা ও অপারেশন</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>▪ মস্তিষ্কে রক্ত জমাট বাঁধা (Brain Clot)</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>▪ রক্তনালী ফেটে যাওয়া (Aneurysm, AVM) সার্জারি</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>▪ মাথায় আঘাতজনিত সমস্যা (Head Injury, Trauma)</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>▪ মস্তিষ্কে পানি জমা (Hydrocephalus)</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>▪ মস্তিষ্কে সংক্রমণ (Meningitis, Encephalitis)</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>▪ Brain tumor radiosurgery</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>▪ Stroke চিকিৎসা ও পুনর্বাসন</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>▪ Endovascular neurosurgery (blocked / ruptured vessels)</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>▪ Endovascular stroke surgery</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>▪ Post-stroke rehabilitation</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>▪ Acute Stroke Care — থ্রম্বোলাইসিস (Thrombolysis)</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(15, 23, 42);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি</h3><p>📍 হাউস #১৬, রুম-৬০২ (৬ষ্ঠ তলা), ভবন-৬, বীর উত্তম এম এ রব সড়ক (রোড #২), ধানমন্ডি আর/এ, ঢাকা ১২০৫ 🕒 সময় : সন্ধ্যা ৬টা – রাত ৮টা (রবি, মঙ্গল ও বৃহস্পতিবার) 📞 09666-787801 · +880 1821-704220</p></div><div class="zv-chamber-box"><h3>পপুলার মেডিকেল কলেজ — আউটডোর বিশেষায়িত চেম্বার</h3><p>📍 রুম-৬০২ (৬ষ্ঠ তলা), ভবন-৬, রোড #২, ধানমন্ডি আর/এ, ঢাকা 🕒 সময় : সকাল ১১টা – দুপুর ১টা (শনি, সোম ও বৃহস্পতিবার) 📞 09666-787801</p></div><div class="zv-chamber-box"><h3>ব্রাহ্মণবাড়িয়া ট্রমা জেনারেল হাসপাতাল ও ডায়াগনস্টিক সেন্টার</h3><p>📍 কুমারশীল মোড়, ব্রাহ্মণবাড়িয়া 🕒 সময় : সকাল ৯টা – বিকেল ৫টা (প্রতি শুক্রবার) 📞 +880 1601-813682</p></div><div class="zv-chamber-box"><h3>চেম্বার</h3><p>পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি হাউস #১৬, রুম-৬০২ (৬ষ্ঠ তলা), ভবন-৬, বীর উত্তম এম এ রব সড়ক (রোড #২), ধানমন্ডি আর/এ, ঢাকা ১২০৫ পপুলার মেডিকেল কলেজ — আউটডোর বিশেষায়িত চেম্বার রুম-৬০২ (৬ষ্ঠ তলা), ভবন-৬, রোড #২, ধানমন্ডি আর/এ, ঢাকা ব্রাহ্মণবাড়িয়া ট্রমা জেনারেল হাসপাতাল ও ডায়াগনস্টিক সেন্টার কুমারশীল মোড়, ব্রাহ্মণবাড়িয়া</p></div><div class="zv-chamber-box"><h3>অ্যাপয়েন্টমেন্ট</h3><p>পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8809666787801">&#128222; +8809666787801</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09666787801">&#128222; 09666787801</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801821704220">&#128222; +8801821704220</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801601813682">&#128222; +8801601813682</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি</h3>
-              <p>📍 হাউস #১৬, রুম-৬০২ (৬ষ্ঠ তলা), ভবন-৬, বীর উত্তম এম এ রব সড়ক (রোড #২), ধানমন্ডি আর/এ, ঢাকা ১২০৫ 🕒 সময় : সন্ধ্যা ৬টা – রাত ৮টা (রবি, মঙ্গল ও বৃহস্পতিবার) 📞 09666-787801 · +880 1821-704220</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809666787801">&#128222; +8809666787801</a><a class="btn btn-outline btn-sm" href="tel:09666787801">&#128222; 09666787801</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>পপুলার মেডিকেল কলেজ — আউটডোর বিশেষায়িত চেম্বার</h3>
-              <p>📍 রুম-৬০২ (৬ষ্ঠ তলা), ভবন-৬, রোড #২, ধানমন্ডি আর/এ, ঢাকা 🕒 সময় : সকাল ১১টা – দুপুর ১টা (শনি, সোম ও বৃহস্পতিবার) 📞 09666-787801</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809666787801">&#128222; +8809666787801</a><a class="btn btn-outline btn-sm" href="tel:09666787801">&#128222; 09666787801</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>ব্রাহ্মণবাড়িয়া ট্রমা জেনারেল হাসপাতাল ও ডায়াগনস্টিক সেন্টার</h3>
-              <p>📍 কুমারশীল মোড়, ব্রাহ্মণবাড়িয়া 🕒 সময় : সকাল ৯টা – বিকেল ৫টা (প্রতি শুক্রবার) 📞 +880 1601-813682</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809666787801">&#128222; +8809666787801</a><a class="btn btn-outline btn-sm" href="tel:09666787801">&#128222; 09666787801</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বার</h3>
-              <p>পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি হাউস #১৬, রুম-৬০২ (৬ষ্ঠ তলা), ভবন-৬, বীর উত্তম এম এ রব সড়ক (রোড #২), ধানমন্ডি আর/এ, ঢাকা ১২০৫ পপুলার মেডিকেল কলেজ — আউটডোর বিশেষায়িত চেম্বার রুম-৬০২ (৬ষ্ঠ তলা), ভবন-৬, রোড #২, ধানমন্ডি আর/এ, ঢাকা ব্রাহ্মণবাড়িয়া ট্রমা জেনারেল হাসপাতাল ও ডায়াগনস্টিক সেন্টার কুমারশীল মোড়, ব্রাহ্মণবাড়িয়া</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809666787801">&#128222; +8809666787801</a><a class="btn btn-outline btn-sm" href="tel:09666787801">&#128222; 09666787801</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>অ্যাপয়েন্টমেন্ট</h3>
-              <p>পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809666787801">&#128222; +8809666787801</a><a class="btn btn-outline btn-sm" href="tel:09666787801">&#128222; 09666787801</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>যোগ্যতা</h3>
-              <p>✓ MS (Neurosurgery) ✓ Stroke ও Endovascular Neurosurgery-তে উন্নত প্রশিক্ষণ — DMCH</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809666787801">&#128222; +8809666787801</a><a class="btn btn-outline btn-sm" href="tel:09666787801">&#128222; 09666787801</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Md. Mahmudul Hasan&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Md. Mahmudul Hasan" data-wa="https://wa.me/8809666787801?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Md.%20Mahmudul%20Hasan." data-phone="+8809666787801">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি">পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি</option><option value="পপুলার মেডিকেল কলেজ — আউটডোর বিশেষায়িত চেম্বার">পপুলার মেডিকেল কলেজ — আউটডোর বিশেষায়িত চেম্বার</option><option value="ব্রাহ্মণবাড়িয়া ট্রমা জেনারেল হাসপাতাল ও ডায়াগনস্টিক সেন্টার">ব্রাহ্মণবাড়িয়া ট্রমা জেনারেল হাসপাতাল ও ডায়াগনস্টিক সেন্টার</option><option value="চেম্বার">চেম্বার</option><option value="অ্যাপয়েন্টমেন্ট">অ্যাপয়েন্টমেন্ট</option><option value="যোগ্যতা">যোগ্যতা</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি">পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি</option><option value="পপুলার মেডিকেল কলেজ — আউটডোর বিশেষায়িত চেম্বার">পপুলার মেডিকেল কলেজ — আউটডোর বিশেষায়িত চেম্বার</option><option value="ব্রাহ্মণবাড়িয়া ট্রমা জেনারেল হাসপাতাল ও ডায়াগনস্টিক সেন্টার">ব্রাহ্মণবাড়িয়া ট্রমা জেনারেল হাসপাতাল ও ডায়াগনস্টিক সেন্টার</option><option value="চেম্বার">চেম্বার</option><option value="অ্যাপয়েন্টমেন্ট">অ্যাপয়েন্টমেন্ট</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8809666787801">&#128222; +8809666787801</a><a class="phone-chip" href="tel:09666787801">&#128222; 09666787801</a><a class="phone-chip" href="tel:+8801821704220">&#128222; +8801821704220</a><a class="phone-chip" href="tel:+8801601813682">&#128222; +8801601813682</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>সাধারণ মাথাব্যথা না কি গুরুতর কিছু: কখন সতর্ক হবেন?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">প্রায় সবারই মাথাব্যথা হয়, এবং বেশিরভাগই ক্ষতিকর নয়। গুরুতর লক্ষণগুলো জানা থাকলে দুশ্চিন্তা কমে। 3 min read · 2026-06-10T00:00:00+00:00</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>স্লিপ ডিস্ক ও কোমর ব্যথা: কখন অপারেশন প্রয়োজন?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">কোমর ব্যথা খুবই সাধারণ এবং স্লিপ ডিস্ক এর একটি প্রধান কারণ। সুসংবাদ হলো — বেশিরভাগ ক্ষেত্রেই অপারেশন ছাড়াই সেরে ওঠে। 4 min read · 2026-06-05T00:00:00+00:00</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">ডা. মোঃ মাহমুদুল হাসান Neurosurgeon in Dhaka — Brain, Nerve, Spine ও Stroke Specialist</h3><p>MBBS, MS (Neurosurgery) · Stroke ও Endovascular Neurosurgery-তে উন্নত প্রশিক্ষণ (DMCH)</p><p>Assistant Professor of Neurosurgery, Popular Medical College &amp; Hospital</p><p>ডা. মোঃ মাহমুদুল হাসান একজন অভিজ্ঞ Neurosurgeon, যিনি ঢাকায় Brain, Nerve ও Spine-এর জটিল রোগের আধুনিক চিকিৎসা ও অপারেশন করে থাকেন। তিনি Stroke ও Endovascular Neurosurgery-তে উন্নত প্রশিক্ষণপ্রাপ্ত এবং Popular Medical College &amp; Hospital-এর Neurosurgery বিভাগের Assistant Professor। রোগীদের সর্বোচ্চ মানের চিকিৎসা প্রদানে তিনি প্রতিশ্রুতিবদ্ধ।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Brain · Spine · Nerve · Stroke · Skull Base</h3><p>Stroke &amp; Endovascular / স্ট্রোক</p><p>Spine &amp; Back / মেরুদণ্ড</p><p>Endoscopic Skull Base / এন্ডোস্কোপিক স্কাল বেস</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">যেখানে রোগী দেখেন</h3><p>পপুলার ডায়াগনস্টিক সেন্টার, ধানমন্ডি</p><p>📍 হাউস #১৬, রুম-৬০২ (৬ষ্ঠ তলা), ভবন-৬, বীর উত্তম এম এ রব সড়ক (রোড #২), ধানমন্ডি আর/এ, ঢাকা ১২০৫</p><p>🕒 সময় : সন্ধ্যা ৬টা – রাত ৮টা (রবি, মঙ্গল ও বৃহস্পতিবার)</p><p>📞 09666-787801 · +880 1821-704220</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Latest from the blog</h3><p>Brain, Spine, Nerve ও Stroke নিয়ে সহজ ভাষায় স্বাস্থ্য সচেতনতামূলক লেখা।</p><p>হাত-পা অবশ বা ঝিনঝিন: কারণ ও করণীয়</p><p>মাঝে মাঝে ঝিনঝিন করা স্বাভাবিক। কিন্তু বারবার বা স্থায়ী অবশভাব স্নায়ুর সমস্যার ইঙ্গিত দিতে পারে।</p><p>3 min read · 2026-06-15T00:00:00+00:00</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Md. Mahmudul Hasan</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Neurosurgery (নিউরোসার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8809666787801 / 09666787801</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Md. Mahmudul Hasan</h3>
+          <div style="font-size:14px;color:#94a3b8;">Neurosurgery (নিউরোসার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8809666787801 / 09666787801</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://drmahmudulhasanneuro.com" target="_blank" rel="noopener">Original Site (drmahmudulhasanneuro.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drmahmudulhasanneuro.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drmahmudulhasanneuro.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Md. Mahmudul Hasan. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8809666787801">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8809666787801?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Md.%20Mahmudul%20Hasan." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

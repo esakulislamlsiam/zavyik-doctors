@@ -7,272 +7,159 @@
   <meta name="description" content="Prof. Dr. Md. Badrul Alam, Best Cardiologist in Dhaka Bangladesh, Best Cardiology Doctor in Dhaka, Best Heart Specialist Doctor in Dhaka">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400|Inter:600&amp;display=swap&amp;ver=4.14.5"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #b91c1c;
-      --accent-dark: #991b1b;
-      --accent-soft: #fef2f2;
-      --accent-rgb: 185, 28, 28;
+      --site-bg: rgb(241, 243, 244);
+      --site-fg: rgb(11, 19, 65);
+      --site-hdr-bg: rgb(241, 243, 244);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(97, 206, 112);
+      --site-accent-fg: #0b1324;
+      --site-radius: 3px;
+      --site-card-radius: 16px;
+      --site-font-body: "Open Sans", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Roboto, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #020 &bull; Source: profbadrulcardiologist.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#020 &bull; Original Design Preserved &amp; Upgraded from profbadrulcardiologist.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://profbadrulcardiologist.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://profbadrulcardiologist.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.A</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. Md. Badrul Alam</div>
-          <div class="brand-spec">Cardiology &bull; কার্ডিওলজি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.A</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. Md. Badrul Alam</div>
+          <div class="zv-brand-spec">Cardiology &bull; কার্ডিওলজি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-8">About</a><a href="#sec-2">Service</a><a href="#chambers">Contact</a><a href="#chambers">WhatsApp SMS: 01715 79 96 07</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:01715799607">Call 01715799607</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:01715799607">01715799607</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">কার্ডিওলজি &bull; Cardiology</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. Md. Badrul Alam</p>
-          <h1 class="hero-title">Cardiologist &amp; Medicine Specialist You Can Trust.</h1>
-          <p class="hero-designation">Cardiologist &amp; Medicine Specialist</p>
-          <div class="degree-tags"><span class="degree-tag">Best Cardiologist in Dhaka Bangladesh - Prof. Dr. Md. Badrul Alam</span><span class="degree-tag">Prof. Dr. Md. Badrul Alam</span><span class="degree-tag">MBBS, MCPS( Internal Medicine), D.Card. MD( Cardiology)</span><span class="degree-tag">Fellow, Interventional Cardiology, Fortis Escorts Heart Institute, New Delhi, India,</span></div>
-          <p class="hero-sub">Prof. Dr. Md. Badrul Alam, Best Cardiologist in Dhaka Bangladesh, Best Cardiology Doctor in Dhaka, Best Heart Specialist Doctor in Dhaka</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:01715799607">&#128222; Call Serial: 01715799607</a><a class="btn btn-whatsapp" href="https://wa.me/8801715799607?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Cardiology (কার্ডিওলজি)</span><span><strong>Primary Chamber:</strong> Anowar Khan Modern Cardiac Center</span><span><strong>Email:</strong> mbadrulalam1958@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/020-profbadrulcardiologist-com/portrait.webp" alt="Prof. Dr. Md. Badrul Alam" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.A</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. Md. Badrul Alam</div>
-              <div class="portrait-caption-sub">Cardiology</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(241, 243, 244);--sec-fg:rgb(11, 19, 65);"><div class="zv-wrap">
+            <div class="zv-eyebrow">কার্ডিওলজি • Cardiology</div><h1 class="zv-h1">Most Experienced Cardiologist &amp; Medicine Specialist</h1><div class="zv-degrees"><span class="zv-degree-pill">Best Cardiologist in Dhaka Bangladesh - Prof. Dr. Md. Badrul Alam</span><span class="zv-degree-pill">Prof. Dr. Md. Badrul Alam</span><span class="zv-degree-pill">MBBS, MCPS( Internal Medicine), D.Card. MD( Cardiology)</span><span class="zv-degree-pill">Fellow, Interventional Cardiology, Fortis Escorts Heart Institute, New Delhi, India,</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01715799607">&#128222; 01715799607</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801715799607?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div><div class="zv-multi-imgs"><img src="../../assets/doctors/020-profbadrulcardiologist-com/portrait.webp" alt="Prof. Dr. Md. Badrul Alam" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  is-dark" style="--sec-bg:rgb(5, 87, 188);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <h2 class="zv-h2">Cardiologist &amp; Medicine Specialist You Can Trust.</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Book an Appointment</a></div><div class="zv-grid-3"><article class="zv-card"><p>If you are looking for a best Cardiologist in Dhaka Bangladesh, we are here to help. We are known for the best, affordable, and painless treatments with quick appointments and timely solutions. Prof. Dr. Md. Badrul Alam is an renowned and best cardiologist in Dhaka Bangladesh.</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(241, 243, 244);--sec-fg:rgb(11, 19, 65);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Prof. Dr. Muhammad Badrul Alam</div><h2 class="zv-h2">Most Experienced Cardiologist &amp; Medicine Specialist</h2><div class="zv-prose"><p>Prof. Dr. Muhammad Badrul Alam MBBS, MCPS( Internal Medicine), D.Card. MD( Cardiology) Fellow, Interventional Cardiology, Fortis Escorts Heart Institute, New Delhi, India, Cardiologist &amp; Medicine Specialist Former Professor and Head of the Department of Cardiology, Sir Salimullah Medical College &amp; Mitford Hospital, Dhaka.</p><p>Chamber: Anowar Khan Modern Cardiac Center Block-F, House-20, Road- 8, Dhanmondi, Dhaka-1205 Visiting Hours: 7:00 pm to 10:00 pm (Friday closed) Contact Number: 01715799607, 10652, 01334767375 প্রফেসর ডা. বদরুল আলম এর সিরিয়াল এর জন‍্য রোগীর নাম, তারিখ ও মোবাইল নাম্বার দিয়ে নিচের নাম্বারে মেসেজ পাঠান- ( অনুগ্রহ পূর্বক ফোন করবেন না )। ০১৭১৫৭৯৯৬০৭</p></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(241, 243, 244);--sec-fg:rgb(11, 19, 65);"><div class="zv-wrap">
+            <div class="zv-prose"><p>অধ্যাপক ডা. মুহাম্মদ বদরুল আলম ১৯৮৪ সালে সিলেট এম এ জি ওসমানী মেডিক্যাল কলেজ থেকে এম বি বি এস পাশ করেন, তিনি স্বাস্থ্য মন্ত্রণালয়ের অধীনে বি সি এস ক‍্যাডারে সরকারি চাকরিতে বিভিন্ন পদমর্যাদায় কর্মরত ছিলেন।</p><p>তিনি ঢাকা বিশ্ববিদ্যালয়ের অধীনে জাতীয় হৃদরোগ ইনস্টিটিউট ও হাসপাতাল থেকে ১৯৯৪ সালে ডি.কার্ড. ডিগ্রি এবং ২০০২ সালের জানুয়ারিতে এম.ডি. ডিগ্রি অর্জন করেন।</p><p>তিনি ১৯৯৯ সালে বি.সি.পি.এস. থেকে ইন্টারনাল মেডিসিনে এম.সি.পি.এস. ডিগ্রি অর্জন করেন।</p><p>তিনি জাতীয় হৃদরোগ হাসপাতালে দীর্ঘদিন কর্মরত ছিলেন। তিনি রংপুর মেডিক্যাল কলেজে এবং পরবর্তীতে স‍্যার সলিমুল্লাহ মেডিক্যাল কলেজ ও মিটফোর্ড হাসপাতালের কার্ডিওলজি বিভাগের অধ্যাপক ও বিভাগীয় প্রধানের দায়িত্ব পালন করেন।</p><p>তিনি সার্ক ( SAARC- সাউথ এশিয়ান এসোসিয়েশন ফর রেজিওনাল কোঅপারেশন) কার্ডিয়াক সোসাইটির স্কলারশিপ পেয়ে নয়া দিল্লিতে অবস্থিত ভারতের অন্যতম শীর্ষস্থানীয় হাসপাতাল ফর্টিস এসকর্টস হসপিটাল অ্যান্ড রিসার্চ সেন্টারে জুলাই,২০০৪ থেকে জুন, ২০০৫ সাল পর্যন্ত এক বৎসর ইন্টারভেনশনাল কার্ডিওলজিতে ফেলোশিপ করেন।</p><p>তিনি ইন্টারভেনশলাল কার্ডিওলজির বিভিন্ন বিষয়ে দক্ষতা অর্জন করেন এবং ঢাকা বিশ্ববিদ্যালয়ের অধীনে সরকারি মেডিক্যাল কলেজে/ জাতীয় হৃদরোগ ইনস্টিটিউটে ডি. কার্ড. ও এম.ডি. কার্ডিওলজি কোর্সের ডাক্তারদের প্রশিক্ষণ প্রদান করেন। তিনি হার্টের রক্তনালীর ব্লকের রিং বসানো ( পি.টি.সি.এ. ও স্টেন্টিং), হার্টের পেসমেকার স্থাপন, বাতজ্বর জনিত হার্ট ভালভ এর চিকিৎসায়,উচ্চ রক্তচাপের চিকিৎসায় পারদর্শী।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read More</a></div><div class="zv-grid-3"><article class="zv-card"><h3>হার্টের ও রক্তনালির (কার্ডিও-ভাসকুলার) রোগের লক্ষণ সমূহ-</h3><p>শিশুদের ক্ষেত্রে</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(241, 243, 244);--sec-fg:rgb(11, 19, 65);"><div class="zv-wrap">
+            <div class="zv-eyebrow">উচ্চ রক্তচাপ</div><h2 class="zv-h2">40 Years Experienced, Cardiologist &amp; Medicine Specialist</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View All Services</a></div><div class="zv-grid-3"><article class="zv-card"><p>উচ্চ রক্তচাপ জনিত হার্টের রোগ</p></article><article class="zv-card"><p>বাত জ্বর (Rheumatic Fever)</p></article><article class="zv-card"><p>বাত জ্বর জনিত হৃদরোগ (Rheumatic Heart Disease)</p></article><article class="zv-card"><p>জন্মগত হার্টের রোগ (Congenital Heart Disease)</p></article><article class="zv-card"><p>হার্টের রক্তনালীতে ব্লকজনিত রোগ (Ischemic Heart Disease)</p></article><article class="zv-card"><p>হার্ট অ্যাটাক (Heart Attack)</p></article><article class="zv-card"><p>হার্ট ফেলিউর (Heart failure)</p></article><article class="zv-card"><p>কার্ডিওমায়োপ্যাথি (Cardiomyopathy)</p></article><article class="zv-card"><p>গর্ভকালীন মায়েদের হার্টের সমস্যা (Heart Problem During Pregnancy)</p></article><article class="zv-card"><p>প্রসূতি মায়েদের হার্টের সমস্যা</p></article><article class="zv-card"><p>করোনারি এনজিওগ্রাম (Coronary Angiogram -CAG)</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/020-profbadrulcardiologist-com/m_78533debe8.jpg" alt="Best Cardiologist in Dhaka" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(241, 243, 244);--sec-fg:rgb(11, 19, 65);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">উচ্চ রক্তচাপ</div><h2 class="zv-h2">40 Years Experienced, Cardiologist &amp; Medicine Specialist</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View All Services</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/020-profbadrulcardiologist-com/m_78533debe8.jpg" alt="Best Cardiologist in Dhaka" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. Md. Badrul Alam</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Cardiologist &amp; Medicine Specialist</p><p>If you are looking for a best Cardiologist in Dhaka Bangladesh, we are here to help. We are known for the best, affordable, and painless treatments with quick appointments and timely solutions. Prof. Dr. Md. Badrul Alam is an renowned and best cardiologist in Dhaka Bangladesh.</p><p>MBBS, MCPS( Internal Medicine), D.Card. MD( Cardiology) Fellow, Interventional Cardiology, Fortis Escorts Heart Institute, New Delhi, India</p><p>01715799607, 10652, 01334767375</p><p>Block-F, House-20, Road- 8, Dhanmondi, Dhaka - 1205</p><p>Prof. Dr. Muhammad Badrul Alam MBBS, MCPS( Internal Medicine), D.Card. MD( Cardiology) Fellow, Interventional Cardiology, Fortis Escorts Heart Institute, New Delhi, India, Cardiologist &amp; Medicine Specialist</p><p>Chamber- Anowar Khan Modern Cardiac Center Block-F, House-20, Road- 8, Dhanmondi, Dhaka Visiting Hours: 7:00 pm to 10:00 pm (Friday closed) Contact Number: 01715799607, 10652, 01334767375</p><p>প্রফেসর ডা. বদরুল আলম এর সিরিয়াল এর জন‍্য রোগীর নাম, তারিখ ও মোবাইল নাম্বার দিয়ে নিচের নাম্বারে মেসেজ পাঠান- ( অনুগ্রহ পূর্বক ফোন করবেন না )। ০১৭১৫৭৯৯৬০৭</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/020-profbadrulcardiologist-com/gallery_1.jpg" alt="Prof. Dr. Md. Badrul Alam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/020-profbadrulcardiologist-com/gallery_2.jpg" alt="Prof. Dr. Md. Badrul Alam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/020-profbadrulcardiologist-com/gallery_3.webp" alt="Prof. Dr. Md. Badrul Alam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>বুকে ব্যথা,</span></li><li><span class="edu-bullet"></span><span>বুকে ব্যথার সাথে দুই হাতে, চোয়ালে বা পেটে ও পিঠে ব্যথা হওয়া, শ্বাসকষ্ট, কাশি ( LVF),</span></li><li><span class="edu-bullet"></span><span>কাশির সাথে রক্তক্ষরণ হওয়া,</span></li><li><span class="edu-bullet"></span><span>বুক ধড়ফড়, মাথা ঘোরা,</span></li><li><span class="edu-bullet"></span><span>মাথা ঘুরে পড়ে যাওয়া,</span></li><li><span class="edu-bullet"></span><span>মাথা ব্যথা হওয়া,</span></li><li><span class="edu-bullet"></span><span>অল্প পরিশ্রমেই খুব বেশি ক্লান্ত হওয়া,</span></li><li><span class="edu-bullet"></span><span>পরিশ্রমের কাজ করতে না পারা,</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(241, 243, 244);--sec-fg:rgb(11, 19, 65);"><div class="zv-wrap">
+            <h2 class="zv-h2">Book an Appointment &amp; You’re Done!</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Reserve My Slot!</a></div><div class="zv-grid-3"><article class="zv-card"><p>Looking for a best Cardiologist in Dhaka Bangladesh and treatments without a long waiting time?</p></article></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(241, 243, 244);--sec-fg:rgb(11, 19, 65);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">40+ Years of experience</div><h2 class="zv-h2">We Make Cardiology Treatments Good quality care!</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Book an Appointment</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/020-profbadrulcardiologist-com/m_257f53189c.webp" alt="Meet Prof. Dr. Md. Badrul Alam" loading="lazy" onerror="this.remove()"><h3>Meet Prof. Dr. Md. Badrul Alam</h3><p>MBBS, MCPS( Internal Medicine), D.Card. MD( Cardiology) Fellow, Interventional Cardiology, Fortis Escorts Heart Institute, New Delhi, India</p></article></div>
+            </div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(241, 243, 244);--sec-fg:rgb(11, 19, 65);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">What Our Patients Say About Best Cardiologist in Dhaka</h2>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/020-profbadrulcardiologist-com/m_1a79fd0535.jpg" alt="Testimonials" loading="lazy" onerror="this.remove()"><h3>Testimonials</h3><p>What Our Patients Say About Best Cardiologist in Dhaka &quot;Prof. Dr. Badrul Alam combines deep medical knowledge with a kind and patient-focused approach. I felt confident and well cared for throughout my treatment. I think he is a best cardiologist in Dhaka Bangladesh&quot; Mahmuda Hai &quot;A truly experienced cardiologist &amp; Best Cardiologist in Dha</p></article></div>
+            </div></section><section id="sec-9" class="zv-sec  is-dark" style="--sec-bg:rgb(5, 27, 231);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-eyebrow">Call Today</div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Schedule Now</a></div><div class="zv-grid-2"><article class="zv-card"><h3>Call Today</h3><p>01715799607, 10652, 01334767375</p></article><article class="zv-card"><h3>Anowar Khan Modern Cardiac Center</h3><p>Block-F, House-20, Road- 8, Dhanmondi, Dhaka - 1205</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. Md. Badrul Alam.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Meet Prof. Dr. Md. Badrul Alam</h3>
-              <p>MBBS, MCPS( Internal Medicine), D.Card. MD( Cardiology) Fellow, Interventional Cardiology, Fortis Escorts Heart Institute, New Delhi, India 40+ Years of experience Highly Equipped Clinic Good quality care &amp; service</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Contact number: 01715799607, 10652, 01334767375</h3>
-              <p>প্রফেসর ডা. বদরুল আলম এর সিরিয়াল এর জন‍্য রোগীর নাম, তারিখ ও মোবাইল নাম্বার দিয়ে নিচের নাম্বারে মেসেজ পাঠান- ( অনুগ্রহ পূর্বক ফোন করবেন না )। ০১৭১৫৭৯৯৬০৭</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>40+ Years of experience</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Highly Equipped Clinic</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Good quality care &amp; service</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(241, 243, 244);--sec-fg:rgb(11, 19, 65);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Anowar Khan Modern Cardiac Center</h3><p>Block-F, House-20, Road- 8, Dhanmondi, Dhaka-1205</p></div><div class="zv-chamber-box"><h3>Book an Appointment &amp; You’re Done!</h3><p>Looking for a best Cardiologist in Dhaka Bangladesh and treatments without a long waiting time?</p></div><div class="zv-chamber-box"><h3>Book an Appointment &amp; You’re Done!</h3><p>Simply reserve a time slot, walk in at the appointed time and get prioritized treatments at no extra cost.</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01715799607">&#128222; 01715799607</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:10652">&#128222; 10652</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01334767375">&#128222; 01334767375</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09613787801">&#128222; 09613787801</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Anowar Khan Modern Cardiac Center</h3>
-              <p>Block-F, House-20, Road- 8, Dhanmondi, Dhaka-1205</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01715799607">&#128222; 01715799607</a><a class="btn btn-outline btn-sm" href="tel:10652">&#128222; 10652</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Book an Appointment &amp; You’re Done!</h3>
-              <p>Looking for a best Cardiologist in Dhaka Bangladesh and treatments without a long waiting time?</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01715799607">&#128222; 01715799607</a><a class="btn btn-outline btn-sm" href="tel:10652">&#128222; 10652</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Book an Appointment &amp; You’re Done!</h3>
-              <p>Simply reserve a time slot, walk in at the appointed time and get prioritized treatments at no extra cost.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01715799607">&#128222; 01715799607</a><a class="btn btn-outline btn-sm" href="tel:10652">&#128222; 10652</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. Md. Badrul Alam&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. Md. Badrul Alam" data-wa="https://wa.me/8801715799607?text=Assalamu Alaikum, I would like to book an appointment." data-phone="01715799607">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Anowar Khan Modern Cardiac Center">Anowar Khan Modern Cardiac Center</option><option value="Book an Appointment &amp; You’re Done!">Book an Appointment &amp; You’re Done!</option><option value="Book an Appointment &amp; You’re Done!">Book an Appointment &amp; You’re Done!</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Anowar Khan Modern Cardiac Center">Anowar Khan Modern Cardiac Center</option><option value="Book an Appointment &amp; You’re Done!">Book an Appointment &amp; You’re Done!</option><option value="Book an Appointment &amp; You’re Done!">Book an Appointment &amp; You’re Done!</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:01715799607">&#128222; 01715799607</a><a class="phone-chip" href="tel:10652">&#128222; 10652</a><a class="phone-chip" href="tel:01334767375">&#128222; 01334767375</a><a class="phone-chip" href="tel:09613787801">&#128222; 09613787801</a><a class="phone-chip" href="tel:09666787801">&#128222; 09666787801</a><a class="phone-chip" href="tel:10636">&#128222; 10636</a><a class="phone-chip" href="mailto:mbadrulalam1958@gmail.com">&#9993; mbadrulalam1958@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Cardiologist &amp; Medicine Specialist You Can Trust.</h3><p>If you are looking for a best Cardiologist in Dhaka Bangladesh, we are here to help. We are known for the best, affordable, and painless treatments with quick appointments and timely solutions. Prof. Dr. Md. Badrul Alam is an renowned and best cardiologist in Dhaka Bangladesh.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">What Our Clients Say</h3><p>01715799607, 10652, 01334767375</p><p>Block-F, House-20, Road- 8, Dhanmondi, Dhaka - 1205</p><p>Prof. Dr. Muhammad Badrul Alam MBBS, MCPS( Internal Medicine), D.Card. MD( Cardiology) Fellow, Interventional Cardiology, Fortis Escorts Heart Institute, New Delhi, India, Cardiologist &amp; Medicine Specialist</p><p>Chamber- Anowar Khan Modern Cardiac Center Block-F, House-20, Road- 8, Dhanmondi, Dhaka Visiting Hours: 7:00 pm to 10:00 pm (Friday closed) Contact Number: 01715799607, 10652, 01334767375</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Not Sure What You Need?</h3><p>01715799607, 10652, 01334767375</p><p>Block-F, House-20, Road- 8, Dhanmondi, Dhaka - 1205</p><p>Prof. Dr. Muhammad Badrul Alam MBBS, MCPS( Internal Medicine), D.Card. MD( Cardiology) Fellow, Interventional Cardiology, Fortis Escorts Heart Institute, New Delhi, India, Cardiologist &amp; Medicine Specialist</p><p>Chamber- Anowar Khan Modern Cardiac Center Block-F, House-20, Road- 8, Dhanmondi, Dhaka Visiting Hours: 7:00 pm to 10:00 pm (Friday closed) Contact Number: 01715799607, 10652, 01334767375</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Have Any Queries?</h3><p>Contact number: 01715799607, 10652, 01334767375</p><p>প্রফেসর ডা. বদরুল আলম এর সিরিয়াল এর জন‍্য রোগীর নাম, তারিখ ও মোবাইল নাম্বার দিয়ে নিচের নাম্বারে মেসেজ পাঠান- ( অনুগ্রহ পূর্বক ফোন করবেন না )। ০১৭১৫৭৯৯৬০৭</p><p>mbadrulalam1958@gmail.com</p><p>Anowar Khan Modern Cardiac Center</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. Md. Badrul Alam</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Cardiology (কার্ডিওলজি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 01715799607 / 10652</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. Md. Badrul Alam</h3>
+          <div style="font-size:14px;color:#94a3b8;">Cardiology (কার্ডিওলজি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 01715799607 / 10652</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://profbadrulcardiologist.com" target="_blank" rel="noopener">Original Site (profbadrulcardiologist.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://profbadrulcardiologist.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (profbadrulcardiologist.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. Md. Badrul Alam. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:01715799607">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801715799607?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

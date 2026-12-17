@@ -7,342 +7,193 @@
   <meta name="description" content="Prof. Dr. Mohammad Abdullah is a pioneer Cochlear Implant Surgeon, Former Principal &amp; Founder Director at National Institute of ENT, Dhaka. Book an appointment today.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:wght@600;700;800&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0f766e;
-      --accent-dark: #115e59;
-      --accent-soft: #f0fdfa;
-      --accent-rgb: 15, 118, 110;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(30, 41, 59);
+      --site-hdr-bg: rgba(255, 255, 255, 0.95);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(12, 89, 99);
+      --site-accent-fg: #ffffff;
+      --site-radius: 6px;
+      --site-card-radius: 16px;
+      --site-font-body: "Plus Jakarta Sans", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Playfair Display", serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #076 &bull; Source: drmohammadabdullah.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#076 &bull; Original Design Preserved &amp; Upgraded from drmohammadabdullah.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drmohammadabdullah.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drmohammadabdullah.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.A</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. Mohammad Abdullah</div>
-          <div class="brand-spec">ENT (Ear, Nose &amp; Throat) &bull; নাক কান গলা</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/076-drmohammadabdullah-com/m_9248d6cb05.jpg" alt="Prof. Dr. Mohammad Abdullah" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.A</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. Mohammad Abdullah</div>
+          <div class="zv-brand-spec">ENT (Ear, Nose &amp; Throat) &bull; নাক কান গলা</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">HOME</a><a href="#sec-2">ABOUT</a><a href="#chambers">BLOG</a><a href="#chambers">Images</a><a href="#sec-7">Videos</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:09666710710">Call 09666-710-710</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:09666710710">09666-710-710</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">নাক কান গলা &bull; ENT (Ear, Nose &amp; Throat)</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. Mohammad Abdullah</p>
-          <h1 class="hero-title">Expert ENT Surgery &amp; Cochlear Implant Pioneer</h1>
-          <p class="hero-designation">Prof. Dr. Mohammad Abdullah | Best ENT Specialist &amp; Head-Neck Surgeon in Dhaka</p>
-          <div class="degree-tags"><span class="degree-tag">obtained MBBS in 1980 and FCPS in 1988. He has been serving in teaching posts in various capacities across top postgraduate medical institutions in Bangladesh for over 34 years.</span><span class="degree-tag">MBBS Graduation</span><span class="degree-tag">FCPS Completion</span><span class="degree-tag">Achieved Fellowship in Otolaryngology (ENT).</span></div>
-          <p class="hero-sub">Prof. Dr. Mohammad Abdullah is a pioneer Cochlear Implant Surgeon, Former Principal &amp; Founder Director at National Institute of ENT, Dhaka. Book an appointment today.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:09666710710">&#128222; Call Serial: 09666-710-710</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</span><span><strong>Primary Chamber:</strong> Principal</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/076-drmohammadabdullah-com/portrait.jpg" alt="Prof. Dr. Mohammad Abdullah" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.A</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. Mohammad Abdullah</div>
-              <div class="portrait-caption-sub">ENT (Ear, Nose &amp; Throat)</div>
-            </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. Mohammad Abdullah</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Pioneer in Cochlear Implant surgery and leader in National Strategy for Sound Hearing 2030.</p><p>Hi! I&#x27;m Prof. Dr. Mohammad Abdullah .</p><p>Pioneer in Cochlear Implant Bangladesh.</p><p>Prof. Dr. Mohammad Abdullah obtained MBBS in 1980 and FCPS in 1988. He has been serving in teaching posts in various capacities across top postgraduate medical institutions in Bangladesh for over 34 years.</p><p>He served as the Principal of a reputed medical college and was the Founder Director of the National Institute of ENT . As the National Focal Point for Prevention of Deafness, he authored the national strategy document &quot;Sound Hearing 2030&quot; .</p><p>A pioneer in Cochlear Implant Surgery in Bangladesh , he successfully conducted the earliest cases in both government and private sectors. He continues to contribute to postgraduate programs at BCPS and international institutions in Nepal and Pakistan.</p><p>Documented moments of recovery, post-operative results, and surgical care excellence.</p><p>Official policy frameworks and strategic documents concerning ear care, deafness prevention, and hearing impairment control in Bangladesh.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/076-drmohammadabdullah-com/gallery_1.webp" alt="Prof. Dr. Mohammad Abdullah clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/076-drmohammadabdullah-com/gallery_2.webp" alt="Prof. Dr. Mohammad Abdullah clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/076-drmohammadabdullah-com/gallery_3.webp" alt="Prof. Dr. Mohammad Abdullah clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Completed medical graduation with distinction.</span></li><li><span class="edu-bullet"></span><span>Achieved Fellowship in Otolaryngology (ENT).</span></li><li><span class="edu-bullet"></span><span>Two specialized sessions with Prof. Armin Loewe in Germany.</span></li><li><span class="edu-bullet"></span><span>Established Skill labs for ear surgery training. Organising hands-on training in otology.</span></li><li><span class="edu-bullet"></span><span>Served in various teaching capacities at top medical colleges.</span></li><li><span class="edu-bullet"></span><span>Sir Salimullah Medical College &amp; Popular Medical College.</span></li><li><span class="edu-bullet"></span><span>Led the establishment of National Institute of ENT.</span></li><li><span class="edu-bullet"></span><span>First to perform successful cases in Govt. and Private sectors.</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
-    
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. Mohammad Abdullah.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Academic Milestones</h3>
-              <p>Completed medical graduation with distinction. Achieved Fellowship in Otolaryngology (ENT). Two specialized sessions with Prof. Armin Loewe in Germany. Established Skill labs for ear surgery training. Organising hands-on training in otology.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>MBBS Graduation</h3>
-              <p>Completed medical graduation with distinction.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>FCPS Completion</h3>
-              <p>Achieved Fellowship in Otolaryngology (ENT).</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Audiology Training (Bonn)</h3>
-              <p>Two specialized sessions with Prof. Armin Loewe in Germany.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Continuous Education</h3>
-              <p>Established Skill labs for ear surgery training. Organising hands-on training in otology.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Professional Career</h3>
-              <p>Served in various teaching capacities at top medical colleges. Sir Salimullah Medical College &amp; Popular Medical College. Led the establishment of National Institute of ENT. First to perform successful cases in Govt. and Private sectors. Focal point for Deafness Prevention strategy.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Teaching Excellence</h3>
-              <p>Served in various teaching capacities at top medical colleges.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Director, National ENT Institute</h3>
-              <p>Led the establishment of National Institute of ENT.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Cochlear Implant</h3>
-              <p>First to perform successful cases in Govt. and Private sectors.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Sound Hearing 2030</h3>
-              <p>Focal point for Deafness Prevention strategy.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>National Strategy on Prevention of Deafness and Hearing Impairment in Bangladesh</h3>
-              <p>Official framework addressing ear care infrastructure and public health initiatives.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Project Proposal On Prevention and Control of Deafness &amp; Hearing Impairment</h3>
-              <p>The updated action plan and upgraded guidelines for modern clinical and community ENT practices.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Bangladesh ent hospital</h3>
-              <p>A curated archive of advanced ENT surgical procedures, case studies, and clinical milestones for medical professionals and academic research.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Appointment Serial</h3>
-              <p>09666-710-710, 02-222241857-9 01717-250667, 02-222243213</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Visiting Hours</h3>
-              <p>Everyday 11:00AM-01:00PM &amp; 05:30PM - 08:00PM</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Deafness &amp; Hearing Loss</h3>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(30, 41, 59);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">ENT &amp; HEAD-NECK SPECIALIST</div><h1 class="zv-h1">Expert ENT Surgery &amp; Cochlear Implant Pioneer</h1><div class="zv-degrees"><span class="zv-degree-pill">obtained MBBS in 1980 and FCPS in 1988. He has been serving in teaching posts in various capacities across top postgraduate medical institutions in Bangladesh for over 34 years.</span><span class="zv-degree-pill">MBBS Graduation</span><span class="zv-degree-pill">FCPS Completion</span><span class="zv-degree-pill">Achieved Fellowship in Otolaryngology (ENT).</span></div><div class="zv-prose"><p>Pioneer in Cochlear Implant surgery and leader in National Strategy for Sound Hearing 2030.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:09666710710">&#128222; 09666-710-710</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
               
-            </article></div>
-          </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/076-drmohammadabdullah-com/m_073090ca8c.jpg" alt="Prof. Dr. Mohammad Abdullah - Top ENT Specialist in Dhaka Bangladesh" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-2"><article class="zv-card"><p>Book Appointment</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/076-drmohammadabdullah-com/m_073090ca8c.jpg" alt="" loading="lazy" onerror="this.remove()"><p>Hi! I&#x27;m Prof. Dr. Mohammad Abdullah.</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgba(248, 250, 252, 0.5);--sec-fg:rgb(30, 41, 59);"><div class="zv-wrap">
+            <div class="zv-eyebrow">OUR EXPERTISE</div><h2 class="zv-h2">Specialized ENT Treatments</h2><div class="zv-grid-3"><article class="zv-card"><h3>DEAFNESS &amp; HEARING LOSS</h3></article><article class="zv-card"><h3>SINUS &amp; NASAL POLYPS</h3></article><article class="zv-card"><h3>TONSIL &amp; ADENOID</h3></article><article class="zv-card"><h3>EAR DISCHARGE/INFECTION</h3></article><article class="zv-card"><h3>VOICE &amp; THROAT DISORDERS</h3></article><article class="zv-card"><h3>HEAD &amp; NECK TUMORS</h3></article><article class="zv-card"><h3>SNORING &amp; SLEEP APNEA</h3></article><article class="zv-card"><h3>COCHLEAR IMPLANT SURGERY</h3></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(30, 41, 59);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">ABOUT DOCTOR</div><h2 class="zv-h2">Biography</h2><div class="zv-prose"><p>Prof. Dr. Mohammad Abdullah obtained MBBS in 1980 and FCPS in 1988. He has been serving in teaching posts in various capacities across top postgraduate medical institutions in Bangladesh for over 34 years.</p><p>He served as the Principal of a reputed medical college and was the Founder Director of the National Institute of ENT. As the National Focal Point for Prevention of Deafness, he authored the national strategy document &quot;Sound Hearing 2030&quot;.</p><p>A pioneer in Cochlear Implant Surgery in Bangladesh, he successfully conducted the earliest cases in both government and private sectors. He continues to contribute to postgraduate programs at BCPS and international institutions in Nepal and Pakistan.</p><p>RESEARCH PUBLICATIONS</p><p>SURGEONS TRAINED</p></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/076-drmohammadabdullah-com/m_073090ca8c.jpg" alt="Prof. Dr. Mohammad Abdullah - ENT Specialist Profile" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
             
-            <article class="chamber-card">
-              <h3>Principal</h3>
-              <p>Sir Salimullah Medical College &amp; Popular Medical College.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09666710710">&#128222; 09666-710-710</a><a class="btn btn-outline btn-sm" href="tel:096667107100222224185790171725066702222243213">&#128222; 09666-710-710, 02-222241857-9 01717-250667, 02-222243213</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Bangladesh ENT Hospital Ltd.</h3>
-              <p>Navana Newbury Place (3rd Floor) 4/1-A, Sobhanbag, Dhaka 1207 Opposite to Rapa Plaza, Near 27 No Bus Stand Bangladesh ENT Hospital Ltd Everyday 11:00AM - 01:00PM &amp; 05:30PM - 08:00PM 09666-710-710, 02-222241857-9, 01717-250667, 02-222243213</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09666710710">&#128222; 09666-710-710</a><a class="btn btn-outline btn-sm" href="tel:096667107100222224185790171725066702222243213">&#128222; 09666-710-710, 02-222241857-9 01717-250667, 02-222243213</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>বাংলাদেশ ই এন টি হাসপাতাল লিমিটেড.</h3>
-              <p>নাভানা নিউবেরী প্লেস (৩য় তলা), ৪/১-এ সোবহানবাগ, মিরপুর রোড, ঢাকা - ১২০৭ (রাপা প্লাজার বিপরীতে, ২৭ নম্বর বাসস্ট্যান্ড সংলগ্ন) Bangladesh ENT Hospital Ltd প্রতিদিন সকাল ১১:০০ - দুপুর ০১:০০ এবং বিকাল ০৫:৩০ - সন্ধ্যা ০৮:০০ টা ০৯৬৬৬-৭১০-৭১০, ০২-২২২২৪১৮৫৭-৯, ০১৭১৭-২৫০৬৬৭, ০২-২২২২৪৩২১৩</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09666710710">&#128222; 09666-710-710</a><a class="btn btn-outline btn-sm" href="tel:096667107100222224185790171725066702222243213">&#128222; 09666-710-710, 02-222241857-9 01717-250667, 02-222243213</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber Location</h3>
-              <p>Navana Newbury Place (3rd Floor) 4/1-A, Sobhanbag, Dhaka 1207 Opposite to Rapa Plaza, Near 27 No Bus Stand Bangladesh ENT Hospital Ltd</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09666710710">&#128222; 09666-710-710</a><a class="btn btn-outline btn-sm" href="tel:096667107100222224185790171725066702222243213">&#128222; 09666-710-710, 02-222241857-9 01717-250667, 02-222243213</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Visiting Hours &amp; Chambers</h3>
-              <p>Schedule an appointment at your preferred location in Dhaka with Prof. Dr. Mohammad Abdullah.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09666710710">&#128222; 09666-710-710</a><a class="btn btn-outline btn-sm" href="tel:096667107100222224185790171725066702222243213">&#128222; 09666-710-710, 02-222241857-9 01717-250667, 02-222243213</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Visiting Hours &amp; Chambers</h3>
-              <p>Navana Newbury Place (3rd Floor) 4/1-A, Sobhanbag, Dhaka 1207 Opposite to Rapa Plaza, Near 27 No Bus Stand Bangladesh ENT Hospital Ltd</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09666710710">&#128222; 09666-710-710</a><a class="btn btn-outline btn-sm" href="tel:096667107100222224185790171725066702222243213">&#128222; 09666-710-710, 02-222241857-9 01717-250667, 02-222243213</a></div>
-            </article>
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(248, 250, 252);--sec-fg:rgb(30, 41, 59);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">1980</div><h2 class="zv-h2">Research &amp; Career Journey</h2><div class="zv-prose"><p>Completed medical graduation with distinction.</p><p>Achieved Fellowship in Otolaryngology (ENT).</p><p>Two specialized sessions with Prof. Armin Loewe in Germany.</p><p>Established Skill labs for ear surgery training. Organising hands-on training in otology.</p><p>Served in various teaching capacities at top medical colleges.</p><p>Sir Salimullah Medical College &amp; Popular Medical College.</p></div>
+            </div>
+            
+            </div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(30, 41, 59);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CHAMBER &amp; CONSULTATION</div><h2 class="zv-h2">Visiting Hours &amp; Chambers</h2><div class="zv-prose"><p>Schedule an appointment at your preferred location in Dhaka with Prof. Dr. Mohammad Abdullah.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:09666-710-710">CALL FOR SERIAL</a><a class="zv-btn zv-btn-primary" href="tel:০৯৬৬৬-৭১০-৭১০">CALL FOR SERIAL</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Bangladesh ENT Hospital Ltd.</h3><p>FRIDAY &amp; GOVT. HOLIDAY CLOSED</p></article><article class="zv-card"><p>VISITING HOURS</p></article><article class="zv-card"><p>APPOINTMENT SERIAL</p></article><article class="zv-card"><p>CALL FOR SERIAL</p></article><article class="zv-card"><h3>বাংলাদেশ ই এন টি হাসপাতাল লিমিটেড.</h3><p>শুক্রবার ও সরকারি ছুটির দিন বন্ধ</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(248, 250, 252);--sec-fg:rgb(30, 41, 59);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">CLINICAL EVIDENCE</div><h2 class="zv-h2">Patient Care &amp; Clinical Outcomes</h2><div class="zv-prose"><p>Documented moments of recovery, post-operative results, and surgical care excellence.</p><p>ENT SURGERY SUCCESS</p><p>Post-Operative Care</p></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/076-drmohammadabdullah-com/m_0b01150f70.webp" alt="ENT Patient Recovery - Case 1" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/076-drmohammadabdullah-com/m_31b0cc1f9d.webp" alt="ENT Patient Recovery - Case 2" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/076-drmohammadabdullah-com/m_01b3039554.webp" alt="ENT Patient Recovery - Case 3" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/076-drmohammadabdullah-com/m_987e9a1d93.png" alt="ENT Patient Recovery - Case 4" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(248, 250, 252);--sec-fg:rgb(30, 41, 59);"><div class="zv-wrap">
+            <div class="zv-eyebrow">MEDICAL RESOURCES</div><h2 class="zv-h2">National Strategies &amp; Guidelines</h2><div class="zv-prose"><p>Official policy frameworks and strategic documents concerning ear care, deafness prevention, and hearing impairment control in Bangladesh.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View Document</a><a class="zv-btn zv-btn-outline" href="#chambers">Download</a></div><div class="zv-grid-2"><article class="zv-card"><h3>National Strategy on Prevention of Deafness and Hearing Impairment in Bangladesh</h3><p>STRATEGIC POLICY | 2011 - 2016</p></article><article class="zv-card"><h3>Project Proposal On Prevention and Control of Deafness &amp; Hearing Impairment</h3><p>LATEST UPDATE</p></article></div></div></section><section id="sec-7" class="zv-sec  is-dark" style="--sec-bg:rgb(12, 89, 99);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">VIDEO LIBRARY</div><h2 class="zv-h2">Historical Surgery Documentation</h2>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/076-drmohammadabdullah-com/m_1ac12d6d26.jpg" alt="Bangladesh ent hospital" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>VIDEO LIBRARY</p></article></div>
+            </div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(30, 41, 59);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CONTACT DOCTOR</div><h2 class="zv-h2">Consultation</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">GET DIRECTIONS</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Chamber Location</h3><p>CONTACT DOCTOR</p></article></div></div></section>
+    
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(30, 41, 59);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Principal</h3><p>Sir Salimullah Medical College &amp; Popular Medical College.</p></div><div class="zv-chamber-box"><h3>Bangladesh ENT Hospital Ltd.</h3><p>Navana Newbury Place (3rd Floor) 4/1-A, Sobhanbag, Dhaka 1207 Opposite to Rapa Plaza, Near 27 No Bus Stand Bangladesh ENT Hospital Ltd Everyday 11:00AM - 01:00PM &amp; 05:30PM - 08:00PM 09666-710-710, 02-222241857-9, 01717-250667, 02-222243213</p></div><div class="zv-chamber-box"><h3>বাংলাদেশ ই এন টি হাসপাতাল লিমিটেড.</h3><p>নাভানা নিউবেরী প্লেস (৩য় তলা), ৪/১-এ সোবহানবাগ, মিরপুর রোড, ঢাকা - ১২০৭ (রাপা প্লাজার বিপরীতে, ২৭ নম্বর বাসস্ট্যান্ড সংলগ্ন) Bangladesh ENT Hospital Ltd প্রতিদিন সকাল ১১:০০ - দুপুর ০১:০০ এবং বিকাল ০৫:৩০ - সন্ধ্যা ০৮:০০ টা ০৯৬৬৬-৭১০-৭১০, ০২-২২২২৪১৮৫৭-৯, ০১৭১৭-২৫০৬৬৭, ০২-২২২২৪৩২১৩</p></div><div class="zv-chamber-box"><h3>Chamber Location</h3><p>Navana Newbury Place (3rd Floor) 4/1-A, Sobhanbag, Dhaka 1207 Opposite to Rapa Plaza, Near 27 No Bus Stand Bangladesh ENT Hospital Ltd</p></div><div class="zv-chamber-box"><h3>Visiting Hours &amp; Chambers</h3><p>Schedule an appointment at your preferred location in Dhaka with Prof. Dr. Mohammad Abdullah.</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09666710710">&#128222; 09666-710-710</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:096667107100222224185790171725066702222243213">&#128222; 09666-710-710, 02-222241857-9 01717-250667, 02-222243213</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:0222224185">&#128222; 02-22224185</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:0222224321">&#128222; 02-22224321</a></div>
           </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. Mohammad Abdullah&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. Mohammad Abdullah" data-wa="" data-phone="09666-710-710">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Principal">Principal</option><option value="Bangladesh ENT Hospital Ltd.">Bangladesh ENT Hospital Ltd.</option><option value="বাংলাদেশ ই এন টি হাসপাতাল লিমিটেড.">বাংলাদেশ ই এন টি হাসপাতাল লিমিটেড.</option><option value="Chamber Location">Chamber Location</option><option value="Visiting Hours &amp; Chambers">Visiting Hours &amp; Chambers</option><option value="Visiting Hours &amp; Chambers">Visiting Hours &amp; Chambers</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Principal">Principal</option><option value="Bangladesh ENT Hospital Ltd.">Bangladesh ENT Hospital Ltd.</option><option value="বাংলাদেশ ই এন টি হাসপাতাল লিমিটেড.">বাংলাদেশ ই এন টি হাসপাতাল লিমিটেড.</option><option value="Chamber Location">Chamber Location</option><option value="Visiting Hours &amp; Chambers">Visiting Hours &amp; Chambers</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:09666710710">&#128222; 09666-710-710</a><a class="phone-chip" href="tel:096667107100222224185790171725066702222243213">&#128222; 09666-710-710, 02-222241857-9 01717-250667, 02-222243213</a><a class="phone-chip" href="tel:0222224185">&#128222; 02-22224185</a><a class="phone-chip" href="tel:0222224321">&#128222; 02-22224321</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">National Strategies &amp; Guidelines</h3><p>Official policy frameworks and strategic documents concerning ear care, deafness prevention, and hearing impairment control in Bangladesh.</p><p>National Strategy on Prevention of Deafness and Hearing Impairment in Bangladesh</p><p>Official framework addressing ear care infrastructure and public health initiatives.</p><p>Project Proposal On Prevention and Control of Deafness &amp; Hearing Impairment</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Consultation</h3><p>Navana Newbury Place (3rd Floor) 4/1-A, Sobhanbag, Dhaka 1207 Opposite to Rapa Plaza, Near 27 No Bus Stand Bangladesh ENT Hospital Ltd</p><p>09666-710-710, 02-222241857-9 01717-250667, 02-222243213</p><p>Everyday 11:00AM-01:00PM &amp; 05:30PM - 08:00PM</p><p>Interactive live map view of Bangladesh ENT Hospital Ltd</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. Mohammad Abdullah</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 09666-710-710 / 09666-710-710, 02-222241857-9 01717-250667, 02-222243213</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. Mohammad Abdullah</h3>
+          <div style="font-size:14px;color:#94a3b8;">ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 09666-710-710 / 09666-710-710, 02-222241857-9 01717-250667, 02-222243213</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://drmohammadabdullah.com" target="_blank" rel="noopener">Original Site (drmohammadabdullah.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drmohammadabdullah.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drmohammadabdullah.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. Mohammad Abdullah. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:09666710710">&#128222; Call Serial</a>
+    
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

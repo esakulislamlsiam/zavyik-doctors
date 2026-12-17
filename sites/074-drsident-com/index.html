@@ -7,337 +7,181 @@
   <meta name="description" content="ঢাকায় শিশু ও প্রাপ্তবয়স্কদের কান, নাক, গলা, শ্রবণ, ভার্টিগো, সাইনাস, টনসিল, থাইরয়েড ও হেড–নেক সমস্যার বিশেষজ্ঞ মূল্যায়ন ও সার্জিক্যাল পরামর্শ।">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0f766e;
-      --accent-dark: #115e59;
-      --accent-soft: #f0fdfa;
-      --accent-rgb: 15, 118, 110;
+      --site-bg: rgb(245, 248, 250);
+      --site-fg: rgb(38, 49, 63);
+      --site-hdr-bg: rgba(248, 251, 252, 0.96);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(17, 111, 137);
+      --site-accent-fg: #ffffff;
+      --site-radius: 999px;
+      --site-card-radius: 20px;
+      --site-font-body: "Noto Sans Bengali", "Hind Siliguri", "Nirmala UI", Geist, sans-serif, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Noto Sans Bengali", sans-serif, "Noto Sans Bengali", "Nirmala UI", sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #074 &bull; Source: drsident.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#074 &bull; Original Design Preserved &amp; Upgraded from drsident.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drsident.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drsident.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.S</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Abubakker Siddique</div>
-          <div class="brand-spec">ENT (Ear, Nose &amp; Throat) &bull; নাক কান গলা</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.S</div>
+        <div>
+          <div class="zv-brand-name">Dr. Abubakker Siddique</div>
+          <div class="zv-brand-spec">ENT (Ear, Nose &amp; Throat) &bull; নাক কান গলা</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#chambers">সেবা</a><a href="#chambers">উপসর্গ নির্দেশনা</a><a href="#sec-1">পরিচিতি</a><a href="#chambers">ভিডিও</a><a href="#chambers">সাধারণ প্রশ্ন</a><a href="#chambers">English</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801792335086">Call +8801792335086</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801792335086">+8801792335086</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">নাক কান গলা &bull; ENT (Ear, Nose &amp; Throat)</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Abubakker Siddique</p>
-          <h1 class="hero-title">বাংলাদেশের ENT বিশেষজ্ঞ ও হেড–নেক সার্জন | ডাঃ আবুবক্কর সিদ্দিক</h1>
-          <p class="hero-designation">ডাঃ আবুবক্কর সিদ্দিক | ENT বিশেষজ্ঞ ও হেড–নেক সার্জন, ঢাকা | Dr. Abubakker Siddique</p>
-          <div class="degree-tags"><span class="degree-tag">MBBS • BCS (Health) • CCD • MS–ENT • BMDC 69396</span><span class="degree-tag">MBBS • BCS (Health) • CCD • MS–ENT</span><span class="degree-tag">MS–ENT</span><span class="degree-tag">MBBS</span></div>
-          <p class="hero-sub">ঢাকায় শিশু ও প্রাপ্তবয়স্কদের কান, নাক, গলা, শ্রবণ, ভার্টিগো, সাইনাস, টনসিল, থাইরয়েড ও হেড–নেক সমস্যার বিশেষজ্ঞ মূল্যায়ন ও সার্জিক্যাল পরামর্শ।</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801792335086">&#128222; Call Serial: +8801792335086</a><a class="btn btn-whatsapp" href="https://wa.me/8801792335086" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</span><span><strong>Primary Chamber:</strong> আপনার অবস্থান থেকে চেম্বারের পথ ও দূরত্ব</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/074-drsident-com/portrait.jpg" alt="Dr. Abubakker Siddique" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.S</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Abubakker Siddique</div>
-              <div class="portrait-caption-sub">ENT (Ear, Nose &amp; Throat)</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(245, 248, 250);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">নাক, কান, গলা বিশেষজ্ঞ ও হেড–নেক সার্জন</div><h1 class="zv-h1">বাংলাদেশের ENT বিশেষজ্ঞ ও হেড–নেক সার্জন | ডাঃ আবুবক্কর সিদ্দিক</h1><div class="zv-degrees"><span class="zv-degree-pill">MBBS • BCS (Health) • CCD • MS–ENT • BMDC 69396</span><span class="zv-degree-pill">MBBS • BCS (Health) • CCD • MS–ENT</span><span class="zv-degree-pill">MS–ENT</span><span class="zv-degree-pill">MBBS</span></div><div class="zv-prose"><p>শিশু ও প্রাপ্তবয়স্কদের কান, নাক, গলা, শ্রবণ, ভারসাম্য এবং হেড–নেক সমস্যায় প্রমাণভিত্তিক মূল্যায়ন ও প্রয়োজনভিত্তিক চিকিৎসা।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801792335086">&#128222; +8801792335086</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801792335086" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/074-drsident-com/m_39d87b1416.webp" alt="ডাঃ আবুবক্কর সিদ্দিক" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Abubakker Siddique</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>শিশু ও প্রাপ্তবয়স্কদের কান, নাক, গলা, শ্রবণ, ভারসাম্য এবং হেড–নেক সমস্যায় প্রমাণভিত্তিক মূল্যায়ন ও প্রয়োজনভিত্তিক চিকিৎসা।</p><p>শ্রবণ, সাইনাস, টনসিল, শিশু ENT, ভার্টিগো ও হেড–নেক সমস্যায় পরিকল্পিত মূল্যায়ন।</p><p>সব সমস্যায় অপারেশন দরকার হয় না। পরীক্ষা, রিপোর্ট, উপকার ও ঝুঁকি আলোচনা করে সিদ্ধান্ত নেওয়া হয়।</p><p>কার্ডগুলো পাশে swipe করুন অথবা বিস্তারিত পেজে গিয়ে উপসর্গ, পরীক্ষা ও চিকিৎসার ধাপ জানুন।</p><p>কানে ব্যথা, সংক্রমণ, টিনিটাস ও শ্রবণশক্তি কমার মূল্যায়ন।</p><p>অ্যালার্জি, নাক বন্ধ, পলিপ, DNS ও দীর্ঘস্থায়ী সাইনাস সমস্যা।</p><p>উপসর্গ লিখুন অথবা বলে দিন। সম্ভাব্য কারণ, urgency এবং কোন ধরনের care দরকার—সংক্ষিপ্ত guidance পাবেন।</p><p>সময়কাল, একপাশ/দুপাশ, পূর্বের চিকিৎসা ও দৈনন্দিন প্রভাব বোঝা।</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/074-drsident-com/gallery_1.webp" alt="Dr. Abubakker Siddique clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/074-drsident-com/gallery_2.webp" alt="Dr. Abubakker Siddique clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/074-drsident-com/gallery_3.webp" alt="Dr. Abubakker Siddique clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>বিশেষজ্ঞ পরিচয় ও গবেষণার তথ্য একই স্থানে সাজানো হয়েছে, যাতে রোগী যাচাই করে সিদ্ধান্ত নিতে পারেন।</span></li><li><span class="edu-bullet"></span><span>রংপুর মেডিকেল কলেজ, রাজশাহী বিশ্ববিদ্যালয়</span></li><li><span class="edu-bullet"></span><span>বাংলাদেশ সরকারি স্বাস্থ্যসেবা ও অতিরিক্ত ক্লিনিক্যাল প্রশিক্ষণ</span></li><li><span class="edu-bullet"></span><span>Otolaryngology–Head &amp; Neck Surgery-এ বিশেষজ্ঞ যোগ্যতা</span></li><li><span class="edu-bullet"></span><span>Cholesteatoma-তে hearing status ও ossicular erosion নিয়ে গবেষণা; Society of Otolaryngologists &amp; Head-Neck Surgeons of Bangladesh-এর সদস্য এবং BMA-এর আজীবন সদস্য।</span></li><li><span class="edu-bullet"></span><span>Otology, rhinology, thyroid surgery, head–neck oncology এবং skull-base surgery-সহ জটিল ENT রোগের সার্জিক্যাল ব্যবস্থাপনায় অভিজ্ঞতা।</span></li><li><span class="edu-bullet"></span><span>থাইরয়েডেকটমি সম্পন্ন</span></li><li><span class="edu-bullet"></span><span>হেড–নেক ক্যান্সার সার্জারি</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(245, 248, 250);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            <div class="zv-grid-2"><article class="zv-card"><h3>MS–ENT</h3><p>01  Otolaryngology–Head &amp; Neck Surgery, BMU</p></article><article class="zv-card"><h3>BMDC 69396</h3><p>02  পূর্ণ পেশাগত নিবন্ধন</p></article><article class="zv-card"><h3>ঢাকা মেডিকেল কলেজ হাসপাতাল</h3><p>03  সরকারি স্বাস্থ্যসেবা ও বিশেষজ্ঞ অভিজ্ঞতা</p></article><article class="zv-card"><h3>২টি চেম্বার</h3><p>04  যাত্রাবাড়ী ও মালিবাগ, ঢাকা</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(245, 248, 250);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">বিশেষায়িত সেবা</div><h2 class="zv-h2">আপনার ENT সমস্যার জন্য সঠিক বিভাগ</h2><div class="zv-prose"><p>কার্ডগুলো পাশে swipe করুন অথবা বিস্তারিত পেজে গিয়ে উপসর্গ, পরীক্ষা ও চিকিৎসার ধাপ জানুন।</p><p>← আরও সেবা দেখতে swipe করুন →</p></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/074-drsident-com/m_44c0af8c60.webp" alt="কান ও শ্রবণ—চিকিৎসাবিষয়ক ইলাস্ট্রেশন" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/074-drsident-com/m_44c0af8c60.webp" alt="কান ও শ্রবণ" loading="lazy" onerror="this.remove()"><h3>কান ও শ্রবণ</h3><p>কানে ব্যথা, সংক্রমণ, টিনিটাস ও শ্রবণশক্তি কমার মূল্যায়ন।</p></article></div>
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/074-drsident-com/m_bc4c928e26.webp" alt="নাক ও সাইনাস—চিকিৎসাবিষয়ক ইলাস্ট্রেশন" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/074-drsident-com/m_9c42bf4762.webp" alt="গলা ও স্বর—চিকিৎসাবিষয়ক ইলাস্ট্রেশন" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/074-drsident-com/m_dfc0448f7c.webp" alt="শিশু ENT—চিকিৎসাবিষয়ক ইলাস্ট্রেশন" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(245, 248, 250);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            <div class="zv-eyebrow">NEW • VOICE + WRITTEN INPUT</div><h2 class="zv-h2">ENT উপসর্গ নির্দেশনা</h2><div class="zv-prose"><p>উপসর্গ লিখুন অথবা বলে দিন। সম্ভাব্য কারণ, urgency এবং কোন ধরনের care দরকার—সংক্ষিপ্ত guidance পাবেন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">উপসর্গ যাচাই শুরু করুন →</a><a class="zv-btn zv-btn-primary" href="tel:+8801792335086">☎ সরাসরি কল</a></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(242, 246, 248);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            <div class="zv-eyebrow">একাডেমিক প্রোফাইল</div><h2 class="zv-h2">শিক্ষা, প্রশিক্ষণ ও গবেষণা</h2><div class="zv-prose"><p>বিশেষজ্ঞ পরিচয় ও গবেষণার তথ্য একই স্থানে সাজানো হয়েছে, যাতে রোগী যাচাই করে সিদ্ধান্ত নিতে পারেন।</p></div><div class="zv-grid-2"><article class="zv-card"><h3>MBBS</h3><p>রংপুর মেডিকেল কলেজ, রাজশাহী বিশ্ববিদ্যালয়</p></article><article class="zv-card"><h3>BCS (Health) • CCD (BIRDEM)</h3><p>বাংলাদেশ সরকারি স্বাস্থ্যসেবা ও অতিরিক্ত ক্লিনিক্যাল প্রশিক্ষণ</p></article><article class="zv-card"><h3>MS–ENT (BMU)</h3><p>Otolaryngology–Head &amp; Neck Surgery-এ বিশেষজ্ঞ যোগ্যতা</p></article><article class="zv-card"><h3>গবেষণা ও পেশাগত সদস্যপদ</h3><p>Cholesteatoma-তে hearing status ও ossicular erosion নিয়ে গবেষণা; Society of Otolaryngologists &amp; Head-Neck Surgeons of Bangladesh-এর সদস্য এবং BMA-এর আজীবন সদস্য।</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(245, 248, 250);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            <div class="zv-eyebrow">সার্জিক্যাল অভিজ্ঞতা</div><h2 class="zv-h2">বিশেষায়িত ENT ও হেড–নেক সার্জারির অভিজ্ঞতা</h2><div class="zv-prose"><p>Otology, rhinology, thyroid surgery, head–neck oncology এবং skull-base surgery-সহ জটিল ENT রোগের সার্জিক্যাল ব্যবস্থাপনায় অভিজ্ঞতা।</p><p>সংখ্যাগুলো চিকিৎসকের দেওয়া সম্মিলিত সার্জিক্যাল অভিজ্ঞতার তথ্য।</p></div><div class="zv-grid-2"><article class="zv-card"><h3>550+</h3><p>থাইরয়েডেকটমি সম্পন্ন</p></article><article class="zv-card"><h3>200+</h3><p>হেড–নেক ক্যান্সার সার্জারি</p></article><article class="zv-card"><h3>2000+</h3><p>কানের সার্জারি ও lateral skull-base procedure-সহ নিয়মিত ENT সার্জারি</p></article><article class="zv-card"><h3>150+</h3><p>Endoscopic sinus ও anterior skull-base procedure, যার মধ্যে CSF leak repair অন্তর্ভুক্ত</p></article></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            <div class="zv-eyebrow">মূল্যায়ন থেকে পরিকল্পনা</div><h2 class="zv-h2">ENT রোগ নির্ণয় ও চিকিৎসা পরিকল্পনা</h2><div class="zv-grid-2"><article class="zv-card"><h3>উপসর্গ ও ইতিহাস</h3><p>সময়কাল, একপাশ/দুপাশ, পূর্বের চিকিৎসা ও দৈনন্দিন প্রভাব বোঝা।</p></article><article class="zv-card"><h3>ক্লিনিক্যাল পরীক্ষা</h3><p>কান, নাক, গলা ও হেড–নেকের প্রাসঙ্গিক পরীক্ষা।</p></article><article class="zv-card"><h3>প্রয়োজনভিত্তিক টেস্ট</h3><p>শুধু দরকার হলে audiometry, endoscopy, imaging বা অন্যান্য পরীক্ষা।</p></article><article class="zv-card"><h3>শেয়ার্ড পরিকল্পনা</h3><p>ওষুধ, পর্যবেক্ষণ বা সার্জারি—উপকার ও ঝুঁকি বুঝিয়ে সিদ্ধান্ত।</p></article></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(245, 248, 250);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            <div class="zv-eyebrow">কেন এই সেবা</div><h2 class="zv-h2">যাচাইযোগ্য তথ্য, পরিষ্কার ব্যাখ্যা, প্রয়োজনভিত্তিক সিদ্ধান্ত</h2><div class="zv-grid-2"><article class="zv-card"><p>BMDC নিবন্ধন ও বিশেষজ্ঞ যোগ্যতা দৃশ্যমান</p></article><article class="zv-card"><p>শিশু ও প্রাপ্তবয়স্ক—উভয়ের ENT মূল্যায়ন</p></article><article class="zv-card"><p>সব সমস্যায় অপারেশন নয়; প্রথমে সঠিক মূল্যায়ন</p></article><article class="zv-card"><p>বাংলা ও ইংরেজিতে রোগীশিক্ষা, FAQ ও ভিডিও</p></article></div></div></section><section id="sec-8" class="zv-sec  is-dark" style="--sec-bg:rgb(22, 124, 153);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            <div class="zv-eyebrow">অস্ত্রোপচার</div><h2 class="zv-h2">অস্ত্রোপচারের সিদ্ধান্ত—পরীক্ষা ও প্রয়োজনের ভিত্তিতে</h2><div class="zv-prose"><p>উপসর্গ, পরীক্ষার ফল, প্রত্যাশিত উপকার ও সম্ভাব্য ঝুঁকি মূল্যায়নের পর সিদ্ধান্ত নেওয়া হয়।</p></div><div class="zv-grid-3"><article class="zv-card"><h3>এন্ডোস্কোপিক নাক ও সাইনাস সার্জারি</h3><p>প্রতিটি রোগীর জন্য আলাদা clinical assessment ও counselling প্রয়োজন।</p></article><article class="zv-card"><h3>টনসিল ও এডেনয়েড সার্জারি</h3><p>প্রতিটি রোগীর জন্য আলাদা clinical assessment ও counselling প্রয়োজন।</p></article><article class="zv-card"><h3>কানের মাইক্রোসার্জারি</h3><p>প্রতিটি রোগীর জন্য আলাদা clinical assessment ও counselling প্রয়োজন।</p></article><article class="zv-card"><h3>স্বরযন্ত্রের এন্ডোস্কোপিক সার্জারি</h3><p>প্রতিটি রোগীর জন্য আলাদা clinical assessment ও counselling প্রয়োজন।</p></article><article class="zv-card"><h3>থাইরয়েড ও হেড–নেক সার্জারি</h3><p>প্রতিটি রোগীর জন্য আলাদা clinical assessment ও counselling প্রয়োজন।</p></article></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(242, 246, 248);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            </div></section><section id="sec-10" class="zv-sec  " style="--sec-bg:rgb(249, 251, 252);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/074-drsident-com/m_bb2aadf6fc.jpg" alt="নাক, কান ও গলার সাধারণ সমস্যা ও চিকিৎসা পদ্ধতি—ডাঃ আবুবক্কর সিদ্দিকের ভিডিও" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/074-drsident-com/m_1e9413cece.jpg" alt="সাইনাস অপারেশন কখন প্রয়োজন হয়?—ডাঃ আবুবক্কর সিদ্দিকের ভিডিও" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/074-drsident-com/m_df218f9ac2.jpg" alt="শিশুদের কানে ব্যথা—কারণ ও করণীয়—ডাঃ আবুবক্কর সিদ্দিকের ভিডিও" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/074-drsident-com/m_dfceefc7ea.jpg" alt="ছোট শিশু ঘুমের সময় নাক ডাকলে করণীয় কী?—ডাঃ আবুবক্কর সিদ্দিকের ভিডিও" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-11" class="zv-sec  " style="--sec-bg:rgb(245, 248, 250);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            <h2 class="zv-h2">রোগীরা যেসব প্রশ্ন বেশি করেন</h2><div class="zv-prose"><p>সংক্ষিপ্ত উত্তর দিয়ে শুরু; বিস্তারিত জানতে সংশ্লিষ্ট service page দেখুন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">সব FAQ দেখুন →</a></div></div></section><section id="sec-12" class="zv-sec  is-dark" style="--sec-bg:rgb(22, 124, 153);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            <div class="zv-eyebrow">যোগাযোগ</div><h2 class="zv-h2">চেম্বার, সিরিয়াল ও দিকনির্দেশ</h2><div class="zv-prose"><p>নিজের অবস্থান ব্যবহার করুন অথবা শুরুর ঠিকানা লিখুন। অবস্থানের তথ্য শুধু আপনার ব্রাউজার ও Google Maps-এ route তৈরির জন্য ব্যবহৃত হবে; এই ওয়েবসাইটে সংরক্ষণ করা হবে না।</p><p>মানচিত্র চালু করলে Google Maps লোড হবে। সরাসরি চেম্বারের Google প্রোফাইলও খুলতে পারেন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Google Maps-এ খুলুন ↗</a><a class="zv-btn zv-btn-outline" href="#chambers">Google Maps-এ খুলুন ↗</a></div><div class="zv-grid-2"><article class="zv-card"><h3>Ibn Sina Diagnostic &amp; Consultation Center, Uttor Jatrabari</h3><p>01  Google Maps-এ খুলুন ↗</p></article><article class="zv-card"><h3>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh</h3><p>02  Google Maps-এ খুলুন ↗</p></article><article class="zv-card"><h3>Ibn Sina Diagnostic &amp; Consultation Center</h3><p>উত্তর যাত্রাবাড়ী, ডেমরা রোড, ঢাকা</p></article><article class="zv-card"><h3>Ibn Sina Diagnostic &amp; Consultation Center</h3><p>মালিবাগ, ঢাকা</p></article></div></div></section><section id="sec-13" class="zv-sec  " style="--sec-bg:rgb(242, 246, 248);--sec-fg:rgb(38, 49, 63);"><div class="zv-wrap">
+            <div class="zv-eyebrow">বিভাগভিত্তিক সেবা</div><h2 class="zv-h2">আপনার প্রয়োজনের সেবা খুঁজুন</h2><div class="zv-prose"><p>বিভাগ থেকে নির্দিষ্ট চিকিৎসা ও অপারেশনের মূল্যায়ন, বিকল্প ও follow-up সম্পর্কে জানুন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">সব বিভাগ ও সেবা দেখুন →</a><a class="zv-btn zv-btn-outline" href="#chambers">রোগীশিক্ষা পড়ুন</a></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Abubakker Siddique.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>কান ও শ্রবণ</h3>
-              <p>কানে ব্যথা, সংক্রমণ, টিনিটাস ও শ্রবণশক্তি কমার মূল্যায়ন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>নাক ও সাইনাস</h3>
-              <p>অ্যালার্জি, নাক বন্ধ, পলিপ, DNS ও দীর্ঘস্থায়ী সাইনাস সমস্যা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>গলা ও স্বর</h3>
-              <p>টনসিল, গলা বসা, গিলতে কষ্ট ও স্বরযন্ত্রের সমস্যা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>শিশু ENT</h3>
-              <p>এডেনয়েড, নাক ডাকা, কানের পানি ও শিশুদের শ্রবণ সমস্যা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>ভার্টিগো ও ব্যালান্স</h3>
-              <p>BPPV, মাথা ঘোরা ও অন্তঃকর্ণজনিত ভারসাম্য সমস্যার মূল্যায়ন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>হেড–নেক ও থাইরয়েড</h3>
-              <p>ঘাড়ের গিঁট, থাইরয়েড ও লালা গ্রন্থির সমস্যার মূল্যায়ন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>MBBS</h3>
-              <p>রংপুর মেডিকেল কলেজ, রাজশাহী বিশ্ববিদ্যালয়</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>BCS (Health) • CCD (BIRDEM)</h3>
-              <p>বাংলাদেশ সরকারি স্বাস্থ্যসেবা ও অতিরিক্ত ক্লিনিক্যাল প্রশিক্ষণ</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>MS–ENT (BMU)</h3>
-              <p>Otolaryngology–Head &amp; Neck Surgery-এ বিশেষজ্ঞ যোগ্যতা</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>গবেষণা ও পেশাগত সদস্যপদ</h3>
-              <p>Cholesteatoma-তে hearing status ও ossicular erosion নিয়ে গবেষণা; Society of Otolaryngologists &amp; Head-Neck Surgeons of Bangladesh-এর সদস্য এবং BMA-এর আজীবন সদস্য।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>উপসর্গ ও ইতিহাস</h3>
-              <p>সময়কাল, একপাশ/দুপাশ, পূর্বের চিকিৎসা ও দৈনন্দিন প্রভাব বোঝা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>ক্লিনিক্যাল পরীক্ষা</h3>
-              <p>কান, নাক, গলা ও হেড–নেকের প্রাসঙ্গিক পরীক্ষা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>প্রয়োজনভিত্তিক টেস্ট</h3>
-              <p>শুধু দরকার হলে audiometry, endoscopy, imaging বা অন্যান্য পরীক্ষা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>শেয়ার্ড পরিকল্পনা</h3>
-              <p>ওষুধ, পর্যবেক্ষণ বা সার্জারি—উপকার ও ঝুঁকি বুঝিয়ে সিদ্ধান্ত।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>এন্ডোস্কোপিক নাক ও সাইনাস সার্জারি</h3>
-              <p>প্রতিটি রোগীর জন্য আলাদা clinical assessment ও counselling প্রয়োজন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>টনসিল ও এডেনয়েড সার্জারি</h3>
-              <p>প্রতিটি রোগীর জন্য আলাদা clinical assessment ও counselling প্রয়োজন।</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(245, 248, 250);--sec-fg:rgb(38, 49, 63);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>আপনার অবস্থান থেকে চেম্বারের পথ ও দূরত্ব</h3><p>নিজের অবস্থান ব্যবহার করুন অথবা শুরুর ঠিকানা লিখুন। অবস্থানের তথ্য শুধু আপনার ব্রাউজার ও Google Maps-এ route তৈরির জন্য ব্যবহৃত হবে; এই ওয়েবসাইটে সংরক্ষণ করা হবে না। মানচিত্র চালু করলে Google Maps লোড হবে। সরাসরি চেম্বারের Google প্রোফাইলও খুলতে পারেন।</p></div><div class="zv-chamber-box"><h3>Ibn Sina Diagnostic &amp; Consultation Center</h3><p>উত্তর যাত্রাবাড়ী, ডেমরা রোড, ঢাকা</p></div><div class="zv-chamber-box"><h3>চেম্বার, সিরিয়াল ও দিকনির্দেশ</h3><p>নিজের অবস্থান ব্যবহার করুন অথবা শুরুর ঠিকানা লিখুন। অবস্থানের তথ্য শুধু আপনার ব্রাউজার ও Google Maps-এ route তৈরির জন্য ব্যবহৃত হবে; এই ওয়েবসাইটে সংরক্ষণ করা হবে না।</p></div><div class="zv-chamber-box"><h3>চেম্বার, সিরিয়াল ও দিকনির্দেশ</h3><p>মানচিত্র চালু করলে Google Maps লোড হবে। সরাসরি চেম্বারের Google প্রোফাইলও খুলতে পারেন।</p></div><div class="zv-chamber-box"><h3>চেম্বার, সিরিয়াল ও দিকনির্দেশ</h3><p>উত্তর যাত্রাবাড়ী, ডেমরা রোড, ঢাকা</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801792335086">&#128222; +8801792335086</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>আপনার অবস্থান থেকে চেম্বারের পথ ও দূরত্ব</h3>
-              <p>নিজের অবস্থান ব্যবহার করুন অথবা শুরুর ঠিকানা লিখুন। অবস্থানের তথ্য শুধু আপনার ব্রাউজার ও Google Maps-এ route তৈরির জন্য ব্যবহৃত হবে; এই ওয়েবসাইটে সংরক্ষণ করা হবে না। মানচিত্র চালু করলে Google Maps লোড হবে। সরাসরি চেম্বারের Google প্রোফাইলও খুলতে পারেন।</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801792335086">&#128222; +8801792335086</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Ibn Sina Diagnostic &amp; Consultation Center</h3>
-              <p>উত্তর যাত্রাবাড়ী, ডেমরা রোড, ঢাকা</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801792335086">&#128222; +8801792335086</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বার, সিরিয়াল ও দিকনির্দেশ</h3>
-              <p>নিজের অবস্থান ব্যবহার করুন অথবা শুরুর ঠিকানা লিখুন। অবস্থানের তথ্য শুধু আপনার ব্রাউজার ও Google Maps-এ route তৈরির জন্য ব্যবহৃত হবে; এই ওয়েবসাইটে সংরক্ষণ করা হবে না।</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801792335086">&#128222; +8801792335086</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বার, সিরিয়াল ও দিকনির্দেশ</h3>
-              <p>মানচিত্র চালু করলে Google Maps লোড হবে। সরাসরি চেম্বারের Google প্রোফাইলও খুলতে পারেন।</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801792335086">&#128222; +8801792335086</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বার, সিরিয়াল ও দিকনির্দেশ</h3>
-              <p>উত্তর যাত্রাবাড়ী, ডেমরা রোড, ঢাকা</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801792335086">&#128222; +8801792335086</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Abubakker Siddique&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Abubakker Siddique" data-wa="https://wa.me/8801792335086" data-phone="+8801792335086">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="আপনার অবস্থান থেকে চেম্বারের পথ ও দূরত্ব">আপনার অবস্থান থেকে চেম্বারের পথ ও দূরত্ব</option><option value="Ibn Sina Diagnostic &amp; Consultation Center">Ibn Sina Diagnostic &amp; Consultation Center</option><option value="চেম্বার, সিরিয়াল ও দিকনির্দেশ">চেম্বার, সিরিয়াল ও দিকনির্দেশ</option><option value="চেম্বার, সিরিয়াল ও দিকনির্দেশ">চেম্বার, সিরিয়াল ও দিকনির্দেশ</option><option value="চেম্বার, সিরিয়াল ও দিকনির্দেশ">চেম্বার, সিরিয়াল ও দিকনির্দেশ</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="আপনার অবস্থান থেকে চেম্বারের পথ ও দূরত্ব">আপনার অবস্থান থেকে চেম্বারের পথ ও দূরত্ব</option><option value="Ibn Sina Diagnostic &amp; Consultation Center">Ibn Sina Diagnostic &amp; Consultation Center</option><option value="চেম্বার, সিরিয়াল ও দিকনির্দেশ">চেম্বার, সিরিয়াল ও দিকনির্দেশ</option><option value="চেম্বার, সিরিয়াল ও দিকনির্দেশ">চেম্বার, সিরিয়াল ও দিকনির্দেশ</option><option value="চেম্বার, সিরিয়াল ও দিকনির্দেশ">চেম্বার, সিরিয়াল ও দিকনির্দেশ</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801792335086">&#128222; +8801792335086</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">বাংলাদেশের ENT বিশেষজ্ঞ ও হেড–নেক সার্জন | ডাঃ আবুবক্কর সিদ্দিক</h3><p>শিশু ও প্রাপ্তবয়স্কদের কান, নাক, গলা, শ্রবণ, ভারসাম্য এবং হেড–নেক সমস্যায় প্রমাণভিত্তিক মূল্যায়ন ও প্রয়োজনভিত্তিক চিকিৎসা।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">প্রয়োজন হলে নিরাপদ সার্জিক্যাল পরিকল্পনা</h3><p>সব সমস্যায় অপারেশন দরকার হয় না। পরীক্ষা, রিপোর্ট, উপকার ও ঝুঁকি আলোচনা করে সিদ্ধান্ত নেওয়া হয়।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">আপনার ENT সমস্যার জন্য সঠিক বিভাগ</h3><p>কার্ডগুলো পাশে swipe করুন অথবা বিস্তারিত পেজে গিয়ে উপসর্গ, পরীক্ষা ও চিকিৎসার ধাপ জানুন।</p><p>কানে ব্যথা, সংক্রমণ, টিনিটাস ও শ্রবণশক্তি কমার মূল্যায়ন।</p><p>অ্যালার্জি, নাক বন্ধ, পলিপ, DNS ও দীর্ঘস্থায়ী সাইনাস সমস্যা।</p><p>টনসিল, গলা বসা, গিলতে কষ্ট ও স্বরযন্ত্রের সমস্যা।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">ENT উপসর্গ নির্দেশনা</h3><p>উপসর্গ লিখুন অথবা বলে দিন। সম্ভাব্য কারণ, urgency এবং কোন ধরনের care দরকার—সংক্ষিপ্ত guidance পাবেন।</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Abubakker Siddique</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801792335086</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Abubakker Siddique</h3>
+          <div style="font-size:14px;color:#94a3b8;">ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801792335086</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.youtube.com/@drabsiddiqueENT" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://www.facebook.com/share/1BSaUHvXDg/" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.instagram.com/drabsiddique.ent?igsh=aDFvZjJzZHJxZWJq" target="_blank" rel="noopener">Instagram Profile &#8599;</a></li><li><a href="https://drsident.com" target="_blank" rel="noopener">Original Site (drsident.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drsident.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drsident.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Abubakker Siddique. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801792335086">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801792335086" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

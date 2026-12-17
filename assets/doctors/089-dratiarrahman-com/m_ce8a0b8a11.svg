@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" width="100%" height="100%">
+  <defs>
+    <style>
+      .badge-title { font-family: 'Noto Sans Bengali', system-ui, sans-serif; font-weight: 700; fill: #ffffff; font-size: 42px; text-anchor: middle; }
+      .bengali-item { font-family: 'Noto Sans Bengali', system-ui, sans-serif; font-weight: 700; fill: #2c3e38; font-size: 34px; }
+      .bengali-sub { font-family: 'Noto Sans Bengali', system-ui, sans-serif; font-weight: 600; fill: #2c3e38; font-size: 30px; }
+      .bengali-red { font-family: 'Noto Sans Bengali', system-ui, sans-serif; font-weight: 700; fill: #d92424; font-size: 30px; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="550" fill="#ffffff" rx="24" />
+
+  <!-- Green Top Center Pill Badge: শিশু রোগ বিশেষজ্ঞ -->
+  <rect x="230" y="40" width="540" height="90" rx="45" fill="#1b6348" />
+  <text x="500" y="100" class="badge-title">শিশু রোগ বিশেষজ্ঞ</text>
+
+  <!-- Item 1: চেম্বারঃ ইবনে সিনা ল্যাব মালিবাগ -->
+  <g transform="translate(60, 175)">
+    <!-- Bullet Icon -->
+    <circle cx="12" cy="10" r="5" fill="#1b6348" />
+    <circle cx="28" cy="10" r="5" fill="#1b6348" />
+    <rect x="42" y="7" width="34" height="6" rx="3" fill="#1b6348" />
+    <circle cx="12" cy="28" r="5" fill="#1b6348" />
+    <circle cx="28" cy="28" r="5" fill="#1b6348" />
+    <rect x="42" y="25" width="34" height="6" rx="3" fill="#1b6348" />
+
+    <text x="96" y="22" class="bengali-item">চেম্বারঃ ইবনে সিনা ল্যাব মালিবাগ</text>
+    <text x="96" y="58" class="bengali-sub">বাড়ী নংঃ ৪৭৯ ডিআইটি রোড, মালিবাগ, ঢাকা-১২১৭, বাংলাদেশ</text>
+  </g>
+
+  <!-- Item 2: সিরিয়ালের জন্যঃ -->
+  <g transform="translate(60, 285)">
+    <!-- Bullet Icon -->
+    <circle cx="12" cy="10" r="5" fill="#1b6348" />
+    <circle cx="28" cy="10" r="5" fill="#1b6348" />
+    <rect x="42" y="7" width="34" height="6" rx="3" fill="#1b6348" />
+    <circle cx="12" cy="28" r="5" fill="#1b6348" />
+    <circle cx="28" cy="28" r="5" fill="#1b6348" />
+    <rect x="42" y="25" width="34" height="6" rx="3" fill="#1b6348" />
+
+    <text x="96" y="22" class="bengali-item">সিরিয়ালের জন্যঃ</text>
+    <text x="96" y="56" class="bengali-sub">ফোনঃ   ০২-৫৮৩১৫৭৭০-৩</text>
+    <text x="96" y="92" class="bengali-sub">মোবাইলঃ ০১৮৪৪-১৪১৭১৭, ০১৮৪৪-১৪১৭১৮</text>
+  </g>
+
+  <!-- Item 3: সাক্ষাতের সময়ঃ -->
+  <g transform="translate(60, 435)">
+    <!-- Bullet Icon -->
+    <circle cx="12" cy="10" r="5" fill="#1b6348" />
+    <circle cx="28" cy="10" r="5" fill="#1b6348" />
+    <rect x="42" y="7" width="34" height="6" rx="3" fill="#1b6348" />
+    <circle cx="12" cy="28" r="5" fill="#1b6348" />
+    <circle cx="28" cy="28" r="5" fill="#1b6348" />
+    <rect x="42" y="25" width="34" height="6" rx="3" fill="#1b6348" />
+
+    <text x="96" y="22" class="bengali-item">সাক্ষাতের সময়ঃ</text>
+    <text x="96" y="58" class="bengali-sub">প্রতিদিন বিকাল ৫.০০ টা -সন্ধ্যা ৬.৩০ <tspan class="bengali-red">(শুক্রবার বন্ধ)</tspan></text>
+  </g>
+</svg>

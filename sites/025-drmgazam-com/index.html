@@ -7,282 +7,162 @@
   <meta name="description" content="Compassionate. Experienced. Dedicated to healthier hearts and brighter tomorrows.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Plus+Jakarta+Sans:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playfair+Display:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #b91c1c;
-      --accent-dark: #991b1b;
-      --accent-soft: #fef2f2;
-      --accent-rgb: 185, 28, 28;
+      --site-bg: rgb(3, 12, 17);
+      --site-fg: #f8fafc;
+      --site-hdr-bg: rgb(3, 12, 17);
+      --site-hdr-fg: #f8fafc;
+      --site-accent: rgb(0, 128, 128);
+      --site-accent-fg: #ffffff;
+      --site-radius: 999px;
+      --site-card-radius: 20px;
+      --site-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji", 'Hind Siliguri', sans-serif;
+      --site-font-head: "Playfair Display", sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #025 &bull; Source: drmgazam.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#025 &bull; Original Design Preserved &amp; Upgraded from drmgazam.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drmgazam.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drmgazam.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.A</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. M. G. Azam</div>
-          <div class="brand-spec">Cardiology &bull; কার্ডিওলজি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.A</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. M. G. Azam</div>
+          <div class="zv-brand-spec">Cardiology &bull; কার্ডিওলজি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#sec-1">About</a><a href="#chambers">Chamber &amp; Schedule</a><a href="#sec-3">Gallery</a><a href="#chambers">FAQ</a><a href="#chambers">Blog</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801754211671">Call +8801754211671</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801754211671">+8801754211671</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">কার্ডিওলজি &bull; Cardiology</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. M. G. Azam</p>
-          <h1 class="hero-title">Expert Care for Every Heartbeat</h1>
-          <p class="hero-designation">Professor of Cardiology</p>
-          <div class="degree-tags"><span class="degree-tag">Prof. Dr. M. G. Azam — Cardiology – Prof. Dr. M. G. Azam MD (Cardiology), FSCAI (USA), FESC, FRCP (Glasgow)</span><span class="degree-tag">MD, FSCAI, FESC, FRCP</span><span class="degree-tag">Prof. M. G. Azam, MD, FSCAI,</span><span class="degree-tag">MD (Cardiology), FSCAI (USA), FESC, FRCP (Glasgow)</span></div>
-          <p class="hero-sub">Compassionate. Experienced. Dedicated to healthier hearts and brighter tomorrows.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801754211671">&#128222; Call Serial: +8801754211671</a><a class="btn btn-whatsapp" href="https://wa.me/8801754211671?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Cardiology (কার্ডিওলজি)</span><span><strong>Primary Chamber:</strong> Chamber &amp; Schedule</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/025-drmgazam-com/portrait.webp" alt="Prof. Dr. M. G. Azam" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.A</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. M. G. Azam</div>
-              <div class="portrait-caption-sub">Cardiology</div>
+    <section id="sec-0" class="zv-sec is-hero is-dark" style="--sec-bg:rgb(3, 12, 17);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">PROF. DR. M. G. AZAM</div><h1 class="zv-h1">Expert Care for Every Heartbeat</h1><div class="zv-degrees"><span class="zv-degree-pill">Prof. Dr. M. G. Azam — Cardiology – Prof. Dr. M. G. Azam MD (Cardiology), FSCAI (USA), FESC, FRCP (Glasgow)</span><span class="zv-degree-pill">MD, FSCAI, FESC, FRCP</span><span class="zv-degree-pill">Prof. M. G. Azam, MD, FSCAI,</span><span class="zv-degree-pill">MD (Cardiology), FSCAI (USA), FESC, FRCP (Glasgow)</span></div><div class="zv-prose"><p>PROF. DR. M. G. AZAM</p><p>Compassionate. Experienced. Dedicated to healthier hearts and brighter tomorrows.</p><p>Professor of Cardiology</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801754211671">&#128222; +8801754211671</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801754211671?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/025-drmgazam-com/m_b8055b6cbe.webp" alt="Prof. Dr. M. G. Azam" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. M. G. Azam</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Compassionate. Experienced. Dedicated to healthier hearts and brighter tomorrows.</p><p>National Institute of Cardiovascular Diseases Dhaka, Bangladesh</p><p>National Institute of Cardiovascular Diseases, Bangladesh Dhaka Bangladesh</p><p>Comprehensive cardiac care with modern technology and global standards.</p><p>Stay informed with the latest updates in heart care, modern treatments, and wellness advice.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/025-drmgazam-com/gallery_1.webp" alt="Prof. Dr. M. G. Azam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/025-drmgazam-com/gallery_2.webp" alt="Prof. Dr. M. G. Azam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/025-drmgazam-com/gallery_3.webp" alt="Prof. Dr. M. G. Azam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>“My mission is to build healthier lives through compassionate and evidence-based cardiac care.”</span></li><li><span class="edu-bullet"></span><span>Prof. M. G. Azam</span></li><li><span class="edu-bullet"></span><span>National Institute of Cardiovascular Diseases, Bangladesh Dhaka Bangladesh</span></li><li><span class="edu-bullet"></span><span>Biography Prof. M. G. Azam, MD, FSCAI, is a distinguished interventional cardiologist with over 26 years of experience in the CathLab. Dr. Azam is currently serving as Professor of Cardiology at the National Institute of Cardiovascular Diseases &amp; Hospital (NICVD) , Dhaka, Bangladesh.</span></li><li><span class="edu-bullet"></span><span>Over the last two decades, he has been a pioneer in the field of interventional cardiology in Bangladesh, leading advanced cardiovascular care and contributing extensively to the development of scientific programs, clinical research, and medical education.</span></li><li><span class="edu-bullet"></span><span>He is the author &amp; co-author of over 50 research articles in prestigious medical journals focusing on coronary intervention, complex PCI, and cardiac therapeutics.</span></li><li><span class="edu-bullet"></span><span>Dr. Azam has served as the Scientific Secretary of the Bangladesh Society of Cardiac Intervention (BSCI) and the Social Welfare Secretary of the Bangladesh Cardiac Society. He serves on the Board of Trustees of CCN University of Science &amp; Technology and is the Founder, Course Director &amp; Organizing Secretary of the SCAI Bangladesh Complex PCI Course.</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>Chamber &amp; Schedule</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(244, 247, 246);--sec-fg:rgb(51, 51, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">ABOUT</div><h2 class="zv-h2">Prof. Dr. M. G. Azam</h2><div class="zv-prose"><p>National Institute of Cardiovascular Diseases Dhaka, Bangladesh</p><p>“My mission is to build healthier lives through compassionate and evidence-based cardiac care.”</p><p>Prof. M. G. Azam</p><p>National Institute of Cardiovascular Diseases, Bangladesh Dhaka Bangladesh</p><p>BIOGRAPHY Prof. M. G. Azam, MD, FSCAI, is a distinguished interventional cardiologist with over 26 years of experience in the CathLab. Dr. Azam is currently serving as Professor of Cardiology at the National Institute of Cardiovascular Diseases &amp; Hospital (NICVD), Dhaka, Bangladesh.</p><p>Over the last two decades, he has been a pioneer in the field of interventional cardiology in Bangladesh, leading advanced cardiovascular care and contributing extensively to the development of scientific programs, clinical research, and medical education.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">MD, FSCAI, FESC, FRCP</a></div></div></section><section id="sec-2" class="zv-sec  is-dark" style="--sec-bg:rgb(3, 12, 18);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-eyebrow">EXPERTISE &amp; FOCUS</div><h2 class="zv-h2">Advanced Cardiac Care for a Healthier You</h2><div class="zv-prose"><p>EXPERTISE &amp; FOCUS</p><p>Comprehensive cardiac care with modern technology and global standards.</p></div><div class="zv-grid-3"><article class="zv-card"><h3>Interventional Cardiology</h3><p>Advanced procedures for complex coronary artery disease. Preventive Cardiology Early detection and risk reduction for a healthier future. Comprehensive Heart Care Personalized treatment plans for cardiac conditions. Education &amp; Research Training, research and academic development for better cardiac care.</p></article></div></div></section><section id="sec-3" class="zv-sec  is-dark" style="--sec-bg:rgb(3, 13, 20);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-eyebrow">GALLERY</div><h2 class="zv-h2">Moments that Inspire</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">GALLERY</a></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(248, 250, 249);--sec-fg:rgb(51, 51, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">LOCATION &amp; TIMING</div><h2 class="zv-h2">Chamber &amp; Schedule</h2><div class="zv-prose"><p>📍LOCATION &amp; TIMING</p></div><div class="zv-grid-3"><article class="zv-card"><h3>Saturday</h3><p>Chamber 1</p></article></div></div></section><section id="sec-5" class="zv-sec  is-dark" style="--sec-bg:rgb(3, 12, 17);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-eyebrow">What are Prof. Dr. M. G. Azam&#x27;s chamber hours?</div><h2 class="zv-h2">Frequently Asked Questions</h2><div class="zv-grid-2"><article class="zv-card"><p>What are Prof. Dr. M. G. Azam&#x27;s chamber hours?</p></article><article class="zv-card"><p>Where does Prof. Dr. M. G. Azam practise?</p></article><article class="zv-card"><p>What does Prof. Dr. M. G. Azam specialise in?</p></article><article class="zv-card"><p>How do I book an appointment with Prof. Dr. M. G. Azam?</p></article></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(248, 250, 249);--sec-fg:rgb(51, 51, 51);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <h2 class="zv-h2">Knowledge for a Healthier Heart</h2><div class="zv-prose"><p>Stay informed with the latest updates in heart care, modern treatments, and wellness advice.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Photon-Counting CT (PCCT)</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/025-drmgazam-com/m_bc507a6842.webp" alt="Prof. Dr. M. G. Azam" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/025-drmgazam-com/m_480450b2c2.webp" alt="Prof. Dr. M. G. Azam" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-7" class="zv-sec  is-dark" style="--sec-bg:rgb(3, 12, 17);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-eyebrow">Facebook</div><h2 class="zv-h2">Prof. Dr. M. G. Azam</h2><div class="zv-prose"><p>Professor of Cardiology</p><p>© 2026 Prof. Dr. M. G. Azam | Powered by MC Solution BD</p></div><div class="zv-grid-3"><article class="zv-card"><p>Chamber &amp; Schedule</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. M. G. Azam.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Interventional Cardiology</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Preventive Cardiology</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Comprehensive Heart Care</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Education &amp; Research</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Moments that Inspire</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(3, 12, 17);--sec-fg:#f8fafc;">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Chamber &amp; Schedule</h3><p>Labaid cardiac Hospital</p></div><div class="zv-chamber-box"><h3>Chamber &amp; Schedule</h3><p>Room No 312, House- 06, Road-04, Dhanmondi, Dhaka 1205</p></div><div class="zv-chamber-box"><h3>Chamber &amp; Schedule</h3><p>Popular Diagnostic Centre</p></div><div class="zv-chamber-box"><h3>Chamber &amp; Schedule</h3><p>House # 11, Shantinagar , Motijheel, Dhaka.</p></div><div class="zv-chamber-box"><h3>Chamber &amp; Schedule</h3><p>+880 1754‑211671</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801754211671">&#128222; +8801754211671</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Chamber &amp; Schedule</h3>
-              <p>Labaid cardiac Hospital</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801754211671">&#128222; +8801754211671</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber &amp; Schedule</h3>
-              <p>Room No 312, House- 06, Road-04, Dhanmondi, Dhaka 1205</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801754211671">&#128222; +8801754211671</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber &amp; Schedule</h3>
-              <p>Popular Diagnostic Centre</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801754211671">&#128222; +8801754211671</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber &amp; Schedule</h3>
-              <p>House # 11, Shantinagar , Motijheel, Dhaka.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801754211671">&#128222; +8801754211671</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber &amp; Schedule</h3>
-              <p>+880 1754‑211671</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801754211671">&#128222; +8801754211671</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. M. G. Azam&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. M. G. Azam" data-wa="https://wa.me/8801754211671?text=Assalamu Alaikum, I would like to book an appointment." data-phone="+8801754211671">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Chamber &amp; Schedule">Chamber &amp; Schedule</option><option value="Chamber &amp; Schedule">Chamber &amp; Schedule</option><option value="Chamber &amp; Schedule">Chamber &amp; Schedule</option><option value="Chamber &amp; Schedule">Chamber &amp; Schedule</option><option value="Chamber &amp; Schedule">Chamber &amp; Schedule</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Chamber &amp; Schedule">Chamber &amp; Schedule</option><option value="Chamber &amp; Schedule">Chamber &amp; Schedule</option><option value="Chamber &amp; Schedule">Chamber &amp; Schedule</option><option value="Chamber &amp; Schedule">Chamber &amp; Schedule</option><option value="Chamber &amp; Schedule">Chamber &amp; Schedule</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801754211671">&#128222; +8801754211671</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Prof. Dr. M. G. Azam</h3><p>Professor of Cardiology</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Prof. Dr. M. G. Azam</h3><p>National Institute of Cardiovascular Diseases Dhaka, Bangladesh</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Prof. Dr. M. G. Azam</h3><p>National Institute of Cardiovascular Diseases, Bangladesh Dhaka Bangladesh</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Knowledge for a Healthier Heart</h3><p>Stay informed with the latest updates in heart care, modern treatments, and wellness advice.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. M. G. Azam</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Cardiology (কার্ডিওলজি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801754211671</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. M. G. Azam</h3>
+          <div style="font-size:14px;color:#94a3b8;">Cardiology (কার্ডিওলজি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801754211671</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/share/14oeDdT6mrP/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://drmgazam.com" target="_blank" rel="noopener">Original Site (drmgazam.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drmgazam.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drmgazam.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. M. G. Azam. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801754211671">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801754211671?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

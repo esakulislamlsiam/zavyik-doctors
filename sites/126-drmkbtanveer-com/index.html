@@ -7,388 +7,175 @@
   <meta name="description" content="Pain Specialist in Dhaka">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0047e5;
-      --accent-dark: #0033ab;
-      --accent-soft: #eef4ff;
-      --accent-rgb: 0, 71, 229;
+      --site-bg: #ffffff;
+      --site-fg: rgb(0, 0, 0);
+      --site-hdr-bg: rgba(255, 255, 255, 0.95);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(220, 38, 38);
+      --site-accent-fg: #ffffff;
+      --site-radius: 999px;
+      --site-card-radius: 20px;
+      --site-font-body: "Google Sans", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Google Sans", sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #126 &bull; Source: drmkbtanveer.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#126 &bull; Original Design Preserved &amp; Upgraded from drmkbtanveer.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drmkbtanveer.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drmkbtanveer.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.T</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. MKB Tanveer</div>
-          <div class="brand-spec">Interventional Pain Medicine &bull; পেইন মেডিসিন</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/126-drmkbtanveer-com/m_68c1a3c944.webp" alt="Dr. MKB Tanveer" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.T</div>
+        <div>
+          <div class="zv-brand-name">Dr. MKB Tanveer</div>
+          <div class="zv-brand-spec">Interventional Pain Medicine &bull; পেইন মেডিসিন</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#sec-1">About</a><a href="#sec-3">Treatments</a><a href="#chambers">Chambers</a><a href="#chambers">Gallery</a><a href="#sec-7">Videos</a><a href="#chambers">EN</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801323844737">Call +8801323844737</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801323844737">+8801323844737</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">পেইন মেডিসিন &bull; Interventional Pain Medicine</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. MKB Tanveer</p>
-          <h1 class="hero-title">Dr. MKB Tanveer Pain Specialist in Dhaka</h1>
-          <p class="hero-designation">Dr. MKB Tanveer - Pain Specialist in Dhaka</p>
-          <div class="degree-tags"><span class="degree-tag">MBBS, DA, FIPM, Global Pain Fellowship</span><span class="degree-tag">MBBS</span><span class="degree-tag">DA (Anaesthesiology)</span><span class="degree-tag">FIPM, Global Pain Fellowship, MSK Ultrasound</span></div>
-          <p class="hero-sub">Pain Specialist in Dhaka</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801323844737">&#128222; Call Serial: +8801323844737</a><a class="btn btn-whatsapp" href="https://wa.me/8801323844737" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Interventional Pain Medicine (পেইন মেডিসিন)</span><span><strong>Primary Chamber:</strong> Contact Information</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/126-drmkbtanveer-com/portrait.webp" alt="Dr. MKB Tanveer" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.T</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. MKB Tanveer</div>
-              <div class="portrait-caption-sub">Interventional Pain Medicine</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:#ffffff;--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">Intervational Pain Management Specialist</div><h1 class="zv-h1">Dr. MKB Tanveer Pain Specialist in Dhaka</h1><div class="zv-degrees"><span class="zv-degree-pill">MBBS, DA, FIPM, Global Pain Fellowship</span><span class="zv-degree-pill">MBBS</span><span class="zv-degree-pill">DA (Anaesthesiology)</span><span class="zv-degree-pill">FIPM, Global Pain Fellowship, MSK Ultrasound</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801323844737">&#128222; +8801323844737</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801323844737" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/126-drmkbtanveer-com/m_5635d72edc.webp" alt="Dr. MKB Tanveer – Pain Management &amp; Minimally Invasive Spine Specialist in Dhaka" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. MKB Tanveer</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>3:00 PM to 6:00 PM (Sat, Mon, Wed)</p><p>Meet Dr. MKB Tanveer , Senior Consultant in Pain Management &amp; Minimally Invasive Spine Care at Dhaka Dental College &amp; Hospital. With advanced training in interventional pain medicine, endoscopic spine surgery, vertebroplasty, and MSK ultrasound, he helps patients with chronic back pain, PLID and sciatica, neuropathic pain, joint pain, and cancer-related pain using precise, image-guided minimally invasive procedures.</p><p>Trusted by patients across Dhaka and beyond, Dr. MKB Tanveer combines more than a decade of pain management excellence with advanced training in interventional pain medicine, endoscopic spine surgery, fluoroscopy-guided procedures, vertebroplasty, and MSK ultrasound. He has treated approximately 12,000 patients with chronic back pain, PLID, sciatica, neuropathic pain, joint pain, and cancer-related pain using precise, image-guided, minimally invasive techniques.</p><p>Dr. Tanveer has treated approximately 12,000 patients with acute and chronic pain conditions using advanced interventional pain procedures, endoscopic spine surgery, vertebroplasty, and comprehensive non-surgical spine and joint pain management.</p><p>With more than a decade of professional experience in pain management and minimally invasive spine care, Dr. Tanveer brings proven expertise in interventional procedures, endoscopic spine surgery, and comprehensive treatment for complex acute and chronic pain conditions.</p><p>Dr. MKB Tanveer is a senior consultant in pain management and minimally invasive spine care in Bangladesh, recognized for his expertise in advanced interventional pain procedures and endoscopic spine surgery.</p><p>He holds MBBS, BCS, DA (Diploma in Anesthesiology), Global Pain Fellow (University of Minnesota, USA), FIPM (Fellowship in Interventional Pain Management - India), Fellowship in Musculoskeletal (MSK) Ultrasound, Trained in Spine Endoscopy (Dehradun-India) combining international training with hands-on clinical experience.</p><p>Dr. MKB Tanveer, Senior Consultant in pain management and minimally invasive spine care in Dhaka, matches each problem area to precise, image-guided options—ultrasound, C-arm fluoroscopy, or advanced injections—so relief is targeted and surgery-sparing whenever appropriate.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/126-drmkbtanveer-com/gallery_1.webp" alt="Dr. MKB Tanveer clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/126-drmkbtanveer-com/gallery_2.webp" alt="Dr. MKB Tanveer clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/126-drmkbtanveer-com/gallery_3.webp" alt="Dr. MKB Tanveer clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Dr. MKB Tanveer is an esteemed member of professional organizations dedicated to advancing pain management, interventional pain medicine, and minimally invasive spine care while maintaining the highest standards of practice.</span></li><li><span class="edu-bullet"></span><span>Professional associations dedicated to interventional pain management, spine care, and evidence-based pain treatment for improved patient outcomes.</span></li><li><span class="edu-bullet"></span><span>Prestigious societies focused on anaesthesiology, pain medicine, and minimally invasive procedures for comprehensive pain care.</span></li><li><span class="edu-bullet"></span><span>Registered medical practitioner (BMDC Reg. A-47202). National body promoting standards in medical practice across Bangladesh.</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/126-drmkbtanveer-com/m_5635d72edc.webp" alt="Dr. MKB Tanveer" loading="lazy" onerror="this.remove()"><h3>Dr. MKB Tanveer</h3><p>Pain Specialist in Dhaka</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:#ffffff;--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-eyebrow">WHY CHOOSE US</div><h2 class="zv-h2">Why Choose Dr. MKB Tanveer for Pain &amp; Spine Care?</h2><div class="zv-prose"><p>Trusted by patients across Dhaka and beyond, Dr. MKB Tanveer combines more than a decade of pain management excellence with advanced training in interventional pain medicine, endoscopic spine surgery, fluoroscopy-guided procedures, vertebroplasty, and MSK ultrasound. He has treated approximately 12,000 patients with chronic back pain, PLID, sciatica, neuropathic pain, joint pain, and cancer-related pain using precise, image-guided, minimally invasive techniques.</p></div><div class="zv-grid-2"><article class="zv-card"><h3>12,000 patients</h3><p>Dr. Tanveer has treated approximately  with acute and chronic pain conditions using advanced interventional pain procedures, endoscopic spine surgery, vertebroplasty, and comprehensive non-surgical spine and joint pain management.</p></article><article class="zv-card"><h3>more than a decade of professional experience</h3><p>With  in pain management and minimally invasive spine care, Dr. Tanveer brings proven expertise in interventional procedures, endoscopic spine surgery, and comprehensive treatment for complex acute and chronic pain conditions.</p></article><article class="zv-card"><p>Surgery Is Not the First Option</p></article><article class="zv-card"><h3>minimally invasive interventional pain procedures</h3><p>Many spine and joint conditions can be successfully treated with  and endoscopic techniques—avoiding unnecessary open surgery when possible.</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:#ffffff;--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <h2 class="zv-h2">Interventional Pain Management &amp; Spine Specialist in Dhaka</h2>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/126-drmkbtanveer-com/m_171d14307b.webp" alt="Dr. MKB Tanveer – Senior Consultant in Pain Management &amp; Minimally Invasive Spine Care in Dhaka" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:#ffffff;--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-eyebrow">TREATMENTS AT A GLANCE</div><h2 class="zv-h2">Modern Treatments for Various Types of Pain at a Glance</h2><div class="zv-prose"><p>Dr. MKB Tanveer, Senior Consultant in pain management and minimally invasive spine care in Dhaka, matches each problem area to precise, image-guided options—ultrasound, C-arm fluoroscopy, or advanced injections—so relief is targeted and surgery-sparing whenever appropriate.</p><p>Gasserian Ganglion RF treatment.</p><p>Cervical Epidural Injection.</p><p>Non-surgical median nerve hydrodistension.</p><p>Nerve block and joint hydrodistension.</p><p>Sphenopalatine Ganglion Block or Occipital Nerve Hydrodistension.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Elbow Pain PRP therapy. Learn More</a><a class="zv-btn zv-btn-outline" href="#chambers">Book Appointment</a></div><div class="zv-grid-2"><article class="zv-card"><p>Non-surgical treatment using TFESI and Ozone Nucleolysis.</p></article><article class="zv-card"><p>Non-surgical treatment known as Vertebroplasty.</p></article><article class="zv-card"><p>Treatment using PRP, Stem Cell, or Genicular Nerve RF.</p></article><article class="zv-card"><p>Shoulder Pain or Frozen Shoulder</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/126-drmkbtanveer-com/m_94e4bdc5cc.webp" alt="Face Pain (Trigeminal Neuralgia) — pain treatment illustration, Dr. MKB Tanveer, Dhaka" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/126-drmkbtanveer-com/m_a458ad46e0.webp" alt="Back Pain or PLID — pain treatment illustration, Dr. MKB Tanveer, Dhaka" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/126-drmkbtanveer-com/m_bf4be1d749.webp" alt="Pain from Spinal Bone Fracture — pain treatment illustration, Dr. MKB Tanveer, Dhaka" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/126-drmkbtanveer-com/m_98773215dd.webp" alt="Knee Pain — pain treatment illustration, Dr. MKB Tanveer, Dhaka" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(249, 250, 251);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">Dr. MKB Tanveer, Senior Consultant, Dhaka Dental College &amp; Hospital</div><h2 class="zv-h2">Advanced Pain Treatment in Bangladesh: Interventional Pain Management</h2>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/126-drmkbtanveer-com/m_f010337b09.webp" alt="Advanced pain treatment in Bangladesh — Dr. MKB Tanveer interventional pain management ebook cover" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/126-drmkbtanveer-com/m_f010337b09.webp" alt="" loading="lazy" onerror="this.remove()"><p>Dr. MKB Tanveer, Senior Consultant, Dhaka Dental College &amp; Hospital</p></article></div>
+            </div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:#ffffff;--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CHAMBER LOCATIONS</div><h2 class="zv-h2">Dr. MKB Tanveer&#x27;s Chambers</h2><div class="zv-prose"><p>Multiple convenient chamber locations in Dhaka and Gazipur for advanced pain management, minimally invasive spine procedures, and comprehensive interventional pain care.</p><p>Every Saturday and Tuesday — 3:00 PM to 4:00 PM</p><p>Kapasia bazar, Kapasia, Gazipur</p><p>Every Sunday &amp; Wednesday — 3:30 PM to 7:00 PM</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8809678786787">+8809678786787</a><a class="zv-btn zv-btn-primary" href="tel:+8809678786787">Call Now</a></div><div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/126-drmkbtanveer-com/m_80b68bd7b4.webp" alt="Better Life Hospital" loading="lazy" onerror="this.remove()"><h3>Better Life Hospital</h3><p>DIT Road, Rampura, Dhaka</p></article><article class="zv-card"><p>Phone +8809678786787</p></article><article class="zv-card"><p>Visiting Hours</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/126-drmkbtanveer-com/m_da572cf316.webp" alt="AMZ Hospital" loading="lazy" onerror="this.remove()"><h3>AMZ Hospital</h3><p>Uttar Badda, Dhaka</p></article><article class="zv-card"><p>Phone 01409961038</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/126-drmkbtanveer-com/m_88679d0f8f.webp" alt="SIBL Foundation Hospital" loading="lazy" onerror="this.remove()"><h3>SIBL Foundation Hospital</h3><p>Panthopath, Dhaka</p></article><article class="zv-card"><p>Phone 01958339339</p></article></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PATIENT TESTIMONIALS</div><h2 class="zv-h2">What Our Patients Say</h2><div class="zv-prose"><p>Real experiences from patients who have received expert pain management and minimally invasive spine care from Dr. MKB Tanveer in Dhaka and Gazipur.</p><p>Vertebroplasty Patient</p><p>&quot;Best pain specialist in Dhaka! Dr. MKB Tanveer&#x27;s fluoroscopy-guided vertebroplasty for my compression fracture was successful. Highly recommended for anyone needing pain management and spine care.&quot;</p><p>Spine &amp; Back Pain Patient</p><p>&quot;Professional, skilled, and caring. Dr. MKB Tanveer&#x27;s expertise in pain management and minimally invasive spine care helped me recover significantly. Trust him for back pain and spine treatment in Dhaka.&quot;</p><p>Knee &amp; Joint Pain</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Review Us on Google</a><a class="zv-btn zv-btn-outline" href="#chambers">Book Appointment</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Fatima Begum</h3><p>Chronic Back Pain &amp; Sciatica</p></article><article class="zv-card"><h3>Rashida Khan</h3><p>Endoscopic Spine Procedure (PLID)</p></article><article class="zv-card"><h3>Ayesha Rahman</h3><p>Neuropathic Pain Patient</p></article><article class="zv-card"><h3>Mohammad Ali</h3><p>Knee &amp; Joint Pain</p></article><article class="zv-card"><h3>Karima Begum</h3><p>Spine &amp; Back Pain Patient</p></article><article class="zv-card"><h3>Hasan Uddin</h3><p>Vertebroplasty Patient</p></article></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:#ffffff;--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-eyebrow">EDUCATIONAL VIDEO GUIDES</div><h2 class="zv-h2">Pain Management &amp; Spine Care Video Guides</h2><div class="zv-prose"><p>Watch educational videos on back pain, sciatica, interventional pain procedures, minimally invasive spine care, and treatment insights from Dr. MKB Tanveer</p><p>Get notified about new educational videos on pain management, spine care, back pain, sciatica, and interventional pain procedures from Dr. MKB Tanveer</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Subscribe to YouTube Channel</a><a class="zv-btn zv-btn-outline" href="#chambers">View All Videos</a></div><div class="zv-grid-2"><article class="zv-card"><h3>ব্যথার আধুনিক চিকিৎসায় ব্যথা রোগ বিশেষজ্ঞ এর সাফল্য</h3><p>Watch Video</p></article><article class="zv-card"><p>Subscribe our Channel</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. MKB Tanveer.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>12,000+ Patients Treated</h3>
-              <p>Dr. Tanveer has treated approximately 12,000 patients with acute and chronic pain conditions using advanced interventional pain procedures, endoscopic spine surgery, vertebroplasty, and comprehensive non-surgical spine and joint pain management.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>10+ Years of Experience</h3>
-              <p>With more than a decade of professional experience in pain management and minimally invasive spine care, Dr. Tanveer brings proven expertise in interventional procedures, endoscopic spine surgery, and comprehensive treatment for complex acute and chronic pain conditions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Surgery Is Not the First Option</h3>
-              <p>Many spine and joint conditions can be successfully treated with minimally invasive interventional pain procedures and endoscopic techniques—avoiding unnecessary open surgery when possible.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Discuss the Right Option for Your Pain</h3>
-              <p>Book a consultation with Dr. MKB Tanveer for evaluation and a personalized, evidence-based plan at Dhaka Dental College &amp; Hospital or his private chambers.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>SIBL Foundation Hospital</h3>
-              <p>Panthopath, Dhaka</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Fatima Begum</h3>
-              <p>Chronic Back Pain &amp; Sciatica</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Rashida Khan</h3>
-              <p>Endoscopic Spine Procedure (PLID)</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Ayesha Rahman</h3>
-              <p>Neuropathic Pain Patient</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Mohammad Ali</h3>
-              <p>Knee &amp; Joint Pain</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Karima Begum</h3>
-              <p>Spine &amp; Back Pain Patient</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Hasan Uddin</h3>
-              <p>Vertebroplasty Patient</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Share Your Experience with Us</h3>
-              <p>Your feedback helps others make informed decisions about pain and spine care. Help us continue to provide excellent service by leaving a Google review for Dr. MKB Tanveer .</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Subscribe to Doctor&#x27;s YouTube Channel</h3>
-              <p>Get notified about new educational videos on pain management, spine care, back pain, sciatica, and interventional pain procedures from Dr. MKB Tanveer</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Contact Us</h3>
-              <p>Visiting Hours Location</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Bachelor of Medicine &amp; Bachelor of Surgery</h3>
-              <p>Holy Family Red Crescent Medical College (University of Dhaka), 2006/2008. DA (Anaesthesiology) from Shaheed Ziaur Rahman Medical College (BMU), 2016—passed with highest marks and top merit.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>International &amp; Advanced Training</h3>
-              <p>FIPM (Daradia Institute, India, 2021), Spine Endoscopic Intervention (Dehradun, India), Global Pain Fellowship—University of Minnesota, USA (2025), and Fellowship in Musculoskeletal (MSK) Ultrasound (2026).</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:#ffffff;--sec-fg:rgb(0, 0, 0);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Contact Information</h3><p>+880 1323-844737 Call for appointment Better Life Hospital 3:00 PM to 6:00 PM (Sat, Mon, Wed) DIT Road, Rampura, Dhaka</p></div><div class="zv-chamber-box"><h3>Better Life Hospital</h3><p>DIT Road, Rampura, Dhaka Visiting Hours Every Saturday, Monday, Tuesday and Thursday — 3:00 PM to 7:00 PM Location</p></div><div class="zv-chamber-box"><h3>AMZ Hospital</h3><p>Uttar Badda, Dhaka Visiting Hours Every Saturday, Monday, and Thursday — 6:00 PM to 9:00 PM Location</p></div><div class="zv-chamber-box"><h3>SIBL Foundation Hospital</h3><p>Panthopath, Dhaka Visiting Hours Every Saturday and Tuesday — 3:00 PM to 4:00 PM Location</p></div><div class="zv-chamber-box"><h3>Radium Diagnostic Center</h3><p>Kapasia bazar, Kapasia, Gazipur Visiting Hours Every Sunday &amp; Wednesday — 3:30 PM to 7:00 PM Location</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801323844737">&#128222; +8801323844737</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8809678786787">&#128222; +8809678786787</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01409961038">&#128222; 01409961038</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01958339339">&#128222; 01958339339</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Contact Information</h3>
-              <p>+880 1323-844737 Call for appointment Better Life Hospital 3:00 PM to 6:00 PM (Sat, Mon, Wed) DIT Road, Rampura, Dhaka</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801323844737">&#128222; +8801323844737</a><a class="btn btn-outline btn-sm" href="tel:+8809678786787">&#128222; +8809678786787</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Better Life Hospital</h3>
-              <p>DIT Road, Rampura, Dhaka Visiting Hours Every Saturday, Monday, Tuesday and Thursday — 3:00 PM to 7:00 PM Location</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801323844737">&#128222; +8801323844737</a><a class="btn btn-outline btn-sm" href="tel:+8809678786787">&#128222; +8809678786787</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>AMZ Hospital</h3>
-              <p>Uttar Badda, Dhaka Visiting Hours Every Saturday, Monday, and Thursday — 6:00 PM to 9:00 PM Location</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801323844737">&#128222; +8801323844737</a><a class="btn btn-outline btn-sm" href="tel:+8809678786787">&#128222; +8809678786787</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>SIBL Foundation Hospital</h3>
-              <p>Panthopath, Dhaka Visiting Hours Every Saturday and Tuesday — 3:00 PM to 4:00 PM Location</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801323844737">&#128222; +8801323844737</a><a class="btn btn-outline btn-sm" href="tel:+8809678786787">&#128222; +8809678786787</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Radium Diagnostic Center</h3>
-              <p>Kapasia bazar, Kapasia, Gazipur Visiting Hours Every Sunday &amp; Wednesday — 3:30 PM to 7:00 PM Location</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801323844737">&#128222; +8801323844737</a><a class="btn btn-outline btn-sm" href="tel:+8809678786787">&#128222; +8809678786787</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Dr. MKB Tanveer</h3>
-              <p>Senior Consultant, Pain Management &amp; Minimally Invasive Spine Specialist Dhaka Dental College &amp; Hospital, Mirpur-14, Dhaka Senior Consultant in Pain Management and Minimally Invasive Spine Care. Specializing in endoscopic spine surgery for PLID and sciatica, vertebroplasty, fluoroscopy and ultrasound-guided interventional pain procedures, neuropathic pain, joint and musculoskeletal pain, and cancer pain management with more than a decade of experience treating complex pain conditions.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801323844737">&#128222; +8801323844737</a><a class="btn btn-outline btn-sm" href="tel:+8809678786787">&#128222; +8809678786787</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. MKB Tanveer&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. MKB Tanveer" data-wa="https://wa.me/8801323844737" data-phone="+8801323844737">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Contact Information">Contact Information</option><option value="Better Life Hospital">Better Life Hospital</option><option value="AMZ Hospital">AMZ Hospital</option><option value="SIBL Foundation Hospital">SIBL Foundation Hospital</option><option value="Radium Diagnostic Center">Radium Diagnostic Center</option><option value="Dr. MKB Tanveer">Dr. MKB Tanveer</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Contact Information">Contact Information</option><option value="Better Life Hospital">Better Life Hospital</option><option value="AMZ Hospital">AMZ Hospital</option><option value="SIBL Foundation Hospital">SIBL Foundation Hospital</option><option value="Radium Diagnostic Center">Radium Diagnostic Center</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801323844737">&#128222; +8801323844737</a><a class="phone-chip" href="tel:+8809678786787">&#128222; +8809678786787</a><a class="phone-chip" href="tel:01409961038">&#128222; 01409961038</a><a class="phone-chip" href="tel:01958339339">&#128222; 01958339339</a><a class="phone-chip" href="tel:01730756770">&#128222; 01730756770</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-        <section class="section" id="reviews">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Patient Feedback</span>
-              <h2 class="section-title">What Patients Say</h2>
-            </div>
-            <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Chronic Back Pain &amp; Sciatica &quot;Dr. MKB Tanveer provided exceptional care for my chronic back pain and sciatica. His precision diagnosis and image-guided treatment helped me avoid surgery. Professional and compassionate throughout.&quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Fatima Begum</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Endoscopic Spine Procedure (PLID) &quot;The minimally invasive spine procedure performed by Dr. MKB Tanveer was excellent. Small incision, fast recovery, and I was back to normal quickly. I highly recommend him for slip disc and sciatica treatment in Dhaka.&quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Rashida Khan</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Neuropathic Pain Patient &quot;Dr. MKB Tanveer&#x27;s expertise in interventional pain management helped me with my nerve pain. His root-cause focused approach and targeted procedures made all the difference. Excellent results!&quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Ayesha Rahman</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Knee &amp; Joint Pain &quot;Excellent consultation and treatment for my knee osteoarthritis. Dr. MKB Tanveer explained everything clearly and used ultrasound-guided procedures. The treatment was successful with lasting relief.&quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Mohammad Ali</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Spine &amp; Back Pain Patient &quot;Professional, skilled, and caring. Dr. MKB Tanveer&#x27;s expertise in pain management and minimally invasive spine care helped me recover significantly. Trust him for back pain and spine treatment in Dhaka.&quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Karima Begum</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Vertebroplasty Patient &quot;Best pain specialist in Dhaka! Dr. MKB Tanveer&#x27;s fluoroscopy-guided vertebroplasty for my compression fracture was successful. Highly recommended for anyone needing pain management and spine care.&quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Hasan Uddin</div>
-        </article></div>
-          </div>
-        </section>
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Ready to Take the First Step Toward Pain Relief?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Book your consultation today for safe, targeted, surgery-sparing pain relief with Dr. MKB Tanveer—Senior Consultant in interventional pain management and minimally invasive spine care at Dhaka Dental College &amp; Hospital and private chambers across Dhaka.</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. MKB Tanveer Pain Specialist in Dhaka</h3><p>Meet Dr. MKB Tanveer , Senior Consultant in Pain Management &amp; Minimally Invasive Spine Care at Dhaka Dental College &amp; Hospital. With advanced training in interventional pain medicine, endoscopic spine surgery, vertebroplasty, and MSK ultrasound, he helps patients with chronic back pain, PLID and sciatica, neuropathic pain, joint pain, and cancer-related pain using precise, image-guided minimally invasive procedures.</p><p>Certified Pain Specialist</p><p>MBBS, DA, FIPM, Global Pain Fellowship</p><p>Comprehensive Pain Care</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">What Our Patients Say</h3><p>Real experiences from patients who have received expert pain management and minimally invasive spine care from Dr. MKB Tanveer in Dhaka and Gazipur.</p><p>Chronic Back Pain &amp; Sciatica</p><p>&quot;Dr. MKB Tanveer provided exceptional care for my chronic back pain and sciatica. His precision diagnosis and image-guided treatment helped me avoid surgery. Professional and compassionate throughout.&quot;</p><p>Endoscopic Spine Procedure (PLID)</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. MKB Tanveer&#x27;s Professional Journey</h3><p>From early training at United Hospital and government service through BCS (Health), to advanced fellowships in India and the USA—Dr. Tanveer’s career reflects steady dedication to bringing world-class, image-guided pain care to patients in Dhaka and across Bangladesh.</p><p>Bachelor of Medicine &amp; Bachelor of Surgery</p><p>Holy Family Red Crescent Medical College (University of Dhaka), 2006/2008. DA (Anaesthesiology) from Shaheed Ziaur Rahman Medical College (BMU), 2016—passed with highest marks and top merit.</p><p>International &amp; Advanced Training</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Ready to Take Control of Your Pain &amp; Spine Health?</h3><p>Get expert, surgery-sparing pain care with Dr. MKB Tanveer in Dhaka. Book a consultation for chronic back and neck pain, slip disc (PLID), sciatica, joint pain, nerve pain, headaches, and cancer-related pain—treated with precise ultrasound and fluoroscopy-guided procedures, including spine endoscopic intervention when needed.</p><p>FIPM, USA &amp; India fellowships</p><p>Rampura, Uttar Badda, Panthapath, Kapasia</p><p>Spine endoscopy, vertebroplasty &amp; PRP</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. MKB Tanveer</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Interventional Pain Medicine (পেইন মেডিসিন)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801323844737 / +8809678786787</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. MKB Tanveer</h3>
+          <div style="font-size:14px;color:#94a3b8;">Interventional Pain Medicine (পেইন মেডিসিন)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801323844737 / +8809678786787</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.youtube.com/@DrFoaraTasmimPalmy?sub_confirmation=1" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://www.facebook.com/profile.php?id=100083186206927" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://drmkbtanveer.com" target="_blank" rel="noopener">Original Site (drmkbtanveer.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drmkbtanveer.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drmkbtanveer.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. MKB Tanveer. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801323844737">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801323844737" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

@@ -7,342 +7,165 @@
   <meta name="description" content="Prof. Dr. Md. Kamrul Ahsan, Professor of Spine Surgery, BMU. Spine surgeon in Dhaka for back pain, slipped disc, sciatica and neck pain. Hotline 01711-659709.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Hind+Siliguri:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0047e5;
-      --accent-dark: #0033ab;
-      --accent-soft: #eef4ff;
-      --accent-rgb: 0, 71, 229;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(32, 38, 46);
+      --site-hdr-bg: rgba(255, 255, 255, 0.92);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(16, 27, 43);
+      --site-accent-fg: #ffffff;
+      --site-radius: 2px;
+      --site-card-radius: 4px;
+      --site-font-body: Inter, "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Manrope, "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #016 &bull; Source: spinesurgeonbangladesh.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#016 &bull; Original Design Preserved &amp; Upgraded from spinesurgeonbangladesh.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://spinesurgeonbangladesh.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://spinesurgeonbangladesh.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.A</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. Kamrul Ahsan</div>
-          <div class="brand-spec">Spine Surgery &bull; স্পাইন সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.A</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. Kamrul Ahsan</div>
+          <div class="zv-brand-spec">Spine Surgery &bull; স্পাইন সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#sec-4">About</a><a href="#chambers">Documentary</a><a href="#sec-2">Videos</a><a href="#sec-6">Research</a><a href="#sec-7">Gallery</a><a href="#chambers">Chamber</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:01711659709">Call 01711659709</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:01711659709">01711659709</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">স্পাইন সার্জারি &bull; Spine Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. Kamrul Ahsan</p>
-          <h1 class="hero-title">Prof. Dr. Md. Kamrul Ahsan</h1>
-          <p class="hero-designation">Spine Surgeon in Dhaka, Bangladesh | Prof. Dr. Kamrul Ahsan</p>
-          <div class="degree-tags"><span class="degree-tag">Prof. Dr. Md.</span><span class="degree-tag">MBBS</span><span class="degree-tag">MS (Ortho)</span><span class="degree-tag">FRCS</span></div>
-          <p class="hero-sub">Prof. Dr. Md. Kamrul Ahsan, Professor of Spine Surgery, BMU. Spine surgeon in Dhaka for back pain, slipped disc, sciatica and neck pain. Hotline 01711-659709.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:01711659709">&#128222; Call Serial: 01711659709</a><a class="btn btn-whatsapp" href="https://wa.me/8801711659709?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Spine Surgery (স্পাইন সার্জারি)</span><span><strong>Primary Chamber:</strong> Ibn Sina Cancer Diagnostic Center</span><span><strong>Email:</strong> info@spinesurgeonbangladesh.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/016-spinesurgeonbangladesh-com/portrait.webp" alt="Prof. Dr. Kamrul Ahsan" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.A</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. Kamrul Ahsan</div>
-              <div class="portrait-caption-sub">Spine Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(247, 245, 240);--sec-fg:rgb(32, 38, 46);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">SPINE SURGEON IN DHAKA, BANGLADESH</div><h1 class="zv-h1">Prof. Dr. Md. Kamrul Ahsan</h1><div class="zv-degrees"><span class="zv-degree-pill">Prof. Dr. Md.</span><span class="zv-degree-pill">MBBS</span><span class="zv-degree-pill">MS (Ortho)</span><span class="zv-degree-pill">FRCS</span></div><div class="zv-prose"><p>The science of the spine. The art of restoring movement.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01711659709">&#128222; 01711659709</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801711659709?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/016-spinesurgeonbangladesh-com/m_84aa319896.webp" alt="Prof. Dr. Md. Kamrul Ahsan, spine surgeon in Dhaka, Bangladesh" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. Kamrul Ahsan</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>The science of the spine. The art of restoring movement.</p><p>A documentary film on the work of Prof. Dr. Md. Kamrul Ahsan, Professor of Spine Surgery at BMU (PG Hospital), Dhaka.</p><p>Each condition is indexed by the part of the spine it affects. Choose one to read how it is assessed and treated in Dhaka.</p><p>Prof. Dr. Md. Kamrul Ahsan is an orthopaedic and spine surgeon and Professor of Spine Surgery in the Department of Orthopaedic Surgery at BMU (PG Hospital), Dhaka. His clinical work centres on the spine — neck and back pain, disc disease, nerve compression and complex spinal conditions — alongside bone and joint care.</p><p>Many patients in Bangladesh begin by searching for the best spine surgeon in Dhaka. The questions worth asking are about training, experience with your condition, and whether the surgeon will consider non-surgical care first.</p><p>Prof. Dr. Md. Kamrul Ahsan is Professor of Spine Surgery in the Department of Orthopaedic Surgery at BMU (PG Hospital), Dhaka. He holds MBBS, D-Ortho, MS (Ortho), FRCS (Glasgow), FACS and FICS, with fellowship training in orthopaedic surgery in Japan and spine surgery in the USA and UK. He has been on the spinal surgery faculty since 2003 and has published widely on disc herniation, spondylolisthesis, spinal tumours, trauma and cervical myelopathy.</p><p>He sees patients with neck pain, back pain, slipped disc, sciatica, cervical and lumbar spondylosis and nerve compression at two chambers in Dhaka: Dhanmondi and Green Road. Many spine problems are treated without an operation; when surgery is worth considering, the reasons and alternatives are explained first.</p><p>Lumbar revision microdiscectomy in patients with recurrent lumbar disc herniation: A single-center prospective series</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/016-spinesurgeonbangladesh-com/gallery_1.webp" alt="Prof. Dr. Kamrul Ahsan clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/016-spinesurgeonbangladesh-com/gallery_2.webp" alt="Prof. Dr. Kamrul Ahsan clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/016-spinesurgeonbangladesh-com/gallery_3.webp" alt="Prof. Dr. Kamrul Ahsan clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>MBBS (Dhaka), D-Ortho (DU), MS (Ortho), FRCS (Glasg.), FACS (USA), FICS (USA). Fellowship in Orthopaedic Surgery (Japan) · Spine Surgery (USA, UK).</span></li><li><span class="edu-bullet"></span><span>Bachelor of Medicine and Bachelor of Surgery.</span></li><li><span class="edu-bullet"></span><span>Diploma in Orthopaedics; full-time residential training at NITOR, Dhaka (1994–1996).</span></li><li><span class="edu-bullet"></span><span>Master of Surgery in Orthopaedic Surgery.</span></li><li><span class="edu-bullet"></span><span>Fellow of the Royal College of Physicians and Surgeons of Glasgow.</span></li><li><span class="edu-bullet"></span><span>Fellow of the American College of Surgeons.</span></li><li><span class="edu-bullet"></span><span>Fellow of the International College of Surgeons.</span></li><li><span class="edu-bullet"></span><span>Fellowship training in Orthopaedic Surgery.</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-1" class="zv-sec  is-dark" style="--sec-bg:rgb(16, 27, 43);--sec-fg:rgb(233, 236, 241);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">DOCUMENTARY</div><h2 class="zv-h2">A surgeon’s life, told on film</h2><div class="zv-prose"><p>A documentary film on the work of Prof. Dr. Md. Kamrul Ahsan, Professor of Spine Surgery at BMU (PG Hospital), Dhaka.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Watch the Documentary</a><a class="zv-btn zv-btn-outline" href="#chambers">All videos (12)</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/016-spinesurgeonbangladesh-com/m_60745543cd.webp" alt="Prof. Dr. Kamrul Ahsan" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(247, 245, 240);--sec-fg:rgb(32, 38, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">HEALTH AWARENESS VIDEOS</div><h2 class="zv-h2">Answers to the questions patients ask</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">All videos</a></div><div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/016-spinesurgeonbangladesh-com/m_05ae77e600.jpg" alt="" loading="lazy" onerror="this.remove()"><p>Does spine surgery cause paralysis? A common misconceptionPlay video</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/016-spinesurgeonbangladesh-com/m_44d09285b8.jpg" alt="" loading="lazy" onerror="this.remove()"><p>Back or neck pain: when is an X-ray or an MRI needed?Play video</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/016-spinesurgeonbangladesh-com/m_18149ab2f3.jpg" alt="" loading="lazy" onerror="this.remove()"><p>When does a spine problem need surgery?Play video</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/016-spinesurgeonbangladesh-com/m_05ae77e600.jpg" alt="Does spine surgery cause paralysis? A common misconception" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/016-spinesurgeonbangladesh-com/m_44d09285b8.jpg" alt="Back or neck pain: when is an X-ray or an MRI needed?" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/016-spinesurgeonbangladesh-com/m_18149ab2f3.jpg" alt="When does a spine problem need surgery?" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 38, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">AREAS OF SPINE CARE</div><h2 class="zv-h2">From the neck to the lower back</h2><div class="zv-prose"><p>Each condition is indexed by the part of the spine it affects. Choose one to read how it is assessed and treated in Dhaka.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Explore Treatments</a></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(247, 245, 240);--sec-fg:rgb(32, 38, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">ABOUT THE SURGEON</div><h2 class="zv-h2">Three decades in medicine, two in spinal surgery</h2><div class="zv-prose"><p>Prof. Dr. Md. Kamrul Ahsan is an orthopaedic and spine surgeon and Professor of Spine Surgery in the Department of Orthopaedic Surgery at BMU (PG Hospital), Dhaka. His clinical work centres on the spine — neck and back pain, disc disease, nerve compression and complex spinal conditions — alongside bone and joint care.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Full profile &amp; qualifications</a></div><div class="zv-grid-3"><article class="zv-card"><p>Began clinical training — internship, Mymensingh Medical College Hospital</p></article><article class="zv-card"><p>Appointed Professor of Spinal Surgery</p></article><article class="zv-card"><p>Published papers listed, 12 of them in international indexed journals</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 38, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">SPINE SURGEON IN DHAKA</div><h2 class="zv-h2">Choosing a spine surgeon in Dhaka, Bangladesh</h2><div class="zv-prose"><p>Many patients in Bangladesh begin by searching for the best spine surgeon in Dhaka. The questions worth asking are about training, experience with your condition, and whether the surgeon will consider non-surgical care first.</p><p>Prof. Dr. Md. Kamrul Ahsan is Professor of Spine Surgery in the Department of Orthopaedic Surgery at BMU (PG Hospital), Dhaka. He holds MBBS, D-Ortho, MS (Ortho), FRCS (Glasgow), FACS and FICS, with fellowship training in orthopaedic surgery in Japan and spine surgery in the USA and UK. He has been on the spinal surgery faculty since 2003 and has published widely on disc herniation, spondylolisthesis, spinal tumours, trauma and cervical myelopathy.</p><p>He sees patients with neck pain, back pain, slipped disc, sciatica, cervical and lumbar spondylosis and nerve compression at two chambers in Dhaka: Dhanmondi and Green Road. Many spine problems are treated without an operation; when surgery is worth considering, the reasons and alternatives are explained first.</p></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(247, 245, 240);--sec-fg:rgb(32, 38, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">RESEARCH</div><h2 class="zv-h2">Practice informed by published work</h2><div class="zv-prose"><p>Lumbar revision microdiscectomy in patients with recurrent lumbar disc herniation: A single-center prospective series</p><p>Management of postoperative discitis following discectomy in a tertiary-level hospital</p><p>Fusion versus Non fusion treatment for recurrent lumbar disc herniation</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">All 41 publications</a></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 38, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">GALLERY</div><h2 class="zv-h2">In the clinic, the theatre and the lecture hall</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View the full gallery</a></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(247, 245, 240);--sec-fg:rgb(32, 38, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CHAMBERS</div><h2 class="zv-h2">Two chambers in central Dhaka</h2><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:10615">10615</a><a class="zv-btn zv-btn-primary" href="tel:09610010615">09610010615</a></div><div class="zv-grid-2"><article class="zv-card"><h3>Ibn Sina Cancer Diagnostic Center</h3><p>CHAMBER 01</p></article><article class="zv-card"><h3>Unico Hospitals PLC</h3><p>CHAMBER 02</p></article></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 38, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">QUESTIONS</div><h2 class="zv-h2">Before your visit</h2></div></section><section id="sec-10" class="zv-sec  is-dark" style="--sec-bg:rgb(16, 27, 43);--sec-fg:rgb(233, 236, 241);"><div class="zv-wrap">
+            <div class="zv-eyebrow">APPOINTMENTS</div><h2 class="zv-h2">Book a consultation with Prof. Ahsan</h2><div class="zv-prose"><p>Call the hotline for a serial at either chamber in Dhaka. Bring your previous prescriptions, reports and any X-ray, MRI or CT films.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01711659709">01711-659709</a><a class="zv-btn zv-btn-outline" href="#chambers">View Chamber Information</a></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. Kamrul Ahsan.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Unico Hospitals PLC</h3>
-              <p>ইউনিকো হসপিটালস পিএলসি</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Professor of Spinal Surgery</h3>
-              <p>Dept. of Orthopaedic Surgery, BSMMU / BMU, Dhaka</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Associate Professor of Spinal Surgery</h3>
-              <p>Dept. of Orthopaedic Surgery, BSMMU, Dhaka</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Assistant Professor of Spinal Surgery</h3>
-              <p>Dept. of Orthopaedic Surgery, BSMMU, Dhaka</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Registrar, Orthopaedic Department</h3>
-              <p>BIRDEM Hospital, Dhaka</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Full-time residential training (Diploma course)</h3>
-              <p>NITOR, Dhaka</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Medical Officer (OPD)</h3>
-              <p>BIRDEM Hospital, Dhaka</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Medical Officer, Dept. of Surgery</h3>
-              <p>BIRDEM Hospital, Dhaka</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Residential training, Dept. of Paediatrics</h3>
-              <p>Mymensingh Medical College Hospital</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Internship</h3>
-              <p>Mymensingh Medical College Hospital</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Seek urgent medical care if you have</h3>
-              <p>Loss of control of the bladder or bowel Numbness around the groin, buttocks or back passage Weakness in the arms or legs that is getting worse Severe pain after a fall, road accident or other injury Back or neck pain with fever, unexplained weight loss, or a history of cancer</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Non-surgical care</h3>
-              <p>Activity modification — staying gently active rather than prolonged bed rest Pain-relieving and anti-inflammatory medicines as prescribed Guided physiotherapy and posture correction Regular review to track recovery of nerve symptoms</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Surgical options</h3>
-              <p>Surgery may be discussed when leg pain does not settle after an adequate period of non-surgical care, or when there is progressive weakness or loss of bladder or bowel control. Options such as discectomy remove the portion of disc pressing on the nerve. The right procedure, if any, depends on your examination and scans.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Bring your records</h3>
-              <p>Previous prescriptions, test reports, X-ray, MRI or CT films and reports, and a list of current medicines.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>1988 Began clinical training — internship, Mymensingh Medical College Hospital</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>2019 Appointed Professor of Spinal Surgery</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 38, 46);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Ibn Sina Cancer Diagnostic Center</h3><p>ইবনে সিনা ক্যান্সার ডায়াগনোস্টিক সেন্টার</p></div><div class="zv-chamber-box"><h3>Call for a serial</h3><p>Call the hotline 01711-659709 , or the appointment number of the chamber you prefer (below).</p></div><div class="zv-chamber-box"><h3>Choose a chamber and day</h3><p>Dhanmondi: Saturday – Wednesday, 6:00 PM – 10:00 PM. Green Road: Monday &amp; Thursday, 3:00 PM – 6:00 PM.</p></div><div class="zv-chamber-box"><h3>Two chambers in central Dhaka</h3><p>ইবনে সিনা ক্যান্সার ডায়াগনোস্টিক সেন্টার</p></div><div class="zv-chamber-box"><h3>Two chambers in central Dhaka</h3><p>ইউনিকো হসপিটালস পিএলসি</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01711659709">&#128222; 01711659709</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:10615">&#128222; 10615</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09610010615">&#128222; 09610010615</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01755755777">&#128222; 01755755777</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Ibn Sina Cancer Diagnostic Center</h3>
-              <p>ইবনে সিনা ক্যান্সার ডায়াগনোস্টিক সেন্টার</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01711659709">&#128222; 01711659709</a><a class="btn btn-outline btn-sm" href="tel:10615">&#128222; 10615</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Call for a serial</h3>
-              <p>Call the hotline 01711-659709 , or the appointment number of the chamber you prefer (below).</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01711659709">&#128222; 01711659709</a><a class="btn btn-outline btn-sm" href="tel:10615">&#128222; 10615</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Choose a chamber and day</h3>
-              <p>Dhanmondi: Saturday – Wednesday, 6:00 PM – 10:00 PM. Green Road: Monday &amp; Thursday, 3:00 PM – 6:00 PM.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01711659709">&#128222; 01711659709</a><a class="btn btn-outline btn-sm" href="tel:10615">&#128222; 10615</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Two chambers in central Dhaka</h3>
-              <p>ইবনে সিনা ক্যান্সার ডায়াগনোস্টিক সেন্টার</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01711659709">&#128222; 01711659709</a><a class="btn btn-outline btn-sm" href="tel:10615">&#128222; 10615</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Two chambers in central Dhaka</h3>
-              <p>ইউনিকো হসপিটালস পিএলসি</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01711659709">&#128222; 01711659709</a><a class="btn btn-outline btn-sm" href="tel:10615">&#128222; 10615</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Appointments</h3>
-              <p>info@spinesurgeonbangladesh.com</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01711659709">&#128222; 01711659709</a><a class="btn btn-outline btn-sm" href="tel:10615">&#128222; 10615</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. Kamrul Ahsan&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. Kamrul Ahsan" data-wa="https://wa.me/8801711659709?text=Assalamu Alaikum, I would like to book an appointment." data-phone="01711659709">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Ibn Sina Cancer Diagnostic Center">Ibn Sina Cancer Diagnostic Center</option><option value="Call for a serial">Call for a serial</option><option value="Choose a chamber and day">Choose a chamber and day</option><option value="Two chambers in central Dhaka">Two chambers in central Dhaka</option><option value="Two chambers in central Dhaka">Two chambers in central Dhaka</option><option value="Appointments">Appointments</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Ibn Sina Cancer Diagnostic Center">Ibn Sina Cancer Diagnostic Center</option><option value="Call for a serial">Call for a serial</option><option value="Choose a chamber and day">Choose a chamber and day</option><option value="Two chambers in central Dhaka">Two chambers in central Dhaka</option><option value="Two chambers in central Dhaka">Two chambers in central Dhaka</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:01711659709">&#128222; 01711659709</a><a class="phone-chip" href="tel:10615">&#128222; 10615</a><a class="phone-chip" href="tel:09610010615">&#128222; 09610010615</a><a class="phone-chip" href="tel:01755755777">&#128222; 01755755777</a><a class="phone-chip" href="tel:09677667766">&#128222; 09677667766</a><a class="phone-chip" href="mailto:info@spinesurgeonbangladesh.com">&#9993; info@spinesurgeonbangladesh.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Prof. Dr. Md. Kamrul Ahsan</h3><p>The science of the spine. The art of restoring movement.</p><p>Dhaka University D-Ortho</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">A surgeon’s life, told on film</h3><p>A documentary film on the work of Prof. Dr. Md. Kamrul Ahsan, Professor of Spine Surgery at BMU (PG Hospital), Dhaka.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">From the neck to the lower back</h3><p>Each condition is indexed by the part of the spine it affects. Choose one to read how it is assessed and treated in Dhaka.</p><p>Neck Pain &amp; Stiffness</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Choosing a spine surgeon in Dhaka, Bangladesh</h3><p>Many patients in Bangladesh begin by searching for the best spine surgeon in Dhaka. The questions worth asking are about training, experience with your condition, and whether the surgeon will consider non-surgical care first.</p><p>Prof. Dr. Md. Kamrul Ahsan is Professor of Spine Surgery in the Department of Orthopaedic Surgery at BMU (PG Hospital), Dhaka. He holds MBBS, D-Ortho, MS (Ortho), FRCS (Glasgow), FACS and FICS, with fellowship training in orthopaedic surgery in Japan and spine surgery in the USA and UK. He has been on the spinal surgery faculty since 2003 and has published widely on disc herniation, spondylolisthesis, spinal tumours, trauma and cervical myelopathy.</p><p>He sees patients with neck pain, back pain, slipped disc, sciatica, cervical and lumbar spondylosis and nerve compression at two chambers in Dhaka: Dhanmondi and Green Road. Many spine problems are treated without an operation; when surgery is worth considering, the reasons and alternatives are explained first.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. Kamrul Ahsan</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Spine Surgery (স্পাইন সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 01711659709 / 10615</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. Kamrul Ahsan</h3>
+          <div style="font-size:14px;color:#94a3b8;">Spine Surgery (স্পাইন সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 01711659709 / 10615</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://spinesurgeonbangladesh.com" target="_blank" rel="noopener">Original Site (spinesurgeonbangladesh.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://spinesurgeonbangladesh.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (spinesurgeonbangladesh.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. Kamrul Ahsan. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:01711659709">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801711659709?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

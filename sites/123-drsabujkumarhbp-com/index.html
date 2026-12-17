@@ -7,368 +7,171 @@
   <meta name="description" content="Fellowship-trained hepatobiliary, pancreatic &amp; liver transplant surgeon at Bangladesh Medical University, Dhaka. Care for liver, gallbladder &amp; pancreas.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #047857;
-      --accent-dark: #065f46;
-      --accent-soft: #ecfdf5;
-      --accent-rgb: 4, 120, 87;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(16, 20, 24);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgba(16, 20, 24, 0.45);
+      --site-accent-fg: #ffffff;
+      --site-radius: 50px;
+      --site-card-radius: 16px;
+      --site-font-body: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #123 &bull; Source: drsabujkumarhbp.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#123 &bull; Original Design Preserved &amp; Upgraded from drsabujkumarhbp.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drsabujkumarhbp.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drsabujkumarhbp.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.K</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Sabuj Kumar</div>
-          <div class="brand-spec">Hepatobiliary &amp; Pancreatic Surgery &bull; লিভার ও প্যানক্রিয়াস সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.K</div>
+        <div>
+          <div class="zv-brand-name">Dr. Sabuj Kumar</div>
+          <div class="zv-brand-spec">Hepatobiliary &amp; Pancreatic Surgery &bull; লিভার ও প্যানক্রিয়াস সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">About</a><a href="#sec-4">Conditions</a><a href="#sec-2">Services</a><a href="#chambers">Gallery</a><a href="#chambers">Blog</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801711432726">Call +8801711432726</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801711432726">+8801711432726</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">লিভার ও প্যানক্রিয়াস সার্জারি &bull; Hepatobiliary &amp; Pancreatic Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Sabuj Kumar</p>
-          <h1 class="hero-title">Dr. Sabuj Kumar Patra</h1>
-          <p class="hero-designation">Hepatobiliary &amp; Liver Surgeon in Dhaka | Dr. Sabuj Kumar</p>
-          <div class="degree-tags"><span class="degree-tag">care from a fellowship-trained specialist at Bangladesh Medical University.</span><span class="degree-tag">Published Researcher (PubMed-Indexed) · FCPS, FMAS, WALS Fellow · MS Hepatobiliary Surgery (BMU) · 15+</span><span class="degree-tag">Early specialist evaluation changes outcomes. Do not ignore these warnings.</span><span class="degree-tag">FCPS, FMAS (India), WALS Fellow, MS (Hepatobiliary) Fellow</span></div>
-          <p class="hero-sub">Fellowship-trained hepatobiliary, pancreatic &amp; liver transplant surgeon at Bangladesh Medical University, Dhaka. Care for liver, gallbladder &amp; pancreas.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801711432726">&#128222; Call Serial: +8801711432726</a><a class="btn btn-whatsapp" href="https://wa.me/8801711432726" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Hepatobiliary &amp; Pancreatic Surgery (লিভার ও প্যানক্রিয়াস সার্জারি)</span><span><strong>Primary Chamber:</strong> AB Siddik Diagnostic Centre &amp; Hospital</span><span><strong>Email:</strong> sabuj33patra@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/123-drsabujkumarhbp-com/portrait.jpg" alt="Dr. Sabuj Kumar" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.K</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Sabuj Kumar</div>
-              <div class="portrait-caption-sub">Hepatobiliary &amp; Pancreatic Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero is-dark" style="--sec-bg:rgb(16, 20, 24);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-eyebrow">লিভার ও প্যানক্রিয়াস সার্জারি • Hepatobiliary &amp; Pancreatic Surgery</div><h1 class="zv-h1">Dr. Sabuj Kumar</h1><div class="zv-degrees"><span class="zv-degree-pill">care from a fellowship-trained specialist at Bangladesh Medical University.</span><span class="zv-degree-pill">Published Researcher (PubMed-Indexed) · FCPS, FMAS, WALS Fellow · MS Hepatobiliary Surgery (BMU) · 15+</span><span class="zv-degree-pill">Early specialist evaluation changes outcomes. Do not ignore these warnings.</span><span class="zv-degree-pill">FCPS, FMAS (India), WALS Fellow, MS (Hepatobiliary) Fellow</span></div><div class="zv-prose"><p>Precision In Every Cut.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801711432726">&#128222; +8801711432726</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801711432726" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div><div class="zv-multi-imgs"><img src="../../assets/doctors/123-drsabujkumarhbp-com/portrait.jpg" alt="Dr. Sabuj Kumar" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(16, 20, 24);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">MEET THE SPECIALIST</div><h2 class="zv-h2">Dr. Sabuj Kumar Patra</h2><div class="zv-prose"><p>Hepatobiliary, Pancreatic &amp; Liver Transplant Surgeon</p><p>Diagnoses, reviews scans, and performs surgery himself — one surgeon, start to finish. Get specialized care from a fellowship-trained specialist at Bangladesh Medical University.</p><p>Published Researcher (PubMed-Indexed) · FCPS, FMAS, WALS Fellow · MS Hepatobiliary Surgery (BMU) · 15+ Years in Surgery</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="https://wa.me/8801711432726">WhatsApp</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/123-drsabujkumarhbp-com/m_3baf23abdc.webp" alt="Dr. Sabuj Kumar Patra" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Sabuj Kumar</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Hepatobiliary, Pancreatic &amp; Liver Transplant Surgeon</p><p>Diagnoses, reviews scans, and performs surgery himself — one surgeon, start to finish. Get specialized care from a fellowship-trained specialist at Bangladesh Medical University.</p><p>Published Researcher (PubMed-Indexed) · FCPS, FMAS, WALS Fellow · MS Hepatobiliary Surgery (BMU) · 15+ Years in Surgery</p><p>Early specialist evaluation changes outcomes. Do not ignore these warnings.</p><p>Could signal a blocked bile duct, gallstones, or a liver problem that needs urgent evaluation.</p><p>Especially after eating fatty food — a classic sign of gallstones or gallbladder disease.</p><p>Click any condition to view symptoms, diagnostics, and advanced surgical treatment options.</p><p>Laparoscopic removal (cholecystectomy) and bile duct clearances.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/123-drsabujkumarhbp-com/gallery_1.jpg" alt="Dr. Sabuj Kumar clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/123-drsabujkumarhbp-com/gallery_2.jpg" alt="Dr. Sabuj Kumar clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/123-drsabujkumarhbp-com/gallery_3.webp" alt="Dr. Sabuj Kumar clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Surgery of the liver, pancreas, and bile duct sounds frightening — and that fear is normal. Dr. Patra&#x27;s approach is to explain every diagnosis clearly, walk patients through all available options (including minimally invasive/laparoscopic techniques where possible), and make sure no patient makes a decision without understanding it fully.</span></li><li><span class="edu-bullet"></span><span>&quot;My goal isn&#x27;t just to operate — it&#x27;s to make sure every patient understands exactly what&#x27;s happening in their body, and why we&#x27;re choosing the treatment we&#x27;re choosing.&quot;</span></li><li><span class="edu-bullet"></span><span>— Dr. Sabuj Kumar Patra</span></li><li><span class="edu-bullet"></span><span>Dr. Patra&#x27;s career reflects a steady rise through some of Bangladesh&#x27;s most demanding public hospital postings — a path that builds the kind of hands-on surgical judgment that cannot be taught in a classroom:</span></li><li><span class="edu-bullet"></span><span>Bangladesh Medical University (BMU), Dhaka</span></li><li><span class="edu-bullet"></span><span>Full-time subspecialty residency training in Hepatobiliary surgery. Actively participates in complex tumor resections and the liver transplant harvest/donor teams.</span></li><li><span class="edu-bullet"></span><span>Bhola General Hospital (250-bed Secondary Hospital)</span></li><li><span class="edu-bullet"></span><span>Led general and emergency surgical services in a high-volume regional trauma center, performing hundreds of independent abdominal operations.</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(231, 247, 247);--sec-fg:rgb(16, 20, 24);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Here&#x27;s Why Each of Those Signs Matters</h2><div class="zv-prose"><p>Early specialist evaluation changes outcomes. Do not ignore these warnings.</p><p>Early diagnosis is the single biggest factor in successful treatment. A 10-minute call today could change your outcome.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801711432726">Call Now for Guidance</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>Yellowing of Skin or Eyes (Jaundice)</h3><p>Could signal a blocked bile duct, gallstones, or a liver problem that needs urgent evaluation.</p></article></div>
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(16, 20, 24);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Years Surgical Experience</div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(231, 247, 247);--sec-fg:rgb(16, 20, 24);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Click to View Details →</div><h2 class="zv-h2">Conditions We Treat</h2><div class="zv-prose"><p>Click any condition to view symptoms, diagnostics, and advanced surgical treatment options.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Explore All Surgical Procedures →</a><a class="zv-btn zv-btn-outline" href="#chambers">Not Sure? Describe Your Symptoms →</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Gallstones &amp; Gallbladder Disease</h3><p>Laparoscopic removal (cholecystectomy) and bile duct clearances.</p></article><article class="zv-card"><h3>Jaundice &amp; Bile Duct Obstruction</h3><p>Diagnosis, relief of biliary obstructions, and excision of choledochal cysts.</p></article><article class="zv-card"><h3>Liver Cysts, Tumors &amp; Masses</h3><p>Removal of simple or hydatid liver cysts, liver resections, and segmentectomies.</p></article><article class="zv-card"><h3>Pancreatic Cysts, Tumors &amp; Pancreatitis</h3><p>Advanced surgical drainage, pancreatico-jejunostomies, and Whipple&#x27;s procedures.</p></article><article class="zv-card"><h3>Liver Cancer (HCC)</h3><p>Evidence-based surgical planning and tumor resections.</p></article><article class="zv-card"><h3>Post-Surgical Complications</h3><p>Management of complex complications and expert second opinions.</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(16, 20, 24);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">Dr. Sabuj Kumar Patra</div><h2 class="zv-h2">A Surgeon Trusted for the Most Complex Cases</h2><div class="zv-prose"><p>Combining academic research with extensive hands-on surgical practice across Bangladesh&#x27;s premier medical institutes.</p><p>From District General Hospitals to National Tertiary University Hospital</p><p>Has independently performed hundreds of elective and emergency abdominal operations, building surgical judgment across every tier of the health system.</p><p>Bangladesh Medical University (BMU), Dhaka</p><p>Currently completing an MS in Hepatobiliary Surgery, training directly under senior liver transplant surgeons on living-donor transplant cases and donor hepatectomies.</p><p>FCPS, FMAS (India), WALS Fellow</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">See His Full Qualifications &amp; Experience →</a></div>
+            </div>
+            
+            </div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(16, 20, 24);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Getting an Expert Opinion Is Simple</h2><div class="zv-prose"><p>We minimize administrative delays so you can focus on recovery.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Book an Appointment</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>Call or Message</h3><p>Reach out via phone or WhatsApp with your symptoms or scan reports. Takes less than two minutes.</p></article></div>
+            </div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(231, 247, 247);--sec-fg:rgb(16, 20, 24);"><div class="zv-wrap">
+            <h2 class="zv-h2">You&#x27;re in Experienced, Careful Hands</h2><div class="zv-prose"><p>Surgery of the liver, pancreas, and bile duct sounds frightening — and that fear is normal. Dr. Patra&#x27;s approach is to explain every diagnosis clearly, walk patients through all available options (including minimally invasive/laparoscopic techniques where possible), and make sure no patient makes a decision without understanding it fully.</p></div><div class="zv-grid-3"><article class="zv-card"><p>&quot;My goal isn&#x27;t just to operate — it&#x27;s to make sure every patient understands exactly what&#x27;s happening in their body, and why we&#x27;re choosing the treatment we&#x27;re choosing.&quot;</p></article></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(231, 247, 247);--sec-fg:rgb(16, 20, 24);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">Dhaka, Barishal, and Bhola</div><h2 class="zv-h2">Chamber Locations &amp; Consultation Hours</h2><div class="zv-prose"><p>Dr. Sabuj Kumar Patra conducts private chamber consultations across Dhaka, Barishal, and Bhola.</p><p>Bashundhara R/A, Dhaka</p><p>Gournodi, Barishal</p></div>
+            </div>
+            
+            </div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(231, 247, 247);--sec-fg:rgb(16, 20, 24);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Don&#x27;t Let a Liver, Gallbladder, or Pancreatic Issue Go Unchecked</h2><div class="zv-prose"><p>Conditions in this part of the body can escalate quickly, but they are also highly treatable when caught early and handled by the right specialist. Whether you have symptoms, a worrying scan result, or just want a second opinion — reach out today.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801711432726">Call: +880 1711-432726</a><a class="zv-btn zv-btn-primary" href="https://wa.me/8801711432726">WhatsApp Messages</a></div>
+            </div>
+            
+            </div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Sabuj Kumar.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Gallstones &amp; Gallbladder Disease</h3>
-              <p>Laparoscopic removal (cholecystectomy) and bile duct clearances.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Jaundice &amp; Bile Duct Obstruction</h3>
-              <p>Diagnosis, relief of biliary obstructions, and excision of choledochal cysts.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Liver Cysts, Tumors &amp; Masses</h3>
-              <p>Removal of simple or hydatid liver cysts, liver resections, and segmentectomies.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Pancreatic Cysts, Tumors &amp; Pancreatitis</h3>
-              <p>Advanced surgical drainage, pancreatico-jejunostomies, and Whipple&#x27;s procedures.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Liver Cancer (HCC)</h3>
-              <p>Evidence-based surgical planning and tumor resections.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Post-Surgical Complications</h3>
-              <p>Management of complex complications and expert second opinions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>A Career Built on Volume and Variety</h3>
-              <p>From District General Hospitals to National Tertiary University Hospital Has independently performed hundreds of elective and emergency abdominal operations, building surgical judgment across every tier of the health system.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Liver Transplant Specialist Training</h3>
-              <p>Bangladesh Medical University (BMU), Dhaka Currently completing an MS in Hepatobiliary Surgery, training directly under senior liver transplant surgeons on living-donor transplant cases and donor hepatectomies.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Specialist Surgical Qualifications</h3>
-              <p>FCPS, FMAS (India), WALS Fellow Earned the Fellow of the College of Physicians &amp; Surgeons (FCPS), Fellowship in Minimal Access Surgery (India), and Fellow of the World Association of Laparoscopic Surgeons.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Published &amp; Peer-Reviewed Researcher</h3>
-              <p>Cureus Journal of Medical Science (PubMed-Indexed) Co-author of a peer-reviewed study on early detection markers for pancreatic cancer, helping distinguish cancer from chronic pancreatitis, alongside multiple case reports.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Call or Message</h3>
-              <p>Reach out via phone or WhatsApp with your symptoms or scan reports. Takes less than two minutes.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Bring Your Reports</h3>
-              <p>Bring along your ultrasound, CT, MRI, or blood tests to your appointment to expedite clinical decisions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Get a Clear Plan</h3>
-              <p>Dr. Patra will explain your diagnosis in clear, everyday language and layout your surgical options.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Apon Health Care</h3>
-              <p>Bashundhara R/A, Dhaka</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Dr. Sabuj Kumar Patra</h3>
-              <p>BMDC Registered Specialist (General Surgery)</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Quick Links</h3>
-              <p>About the Doctor Services &amp; Procedures Conditions &amp; Symptoms Privacy Notice</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(16, 20, 24);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>AB Siddik Diagnostic Centre &amp; Hospital</h3><p>Gournodi, Barishal</p></div><div class="zv-chamber-box"><h3>Chamber Locations</h3><p>Dhaka Chamber: Apon Health Care, Bashundhara R/A, Dhaka Saturday, Sunday, Monday &amp; Wednesday Barishal Chamber: AB Siddik Diagnostic Centre &amp; Hospital, Gournodi, Barishal Tuesday Bhola Chamber: Multiple Hospitals, Bhola Thursday &amp; Friday Hospital Posting: BMU, Shahbag, Dhaka Call Directly: +880 1711-432726 | +880 1759-268679</p></div><div class="zv-chamber-box"><h3>South Eastern European Journal of Public Health (2025)</h3><p>&quot;Solid Pseudopapillary Tumor of the Head of the Pancreas in a Pregnant Woman&quot; Case report highlighting complex diagnostic challenges and multidisciplinary surgical solutions in rare pregnancy complications (DOI: 10.70135/seejph.vi.4675).</p></div><div class="zv-chamber-box"><h3>Direct Phone Consultation</h3><p>Speak directly with our team coordinator to ask questions or confirm chamber appointments.</p></div><div class="zv-chamber-box"><h3>Dhaka Chamber Map (Bashundhara R/A, Dhaka)</h3><p>Apon Health Care, Bashundhara R/A, Dhaka</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801711432726">&#128222; +8801711432726</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801759268679">&#128222; +8801759268679</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>AB Siddik Diagnostic Centre &amp; Hospital</h3>
-              <p>Gournodi, Barishal</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711432726">&#128222; +8801711432726</a><a class="btn btn-outline btn-sm" href="tel:+8801759268679">&#128222; +8801759268679</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber Locations</h3>
-              <p>Dhaka Chamber: Apon Health Care, Bashundhara R/A, Dhaka Saturday, Sunday, Monday &amp; Wednesday Barishal Chamber: AB Siddik Diagnostic Centre &amp; Hospital, Gournodi, Barishal Tuesday Bhola Chamber: Multiple Hospitals, Bhola Thursday &amp; Friday Hospital Posting: BMU, Shahbag, Dhaka Call Directly: +880 1711-432726 | +880 1759-268679</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711432726">&#128222; +8801711432726</a><a class="btn btn-outline btn-sm" href="tel:+8801759268679">&#128222; +8801759268679</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>South Eastern European Journal of Public Health (2025)</h3>
-              <p>&quot;Solid Pseudopapillary Tumor of the Head of the Pancreas in a Pregnant Woman&quot; Case report highlighting complex diagnostic challenges and multidisciplinary surgical solutions in rare pregnancy complications (DOI: 10.70135/seejph.vi.4675).</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711432726">&#128222; +8801711432726</a><a class="btn btn-outline btn-sm" href="tel:+8801759268679">&#128222; +8801759268679</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Direct Phone Consultation</h3>
-              <p>Speak directly with our team coordinator to ask questions or confirm chamber appointments.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711432726">&#128222; +8801711432726</a><a class="btn btn-outline btn-sm" href="tel:+8801759268679">&#128222; +8801759268679</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Dhaka Chamber Map (Bashundhara R/A, Dhaka)</h3>
-              <p>Apon Health Care, Bashundhara R/A, Dhaka</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711432726">&#128222; +8801711432726</a><a class="btn btn-outline btn-sm" href="tel:+8801759268679">&#128222; +8801759268679</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Direct Contacts</h3>
-              <p>Call Directly +880 1711-432726 +880 1759-268679 Available Sunday to Thursday during clinic consultation hours. WhatsApp Messages +880 1711-432726 Send symptoms or scans directly. A team coordinator will respond promptly. Chamber Addresses Dhaka: Apon Health Care, Bashundhara R/A, Dhaka Saturday, Sunday, Monday &amp; Wednesday Barishal: AB Siddik Diagnostic Centre &amp; Hospital, Gournodi, Barishal Tuesday Bhola: Multiple Hospitals, Bhola Thursday &amp; Friday Hospital Posting: BMU, Shahbag, Dhaka ✉️ Email Address sabuj33patra@gmail.com</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711432726">&#128222; +8801711432726</a><a class="btn btn-outline btn-sm" href="tel:+8801759268679">&#128222; +8801759268679</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Sabuj Kumar&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Sabuj Kumar" data-wa="https://wa.me/8801711432726" data-phone="+8801711432726">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="AB Siddik Diagnostic Centre &amp; Hospital">AB Siddik Diagnostic Centre &amp; Hospital</option><option value="Chamber Locations">Chamber Locations</option><option value="South Eastern European Journal of Public Health (2025)">South Eastern European Journal of Public Health (2025)</option><option value="Direct Phone Consultation">Direct Phone Consultation</option><option value="Dhaka Chamber Map (Bashundhara R/A, Dhaka)">Dhaka Chamber Map (Bashundhara R/A, Dhaka)</option><option value="Direct Contacts">Direct Contacts</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="AB Siddik Diagnostic Centre &amp; Hospital">AB Siddik Diagnostic Centre &amp; Hospital</option><option value="Chamber Locations">Chamber Locations</option><option value="South Eastern European Journal of Public Health (2025)">South Eastern European Journal of Public Health (2025)</option><option value="Direct Phone Consultation">Direct Phone Consultation</option><option value="Dhaka Chamber Map (Bashundhara R/A, Dhaka)">Dhaka Chamber Map (Bashundhara R/A, Dhaka)</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801711432726">&#128222; +8801711432726</a><a class="phone-chip" href="tel:+8801759268679">&#128222; +8801759268679</a><a class="phone-chip" href="mailto:sabuj33patra@gmail.com">&#9993; sabuj33patra@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-        <section class="section" id="reviews">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Patient Feedback</span>
-              <h2 class="section-title">What Patients Say</h2>
-            </div>
-            <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;&quot;Outcome of Laparoscopic Cholecystectomy in Acute Cholecystitis: A Prospective Study&quot; Co-authored study validating early minimal access cholecystectomies, improving global clinical outcomes. Links out to NIH PMC archives.&rdquo;</p>
-          <div class="testimonial-author">&mdash; Cureus Journal of Medical Science (PubMed-Indexed, 2023/2026)</div>
-        </article></div>
-          </div>
-        </section>
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Have Another Question?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">No jargon, no rush. Reach out directly and let Dr. Patra&#x27;s clinical team help you.</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Sabuj Kumar Patra</h3><p>Hepatobiliary, Pancreatic &amp; Liver Transplant Surgeon</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Sabuj Kumar Patra</h3><p>Hepatobiliary, Pancreatic &amp; Liver Transplant Surgeon</p><p>Diagnoses, reviews scans, and performs surgery himself — one surgeon, start to finish. Get specialized care from a fellowship-trained specialist at Bangladesh Medical University.</p><p>Published Researcher (PubMed-Indexed) · FCPS, FMAS, WALS Fellow · MS Hepatobiliary Surgery (BMU) · 15+ Years in Surgery</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Here&#x27;s Why Each of Those Signs Matters</h3><p>Early specialist evaluation changes outcomes. Do not ignore these warnings.</p><p>Yellowing of Skin or Eyes (Jaundice)</p><p>Could signal a blocked bile duct, gallstones, or a liver problem that needs urgent evaluation.</p><p>Sudden, Severe Upper Abdominal Pain</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">A Surgeon Trusted for the Most Complex Cases</h3><p>Combining academic research with extensive hands-on surgical practice across Bangladesh&#x27;s premier medical institutes.</p><p>A Career Built on Volume and Variety</p><p>From District General Hospitals to National Tertiary University Hospital</p><p>Has independently performed hundreds of elective and emergency abdominal operations, building surgical judgment across every tier of the health system.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Sabuj Kumar</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Hepatobiliary &amp; Pancreatic Surgery (লিভার ও প্যানক্রিয়াস সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801711432726 / +8801759268679</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Sabuj Kumar</h3>
+          <div style="font-size:14px;color:#94a3b8;">Hepatobiliary &amp; Pancreatic Surgery (লিভার ও প্যানক্রিয়াস সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801711432726 / +8801759268679</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://drsabujkumarhbp.com" target="_blank" rel="noopener">Original Site (drsabujkumarhbp.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drsabujkumarhbp.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drsabujkumarhbp.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Sabuj Kumar. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801711432726">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801711432726" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

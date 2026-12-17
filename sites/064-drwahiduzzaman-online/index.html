@@ -7,317 +7,149 @@
   <meta name="description" content="Dr. Md. Wahiduzzaman, MBBS, MS (Urology), Associate Professor of Urology and Consultant Urologist in Dhaka. Bangladesh Medical University (PG Hospital), Shahbag, Dhaka.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0f766e;
-      --accent-dark: #115e59;
-      --accent-soft: #f0fdfa;
-      --accent-rgb: 15, 118, 110;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(36, 55, 73);
+      --site-hdr-bg: rgba(255, 255, 255, 0.97);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(255, 204, 0);
+      --site-accent-fg: #0b1324;
+      --site-radius: 7px;
+      --site-card-radius: 16px;
+      --site-font-body: "Plus Jakarta Sans", "Noto Sans Bengali", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Noto Sans Bengali", sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #064 &bull; Source: drwahiduzzaman.online</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#064 &bull; Original Design Preserved &amp; Upgraded from drwahiduzzaman.online</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drwahiduzzaman.online" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drwahiduzzaman.online" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.W</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Md. Wahiduzzaman</div>
-          <div class="brand-spec">Urology &amp; Andrology &bull; ইউরোলজি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.W</div>
+        <div>
+          <div class="zv-brand-name">Dr. Md. Wahiduzzaman</div>
+          <div class="zv-brand-spec">Urology &amp; Andrology &bull; ইউরোলজি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">Doctor Profile</a><a href="#sec-2">Urology Services</a><a href="#chambers">Health Guide</a><a href="#chambers">Diagnostics</a><a href="#sec-4">Health Videos</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801756173765">Call +8801756173765</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801756173765">+8801756173765</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">ইউরোলজি &bull; Urology &amp; Andrology</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Md. Wahiduzzaman</p>
-          <h1 class="hero-title">Dr. Md. Wahiduzzaman</h1>
-          <p class="hero-designation">Dr. Md. Wahiduzzaman | Associate Professor &amp; Urologist in Dhaka | MBBS, MS</p>
-          <div class="degree-tags"><span class="degree-tag">Dr. Md. Wahiduzzaman | Associate Professor &amp; Urologist in Dhaka | MBBS, MS</span><span class="degree-tag">Dr. Md. Wahiduzzaman</span><span class="degree-tag">MBBS, MS (Urology)</span><span class="degree-tag">MBBS</span></div>
-          <p class="hero-sub">Dr. Md. Wahiduzzaman, MBBS, MS (Urology), Associate Professor of Urology and Consultant Urologist in Dhaka. Bangladesh Medical University (PG Hospital), Shahbag, Dhaka.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801756173765">&#128222; Call Serial: +8801756173765</a><a class="btn btn-whatsapp" href="https://wa.me/8801756173765?text=Hello%20Dr.%20Wahiduzzaman%20website%20appointment%20desk" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Urology &amp; Andrology (ইউরোলজি)</span><span><strong>Primary Chamber:</strong> Appointments</span><span><strong>Email:</strong> alrajhihospitalpvtltd@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/064-drwahiduzzaman-online/portrait.webp" alt="Dr. Md. Wahiduzzaman" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.W</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Md. Wahiduzzaman</div>
-              <div class="portrait-caption-sub">Urology &amp; Andrology</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(36, 55, 73);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Central Hospital Ltd. • Al-Rajhi Hospital Ltd • Dhaka</div><h1 class="zv-h1">Dr. Md. Wahiduzzaman</h1><div class="zv-degrees"><span class="zv-degree-pill">Dr. Md. Wahiduzzaman | Associate Professor &amp; Urologist in Dhaka | MBBS, MS</span><span class="zv-degree-pill">Dr. Md. Wahiduzzaman</span><span class="zv-degree-pill">MBBS, MS (Urology)</span><span class="zv-degree-pill">MBBS</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801756173765">&#128222; +8801756173765</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801756173765?text=Hello%20Dr.%20Wahiduzzaman%20website%20appointment%20desk" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div><div class="zv-grid-3"><article class="zv-card"><p>Consultant Urologist &amp; Urological Surgeon</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/064-drwahiduzzaman-online/portrait.webp" alt="Dr. Md. Wahiduzzaman" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(36, 55, 73);"><div class="zv-wrap">
+            <div class="zv-grid-3"><article class="zv-card"><p>MBBS Medical Qualification MS Urology 5:30–7:30 Visiting Time 10627 or 09666710627 Hospital Contact</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(36, 55, 73);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">DOCTOR PROFILE</div><h2 class="zv-h2">Expert Consultation for Your Urology Problems</h2><div class="zv-prose"><p>A simple and clear profile based on the information provided by the doctor.</p></div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Md. Wahiduzzaman</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>ডাক্তারের সরবরাহ করা তথ্য অনুযায়ী সহজ ও পরিষ্কার পরিচিতি।</p><p>সরবরাহ করা বিশেষায়নের ভিত্তিতে প্রধান সেবাগুলো সহজভাবে সাজানো হয়েছে।</p><p>কিডনি ও মূত্রতন্ত্রের বিভিন্ন সমস্যার বিষয়ে প্রয়োজনীয় ইউরোলজি পরামর্শ ও মূল্যায়ন।</p><p>মূত্রনালী ও মূত্রথলির বিভিন্ন সমস্যার কারণ ও প্রয়োজনীয় পরামর্শ সম্পর্কে চিকিৎসা মূল্যায়ন।</p><p>Urology-related রোগ ও সমস্যার মূল্যায়নে ব্যবহৃত সাধারণ পরীক্ষা ও রিপোর্টের তালিকা।</p><p>সংক্রমণ, প্রদাহ ও রক্তের সাধারণ অবস্থা মূল্যায়ন।</p><p>প্রস্রাবে infection, blood, protein ইত্যাদি শনাক্তে সহায়ক।</p><p>শুধু প্রয়োজনীয় তথ্য দিন। অপ্রয়োজনীয় সংবেদনশীল চিকিৎসা তথ্য এখানে চাওয়া হচ্ছে না।</p></div>
-            
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Dr. Md. Wahiduzzaman | Associate Professor &amp; Urologist in Dhaka | MBBS, MS</span></li><li><span class="edu-bullet"></span><span>Dr. Md. Wahiduzzaman</span></li><li><span class="edu-bullet"></span><span>MBBS, MS (Urology)</span></li><li><span class="edu-bullet"></span><span>MBBS</span></li><li><span class="edu-bullet"></span><span>MBBS, MS (Urology) • Associate Professor</span></li><li><span class="edu-bullet"></span><span>Dr. Md. Wahiduzzaman • Consultant Urologist</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            <div class="zv-grid-3"><article class="zv-card"><p>Department of Urology</p></article></div>
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(239, 250, 248);--sec-fg:rgb(36, 55, 73);"><div class="zv-wrap">
+            <h2 class="zv-h2">Conditions You Can Consult About</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Book Appointment</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Kidney Problems</h3><p>Key services are organized simply based on the specialties provided.</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(245, 242, 255);--sec-fg:rgb(36, 55, 73);"><div class="zv-wrap">
+            <h2 class="zv-h2">Health Videos</h2><div class="zv-prose"><p>Latest videos from our YouTube channel.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">See More Videos</a></div><div class="zv-grid-3"><article class="zv-card"><p>পায়ের তলায় চুলকানি কেন হয়? 😮 ৪টি কারণ ও দূর করার উপায় | Foot Itching Causes &amp;amp; Treatment</p></article><article class="zv-card"><p>গর্ভাবস্থায় প্রস্রাবে ইনফেকশন? ⚠️ এই লক্ষণগুলো অবহেলা করবেন না! | UTI During Pregnancy</p></article><article class="zv-card"><p>এই ৩টি অভ্যাসই প্রস্রাবের ইনফেকশন থেকে বাঁচতে সাহায্য করবে! | UTI Prevention Tips</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 248, 236);--sec-fg:rgb(36, 55, 73);"><div class="zv-wrap">
+            <h2 class="zv-h2">Diagnostic Information</h2><div class="zv-prose"><p>Common tests and reports used to evaluate urology-related diseases and problems.</p><p>Used when needed for detailed imaging of the urinary tract.</p><p>Used to directly visualize the bladder and urethra.</p><p>Helps evaluate male fertility-related problems.</p><p>Testosterone, LH, FSH and Prolactin tests when clinically needed.</p></div><div class="zv-grid-3"><article class="zv-card"><h3>CBC (Complete Blood Count)</h3><p>Helps assess infection, inflammation and general blood status.</p></article><article class="zv-card"><h3>Urine R/E (Routine Examination)</h3><p>Helps detect infection, blood, protein and other abnormalities in urine.</p></article><article class="zv-card"><h3>Urine C/S (Culture &amp; Sensitivity)</h3><p>Helps identify UTI-causing organisms and guide antibiotic selection.</p></article><article class="zv-card"><h3>Urine Microscopy</h3><p>Evaluates urine abnormalities and microscopic findings.</p></article><article class="zv-card"><h3>Serum Creatinine &amp; eGFR</h3><p>Used to assess kidney function.</p></article><article class="zv-card"><h3>Blood Urea / BUN</h3><p>Helps assess kidney function.</p></article><article class="zv-card"><h3>Serum PSA</h3><p>May be used when evaluating prostate-related problems in men.</p></article><article class="zv-card"><h3>Blood Sugar (FBS/RBS/HbA1c)</h3><p>Used when needed to assess diabetes and urinary symptoms.</p></article><article class="zv-card"><h3>USG of KUB</h3><p>Imaging test to evaluate the kidneys, ureters and bladder.</p></article><article class="zv-card"><h3>Uroflowmetry</h3><p>Helps assess urine flow and possible urinary obstruction.</p></article><article class="zv-card"><h3>Post-Void Residual (PVR)</h3><p>Measures how much urine remains in the bladder after urination.</p></article><article class="zv-card"><h3>CT KUB / CT Urogram</h3><p>Used for detailed imaging of kidney/ureter stones and the urinary tract.</p></article></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(36, 55, 73);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Hospital Name</div><h2 class="zv-h2">Request an Appointment Online</h2><div class="zv-prose"><p>Provide only the necessary information. No unnecessary sensitive medical information is requested here.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Send Appointment Request</a></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(237, 247, 253);--sec-fg:rgb(36, 55, 73);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">House #2, Road #5</div><h2 class="zv-h2">Contact Central Hospital Limited</h2><div class="zv-prose"><p>Chamber and hospital information in one place.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Online Appointment</a><a class="zv-btn zv-btn-outline" href="#chambers">Open in Google Maps</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>Friday Closed</h3><p>House #2, Road #5</p></article></div>
+            </div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(245, 242, 255);--sec-fg:rgb(36, 55, 73);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">14/A, 31/A Tajkunipara (Concord Center Point), Kazi Nazrul Islam Ave</div><h2 class="zv-h2">Contact Al-Rajhi Hospital Ltd.</h2><div class="zv-prose"><p>Hospital address and location in one place.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Online Appointment</a><a class="zv-btn zv-btn-outline" href="#chambers">Open in Google Maps</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>Friday Closed</h3><p>14/A, 31/A Tajkunipara (Concord Center Point), Kazi Nazrul Islam Ave</p></article></div>
+            </div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Md. Wahiduzzaman.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Dr. Md. Wahiduzzaman</h3>
-              <p>ডাক্তারের সরবরাহ করা তথ্য অনুযায়ী সহজ ও পরিষ্কার পরিচিতি।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>কিডনি সংক্রান্ত সমস্যা</h3>
-              <p>কিডনি ও মূত্রতন্ত্রের বিভিন্ন সমস্যার বিষয়ে প্রয়োজনীয় ইউরোলজি পরামর্শ ও মূল্যায়ন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>মূত্রনালী ও ব্লাডার</h3>
-              <p>মূত্রনালী ও মূত্রথলির বিভিন্ন সমস্যার কারণ ও প্রয়োজনীয় পরামর্শ সম্পর্কে চিকিৎসা মূল্যায়ন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>প্রোস্টেট</h3>
-              <p>প্রোস্টেটের বিভিন্ন সমস্যা নিয়ে রোগীর উপসর্গ অনুযায়ী ইউরোলজি পরামর্শ ও মূল্যায়ন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>অণ্ডকোষের সমস্যা</h3>
-              <p>অণ্ডকোষ ও সংশ্লিষ্ট সমস্যার বিষয়ে উপসর্গভিত্তিক পরীক্ষা-নিরীক্ষা ও বিশেষজ্ঞ পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>যৌন ও জেনিটাল স্বাস্থ্য</h3>
-              <p>যৌন ও জেনিটাল স্বাস্থ্যসংক্রান্ত সমস্যায় গোপনীয়তা বজায় রেখে প্রয়োজনীয় বিশেষজ্ঞ পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Endoscopic Procedures</h3>
-              <p>প্রয়োজন অনুযায়ী ইউরোলজিতে ব্যবহৃত Endoscopic procedure সম্পর্কে বিশেষজ্ঞ মূল্যায়ন ও পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Laparoscopic Procedures</h3>
-              <p>প্রয়োজন অনুযায়ী Laparoscopic urological procedure সম্পর্কে মূল্যায়ন ও সার্জিক্যাল পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>General Urological Surgery</h3>
-              <p>সাধারণ ইউরোলজিক্যাল সার্জারির প্রয়োজন হলে রোগীর অবস্থা অনুযায়ী মূল্যায়ন ও পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>CBC (Complete Blood Count)</h3>
-              <p>সংক্রমণ, প্রদাহ ও রক্তের সাধারণ অবস্থা মূল্যায়ন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Urine R/E (Routine Examination)</h3>
-              <p>প্রস্রাবে infection, blood, protein ইত্যাদি শনাক্তে সহায়ক।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Urine C/S (Culture &amp; Sensitivity)</h3>
-              <p>UTI-এর জীবাণু ও উপযুক্ত antibiotic নির্ধারণে সহায়ক।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Urine Microscopy</h3>
-              <p>প্রস্রাবের বিভিন্ন অস্বাভাবিকতা ও microscopic findings মূল্যায়ন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Serum Creatinine &amp; eGFR</h3>
-              <p>কিডনির কার্যক্ষমতা মূল্যায়নে ব্যবহৃত হয়।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Blood Urea / BUN</h3>
-              <p>কিডনির কার্যকারিতা মূল্যায়নে সহায়ক।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Serum PSA</h3>
-              <p>পুরুষদের prostate-related সমস্যার মূল্যায়নে ব্যবহৃত হতে পারে।</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(36, 55, 73);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Appointments</h3><p>Submitting an enquiry or clicking an appointment link does not itself guarantee an appointment. Appointment availability, confirmation, rescheduling, and cancellation are subject to the clinic or hospital&#x27;s actual procedures.</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801756173765">&#128222; +8801756173765</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:10627">&#128222; 10627</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09666710627">&#128222; 09666710627</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Appointments</h3>
-              <p>Submitting an enquiry or clicking an appointment link does not itself guarantee an appointment. Appointment availability, confirmation, rescheduling, and cancellation are subject to the clinic or hospital&#x27;s actual procedures.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801756173765">&#128222; +8801756173765</a><a class="btn btn-outline btn-sm" href="tel:10627">&#128222; 10627</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Md. Wahiduzzaman&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Md. Wahiduzzaman" data-wa="https://wa.me/8801756173765?text=Hello%20Dr.%20Wahiduzzaman%20website%20appointment%20desk" data-phone="+8801756173765">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Appointments">Appointments</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Appointments">Appointments</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801756173765">&#128222; +8801756173765</a><a class="phone-chip" href="tel:10627">&#128222; 10627</a><a class="phone-chip" href="tel:09666710627">&#128222; 09666710627</a><a class="phone-chip" href="mailto:alrajhihospitalpvtltd@gmail.com">&#9993; alrajhihospitalpvtltd@gmail.com</a><a class="phone-chip" href="mailto:appointmentchl@gmail.com">&#9993; appointmentchl@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">আপনার ইউরোলজি সমস্যার জন্য বিশেষজ্ঞ পরামর্শ</h3><p>ডাক্তারের সরবরাহ করা তথ্য অনুযায়ী সহজ ও পরিষ্কার পরিচিতি।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">যে সমস্যাগুলোর জন্য পরামর্শ নিতে পারেন</h3><p>সরবরাহ করা বিশেষায়নের ভিত্তিতে প্রধান সেবাগুলো সহজভাবে সাজানো হয়েছে।</p><p>কিডনি সংক্রান্ত সমস্যা</p><p>কিডনি ও মূত্রতন্ত্রের বিভিন্ন সমস্যার বিষয়ে প্রয়োজনীয় ইউরোলজি পরামর্শ ও মূল্যায়ন।</p><p>মূত্রনালী ও মূত্রথলির বিভিন্ন সমস্যার কারণ ও প্রয়োজনীয় পরামর্শ সম্পর্কে চিকিৎসা মূল্যায়ন।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Health Videos</h3><p>Latest videos from our YouTube channel.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">ডায়াগনস্টিক তথ্য</h3><p>Urology-related রোগ ও সমস্যার মূল্যায়নে ব্যবহৃত সাধারণ পরীক্ষা ও রিপোর্টের তালিকা।</p><p>CBC (Complete Blood Count)</p><p>সংক্রমণ, প্রদাহ ও রক্তের সাধারণ অবস্থা মূল্যায়ন।</p><p>Urine R/E (Routine Examination)</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Md. Wahiduzzaman</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Urology &amp; Andrology (ইউরোলজি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801756173765 / 10627</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Md. Wahiduzzaman</h3>
+          <div style="font-size:14px;color:#94a3b8;">Urology &amp; Andrology (ইউরোলজি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801756173765 / 10627</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://drwahiduzzaman.online" target="_blank" rel="noopener">Original Site (drwahiduzzaman.online) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drwahiduzzaman.online" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drwahiduzzaman.online) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Md. Wahiduzzaman. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801756173765">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801756173765?text=Hello%20Dr.%20Wahiduzzaman%20website%20appointment%20desk" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

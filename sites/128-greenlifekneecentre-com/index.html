@@ -7,327 +7,166 @@
   <meta name="description" content="Dr. Chowdhury Iqbal Mahmud — arthroscopic, knee &amp; sports injury surgeon in Dhaka. Green Life Knee Centre, 32 Green Road. Appointment: 01715-546912.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0047e5;
-      --accent-dark: #0033ab;
-      --accent-soft: #eef4ff;
-      --accent-rgb: 0, 71, 229;
+      --site-bg: rgb(250, 251, 248);
+      --site-fg: rgb(32, 42, 39);
+      --site-hdr-bg: rgba(250, 251, 248, 0.86);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(18, 61, 50);
+      --site-accent-fg: #ffffff;
+      --site-radius: 8px;
+      --site-card-radius: 16px;
+      --site-font-body: Inter, "Hind Siliguri", system-ui, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Manrope, "Hind Siliguri", system-ui, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #128 &bull; Source: greenlifekneecentre.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#128 &bull; Original Design Preserved &amp; Upgraded from greenlifekneecentre.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://greenlifekneecentre.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://greenlifekneecentre.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.I</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Chowdhury Iqbal</div>
-          <div class="brand-spec">Orthopaedic &amp; Trauma Surgery &bull; অর্থোপেডিক</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/128-greenlifekneecentre-com/m_324528b512.webp" alt="Dr. Chowdhury Iqbal" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.I</div>
+        <div>
+          <div class="zv-brand-name">Dr. Chowdhury Iqbal</div>
+          <div class="zv-brand-spec">Orthopaedic &amp; Trauma Surgery &bull; অর্থোপেডিক</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#chambers">EN</a><a href="#chambers">বাংলা</a><a href="#top">Home</a><a href="#sec-1">About Us</a><a href="#chambers">Our Specialists</a><a href="#chambers">Book an Appointment</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801715546912">Call +8801715546912</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801715546912">+8801715546912</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">অর্থোপেডিক &bull; Orthopaedic &amp; Trauma Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Chowdhury Iqbal</p>
-          <h1 class="hero-title">Orthopaedic &amp; Knee Care · Dhaka Move Better. Live Stronger.</h1>
-          <p class="hero-designation">Arthroscopic Knee Surgeon in Bangladesh - Dr. Chowdhury Iqbal Mahmud</p>
-          <div class="degree-tags"><span class="degree-tag">FRCS (Glasgow &amp; Edinburgh)</span><span class="degree-tag">Fellowship trained</span><span class="degree-tag">MBBS</span><span class="degree-tag">FRCS (Glasgow, UK) and FRCS (Edinburgh)</span></div>
-          <p class="hero-sub">Dr. Chowdhury Iqbal Mahmud — arthroscopic, knee &amp; sports injury surgeon in Dhaka. Green Life Knee Centre, 32 Green Road. Appointment: 01715-546912.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801715546912">&#128222; Call Serial: +8801715546912</a><a class="btn btn-whatsapp" href="https://wa.me/8801715546912?text=Assalamu%20Alaikum%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Chowdhury%20Iqbal%20Mahmud." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</span><span><strong>Primary Chamber:</strong> Central evening chamber</span><span><strong>Email:</strong> cimahmud@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/128-greenlifekneecentre-com/portrait.webp" alt="Dr. Chowdhury Iqbal" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.I</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Chowdhury Iqbal</div>
-              <div class="portrait-caption-sub">Orthopaedic &amp; Trauma Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(250, 251, 248);--sec-fg:rgb(32, 42, 39);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">ডা. চৌধুরী ইকবাল মাহমুদ</div><h1 class="zv-h1">ORTHOPAEDIC &amp; KNEE CARE · DHAKA Move Better. Live Stronger.</h1><div class="zv-degrees"><span class="zv-degree-pill">FRCS (Glasgow &amp; Edinburgh)</span><span class="zv-degree-pill">Fellowship trained</span><span class="zv-degree-pill">MBBS</span><span class="zv-degree-pill">FRCS (Glasgow, UK) and FRCS (Edinburgh)</span></div><div class="zv-prose"><p>Specialised arthroscopy, knee and sports-injury care focused on restoring movement, reducing pain and helping patients return to the life they love.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801715546912">&#128222; +8801715546912</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801715546912?text=Assalamu%20Alaikum%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Chowdhury%20Iqbal%20Mahmud." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/128-greenlifekneecentre-com/m_ac7eb6d877.webp" alt="Dr. Chowdhury Iqbal Mahmud, Associate Professor, Department of Orthopaedic Surgery, Bangladesh Medical University (BMU), PG Hospital" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Chowdhury Iqbal</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>গ্রীন লাইফ আর্থোস্কপি, নি এন্ড স্পোর্টস ইনজুরি সেন্টার</p><p>Sat, Sun, Mon, Wed · 5:30–7:30 PM 01715-546912 EN বাংলা</p><p>Specialised arthroscopy, knee and sports-injury care focused on restoring movement, reducing pain and helping patients return to the life they love.</p><p>Dr. Chowdhury Iqbal Mahmud in the operating theatre.</p><p>Green Life Arthroscopy, Knee &amp; Sports Injury Centre is the chamber of Dr. Chowdhury Iqbal Mahmud, Associate Professor of Orthopaedic Surgery at Bangladesh Medical University (formerly BSMMU, PG Hospital).</p><p>The centre focuses on knee problems, ligament and meniscus injuries, sports and accident injuries, joint replacement, and arthroscopic (keyhole) surgery of the knee, shoulder, ankle and elbow — with surgical and non-surgical options explained clearly at every consultation.</p><p>ACL and PCL reconstruction, meniscal and revision ligament surgery.</p><p>Keyhole surgery of the knee, shoulder, ankle and elbow.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/128-greenlifekneecentre-com/gallery_1.webp" alt="Dr. Chowdhury Iqbal clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/128-greenlifekneecentre-com/gallery_2.webp" alt="Dr. Chowdhury Iqbal clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/128-greenlifekneecentre-com/gallery_3.webp" alt="Dr. Chowdhury Iqbal clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>FRCS (Glasgow, UK) and FRCS (Edinburgh)</span></li><li><span class="edu-bullet"></span><span>MCh Orth — University of Dundee, UK</span></li><li><span class="edu-bullet"></span><span>FACS, FICS, FRSM (UK)</span></li><li><span class="edu-bullet"></span><span>PG Cert in Plaster Technology (UK), CCD (BIRDEM)</span></li><li><span class="edu-bullet"></span><span>Fellowship in Sports Medicine and Adult Reconstruction (Singapore)</span></li><li><span class="edu-bullet"></span><span>Fellowship training in Arthroscopy, Joint Replacement &amp; Sports Medicine — Singapore, Korea, Taiwan</span></li><li><span class="edu-bullet"></span><span>Diplomas in MSK Ultrasound and Regenerative Medicine</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 42, 39);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Orthopaedic Surgery, BMU (PG Hospital)</div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(250, 251, 248);--sec-fg:rgb(32, 42, 39);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <h2 class="zv-h2">A specialist centre for arthroscopy, knees and sports injuries on Green Road, Dhaka.</h2><div class="zv-prose"><p>Dr. Chowdhury Iqbal Mahmud in the operating theatre.</p><p>Green Life Arthroscopy, Knee &amp; Sports Injury Centre is the chamber of Dr. Chowdhury Iqbal Mahmud, Associate Professor of Orthopaedic Surgery at Bangladesh Medical University (formerly BSMMU, PG Hospital).</p><p>The centre focuses on knee problems, ligament and meniscus injuries, sports and accident injuries, joint replacement, and arthroscopic (keyhole) surgery of the knee, shoulder, ankle and elbow — with surgical and non-surgical options explained clearly at every consultation.</p></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/128-greenlifekneecentre-com/m_43c8ef3bca.webp" alt="Dr. Chowdhury Iqbal Mahmud in surgical scrubs in the operating theatre" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(250, 251, 248);--sec-fg:rgb(32, 42, 39);"><div class="zv-wrap">
+            <h2 class="zv-h2">Five areas of focused orthopaedic expertise.</h2><div class="zv-prose"><p>02 — SPECIALISATION</p><p>ACL and PCL reconstruction, meniscal and revision ligament surgery.</p><p>Keyhole surgery of the knee, shoulder, ankle and elbow.</p><p>Knee, hip and shoulder replacement surgery.</p><p>Sports trauma and accident-related bone and joint injuries.</p><p>PRP, regenerative medicine and cartilage regenerative procedures.</p></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(237, 244, 239);--sec-fg:rgb(32, 42, 39);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Saturday, Sunday, Monday &amp; Wednesday 5:30 PM – 7:30 PM</div><h2 class="zv-h2">Focused care for knees, joints and sports injuries.</h2><div class="zv-prose"><p>03 — TREATMENTS &amp; PROCEDURES</p><p>ALSO TREATED AT GREEN LIFE</p><p>Not sure which treatment you need? Speak to the centre first.</p><p>Saturday, Sunday, Monday &amp; Wednesday 5:30 PM – 7:30 PM</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Ankle Arthroscopy গোড়ালির আর্থ্রোস্কপি</a><a class="zv-btn zv-btn-outline" href="#chambers">Complex Knee Surgery জটিল হাঁটুর সার্জারি</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Knee Arthroscopy</h3><p>ARTHROSCOPIC SURGERY Knee Arthroscopy হাঁটুর আর্থ্রোস্কপি সার্জারি Keyhole surgery of the knee through small incisions, used to diagnose and treat ligament, meniscus and cartilage problems.</p></article><article class="zv-card"><p>Ankle Arthroscopy গোড়ালির আর্থ্রোস্কপি</p></article><article class="zv-card"><p>Complex Knee Surgery জটিল হাঁটুর সার্জারি</p></article><article class="zv-card"><p>Regenerative Medicine রিজেনারেটিভ মেডিসিন</p></article><article class="zv-card"><p>Visco-supplementation ভিসকোসাপ্লিমেন্টেশন</p></article><article class="zv-card"><p>Intra-articular Steroid Injection ইন্ট্রা-আর্টিকুলার স্টেরয়েড ইনজেকশন</p></article><article class="zv-card"><h3>ACL &amp; PCL Ligament Reconstruction</h3><p>এসিএল ও পিসিএল লিগামেন্ট রিকনস্ট্রাকশন</p></article><article class="zv-card"><h3>Meniscus Surgery</h3><p>মেনিস্কাস সার্জারি</p></article><article class="zv-card"><h3>Shoulder Arthroscopy</h3><p>কাঁধের আর্থ্রোস্কপি</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(250, 251, 248);--sec-fg:rgb(32, 42, 39);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Performing arthroscopic surgery since 2004</div><h2 class="zv-h2">Dr. Chowdhury Iqbal Mahmud</h2><div class="zv-prose"><p>04 — MEET OUR SPECIALIST</p><p>ডা. চৌধুরী ইকবাল মাহমুদ · আর্থোস্কপি, হাঁটু ও এক্সিডেন্ট বিশেষজ্ঞ · সহযোগী অধ্যাপক, অর্থোপেডিক সার্জারি বিভাগ, বিএমইউ (পিজি হাসপাতাল)</p><p>Associate Professor, Department of Orthopaedic Surgery, Bangladesh Medical University (BMU), PG Hospital</p><p>MEMBER &amp; FELLOW OF</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Full profile</a><a class="zv-btn zv-btn-outline" href="#chambers">Book with Dr. Mahmud</a></div><div class="zv-grid-3"><article class="zv-card"><p>Fellowship training in Arthroscopy, Joint Replacement &amp; Sports Medicine — Singapore, Korea, Taiwan</p></article></div></div></section><section id="sec-6" class="zv-sec  is-dark" style="--sec-bg:rgb(18, 61, 50);--sec-fg:rgb(220, 232, 224);"><div class="zv-wrap">
+            <h2 class="zv-h2">Expertise you can verify. Care you can understand.</h2><div class="zv-prose"><p>05 — WHY PATIENTS CHOOSE US</p><p>Consultations with an Associate Professor of Orthopaedic Surgery at Bangladesh Medical University.</p><p>Two decades of focus on arthroscopic (keyhole) surgery and complex knee injuries.</p><p>FRCS (Glasgow &amp; Edinburgh), MCh Orth (Dundee, UK) and fellowships in Singapore, Korea and Taiwan.</p><p>From PRP and joint injections to arthroscopic and joint replacement surgery.</p><p>Clear graphics, articles and videos that help patients understand their condition.</p></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(250, 251, 248);--sec-fg:rgb(32, 42, 39);"><div class="zv-wrap">
+            <h2 class="zv-h2">A clear path from first visit to recovery.</h2><div class="zv-prose"><p>06 — TREATMENT &amp; CARE APPROACH</p><p>Your symptoms, history and previous reports are reviewed — please bring X-ray, MRI and prescriptions.</p><p>Clinical examination and, where needed, imaging such as X-ray, MRI or ultrasound.</p><p>Surgical and non-surgical options are explained so you can decide with confidence.</p><p>Guidance on rehabilitation and follow-up visits to support your return to activity.</p></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(237, 244, 239);--sec-fg:rgb(32, 42, 39);"><div class="zv-wrap">
+            <h2 class="zv-h2">Visual guides, written for patients.</h2><div class="zv-prose"><p>07 — PATIENT EDUCATION</p><p>Bangla health graphics from our Facebook page — ACL injuries, arthroscopy, fractures and joint pain — organised into one searchable library.</p></div><div class="zv-grid-3"><article class="zv-card"><h3>খেলাধুলায় এসিএল ইনজুরি কীভাবে হয়?</h3><p>ACL &amp; LIGAMENT</p></article><article class="zv-card"><h3>আর্থ্রোস্কপি কী?</h3><p>ARTHROSCOPY</p></article><article class="zv-card"><h3>হাঁটু না কেটে ছোট ছিদ্রের মাধ্যমে আর্থোস্কোপি সার্জারি</h3><p>ARTHROSCOPY</p></article><article class="zv-card"><h3>লিগামেন্ট সার্জারি</h3><p>ACL &amp; LIGAMENT</p></article><article class="zv-card"><h3>খেলাধুলায় লিগামেন্ট ছিঁড়লে আর্থোস্কোপিক সমাধান</h3><p>SPORTS INJURIES</p></article><article class="zv-card"><h3>খেলাধুলার ইনজুরিতে থেমে যাবে না আপনার পথ</h3><p>SPORTS INJURIES</p></article><article class="zv-card"><h3>সড়ক দুর্ঘটনায় হাড় ভাঙলে করণীয়</h3><p>FRACTURES &amp; BONE HEALTH</p></article><article class="zv-card"><h3>ভাঙা হাড়ে ইনফেকশন বা পুঁজ জমলে করণীয়</h3><p>FRACTURES &amp; BONE HEALTH</p></article><article class="zv-card"><h3>এই লক্ষণগুলো অবহেলা করবেন না</h3><p>KNEE &amp; JOINT PAIN</p></article><article class="zv-card"><h3>ACL ছিঁড়ে যাওয়ার লক্ষণ গুলো</h3><p>ACL &amp; LIGAMENT</p></article><article class="zv-card"><h3>Open the full library</h3><p>Open the full library Search &amp; filter every guide</p></article></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(250, 251, 248);--sec-fg:rgb(32, 42, 39);"><div class="zv-wrap">
+            <h2 class="zv-h2">Reading for healthier bones and joints.</h2><div class="zv-prose"><p>08 — LATEST ARTICLES</p></div><div class="zv-grid-3"><article class="zv-card"><h3>বিশ্ব অ্যাজমা দিবস</h3><p>HEALTHY LIVING বিশ্ব অ্যাজমা দিবস</p></article></div></div></section><section id="sec-10" class="zv-sec  " style="--sec-bg:rgb(237, 244, 239);--sec-fg:rgb(32, 42, 39);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Patient review</div><h2 class="zv-h2">In our patients’ words.</h2><div class="zv-prose"><p>09 — PATIENT VOICES</p><p>He is very caring for his patients. My Daughter had back pain. With his regular Follow up and consultation now she is fine now. Many doctor told me for operation. But Dr Chowdhury Iqbal Mahmud had given excellent treatment for my Daughter.</p><p>He is an excellent surgeon... no doubt on that. Good thing is booking an appointment for him is easy. Only trouble is waiting for our turn as he is very busy and has lot of patients. Thanks doctor for everything because you are worth the wait.</p><p>Dr. Chowdhury Iqbal Mahmud is kind, courteous with his patients and has excellent clinical judgement skills. More over, he is a well-trained surgeon with a calm head and good results. I would highly recommend him for any Orthopedic problems!</p></div></div></section><section id="sec-11" class="zv-sec  " style="--sec-bg:rgb(250, 251, 248);--sec-fg:rgb(32, 42, 39);"><div class="zv-wrap">
+            <div class="zv-eyebrow">৩২ গ্রীন রোড, বীর উত্তম কে. এম. শফিউল্লাহ সড়ক, ঢাকা-১২০৫</div><h2 class="zv-h2">Visit the centre on Green Road.</h2><div class="zv-prose"><p>10 — CHAMBER &amp; APPOINTMENT</p><p>গ্রীন লাইফ আর্থোস্কপি, নি এন্ড স্পোর্টস ইনজুরি সেন্টার</p><p>Serials are given by phone. Please bring your previous prescriptions, X-ray, MRI and test reports to the consultation.</p><p>Leave your details and the centre will call you back to arrange a serial. This is a request only — it is not a confirmed booking.</p><p>Green Life Arthroscopy, Knee &amp; Sports Injury Centre 32 Green Road, Bir Uttam K. M. Shafiullah Sarak, Dhaka-1205</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801715546912">01715-546912</a><a class="zv-btn zv-btn-primary" href="tel:+8801893150779">01893-150779</a></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Chowdhury Iqbal.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Knee &amp; ligament surgery</h3>
-              <p>ACL and PCL reconstruction, meniscal and revision ligament surgery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Arthroscopy</h3>
-              <p>Keyhole surgery of the knee, shoulder, ankle and elbow.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Joint replacement</h3>
-              <p>Knee, hip and shoulder replacement surgery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Sports &amp; accident injuries</h3>
-              <p>Sports trauma and accident-related bone and joint injuries.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Biological orthopaedics</h3>
-              <p>PRP, regenerative medicine and cartilage regenerative procedures.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Specialist-led care</h3>
-              <p>Consultations with an Associate Professor of Orthopaedic Surgery at Bangladesh Medical University.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Arthroscopy since 2004</h3>
-              <p>Two decades of focus on arthroscopic (keyhole) surgery and complex knee injuries.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>International training</h3>
-              <p>FRCS (Glasgow &amp; Edinburgh), MCh Orth (Dundee, UK) and fellowships in Singapore, Korea and Taiwan.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Surgical &amp; non-surgical options</h3>
-              <p>From PRP and joint injections to arthroscopic and joint replacement surgery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Patient education in Bangla</h3>
-              <p>Clear graphics, articles and videos that help patients understand their condition.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Consultation</h3>
-              <p>Your symptoms, history and previous reports are reviewed — please bring X-ray, MRI and prescriptions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Diagnosis</h3>
-              <p>Clinical examination and, where needed, imaging such as X-ray, MRI or ultrasound.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Treatment plan</h3>
-              <p>Surgical and non-surgical options are explained so you can decide with confidence.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Recovery &amp; follow-up</h3>
-              <p>Guidance on rehabilitation and follow-up visits to support your return to activity.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Watch &amp; learn</h3>
-              <p>07 — Patient Education Bangla health graphics from our Facebook page — ACL injuries, arthroscopy, fractures and joint pain — organised into one searchable library.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Request an appointment</h3>
-              <p>Leave your details and the centre will call you back to arrange a serial. This is a request only — it is not a confirmed booking.</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(250, 251, 248);--sec-fg:rgb(32, 42, 39);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Central evening chamber</h3><p>32 Green Road, Dhaka — four evenings a week.</p></div><div class="zv-chamber-box"><h3>Green Life Arthroscopy, Knee &amp; Sports Injury Centre</h3><p>10 — Chamber &amp; Appointment গ্রীন লাইফ আর্থোস্কপি, নি এন্ড স্পোর্টস ইনজুরি সেন্টার Serials are given by phone. Please bring your previous prescriptions, X-ray, MRI and test reports to the consultation.</p></div><div class="zv-chamber-box"><h3>Chamber</h3><p>01715-546912 01893-150779 cimahmud@gmail.com Get directions</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801715546912">&#128222; +8801715546912</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801893150779">&#128222; +8801893150779</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Central evening chamber</h3>
-              <p>32 Green Road, Dhaka — four evenings a week.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801715546912">&#128222; +8801715546912</a><a class="btn btn-outline btn-sm" href="tel:+8801893150779">&#128222; +8801893150779</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Green Life Arthroscopy, Knee &amp; Sports Injury Centre</h3>
-              <p>10 — Chamber &amp; Appointment গ্রীন লাইফ আর্থোস্কপি, নি এন্ড স্পোর্টস ইনজুরি সেন্টার Serials are given by phone. Please bring your previous prescriptions, X-ray, MRI and test reports to the consultation.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801715546912">&#128222; +8801715546912</a><a class="btn btn-outline btn-sm" href="tel:+8801893150779">&#128222; +8801893150779</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber</h3>
-              <p>01715-546912 01893-150779 cimahmud@gmail.com Get directions</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801715546912">&#128222; +8801715546912</a><a class="btn btn-outline btn-sm" href="tel:+8801893150779">&#128222; +8801893150779</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Chowdhury Iqbal&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Chowdhury Iqbal" data-wa="https://wa.me/8801715546912?text=Assalamu%20Alaikum%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Chowdhury%20Iqbal%20Mahmud." data-phone="+8801715546912">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Central evening chamber">Central evening chamber</option><option value="Green Life Arthroscopy, Knee &amp; Sports Injury Centre">Green Life Arthroscopy, Knee &amp; Sports Injury Centre</option><option value="Chamber">Chamber</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Central evening chamber">Central evening chamber</option><option value="Green Life Arthroscopy, Knee &amp; Sports Injury Centre">Green Life Arthroscopy, Knee &amp; Sports Injury Centre</option><option value="Chamber">Chamber</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801715546912">&#128222; +8801715546912</a><a class="phone-chip" href="tel:+8801893150779">&#128222; +8801893150779</a><a class="phone-chip" href="mailto:cimahmud@gmail.com">&#9993; cimahmud@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">A specialist centre for arthroscopy, knees and sports injuries on Green Road, Dhaka.</h3><p>Green Life Arthroscopy, Knee &amp; Sports Injury Centre is the chamber of Dr. Chowdhury Iqbal Mahmud, Associate Professor of Orthopaedic Surgery at Bangladesh Medical University (formerly BSMMU, PG Hospital).</p><p>The centre focuses on knee problems, ligament and meniscus injuries, sports and accident injuries, joint replacement, and arthroscopic (keyhole) surgery of the knee, shoulder, ankle and elbow — with surgical and non-surgical options explained clearly at every consultation.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Chowdhury Iqbal Mahmud</h3><p>ডা. চৌধুরী ইকবাল মাহমুদ · আর্থোস্কপি, হাঁটু ও এক্সিডেন্ট বিশেষজ্ঞ · সহযোগী অধ্যাপক, অর্থোপেডিক সার্জারি বিভাগ, বিএমইউ (পিজি হাসপাতাল)</p><p>Associate Professor, Department of Orthopaedic Surgery, Bangladesh Medical University (BMU), PG Hospital</p><p>FRCS (Glasgow, UK) and FRCS (Edinburgh)</p><p>MCh Orth — University of Dundee, UK</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">A clear path from first visit to recovery.</h3><p>1 Consultation Your symptoms, history and previous reports are reviewed — please bring X-ray, MRI and prescriptions.</p><p>Your symptoms, history and previous reports are reviewed — please bring X-ray, MRI and prescriptions.</p><p>2 Diagnosis Clinical examination and, where needed, imaging such as X-ray, MRI or ultrasound.</p><p>Clinical examination and, where needed, imaging such as X-ray, MRI or ultrasound.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Visual guides, written for patients.</h3><p>Bangla health graphics from our Facebook page — ACL injuries, arthroscopy, fractures and joint pain — organised into one searchable library.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Chowdhury Iqbal</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801715546912 / +8801893150779</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Chowdhury Iqbal</h3>
+          <div style="font-size:14px;color:#94a3b8;">Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801715546912 / +8801893150779</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/greenlifekneecentre/" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://greenlifekneecentre.com" target="_blank" rel="noopener">Original Site (greenlifekneecentre.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://greenlifekneecentre.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (greenlifekneecentre.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Chowdhury Iqbal. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801715546912">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801715546912?text=Assalamu%20Alaikum%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Chowdhury%20Iqbal%20Mahmud." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

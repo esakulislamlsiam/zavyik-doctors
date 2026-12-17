@@ -7,258 +7,132 @@
   <meta name="description" content="Fellow, Stroke &amp; Interventional Neuroradiology (France) Neurologist and Stroke Specialist (Interventionalist)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:regular,700,400,700|Dancing+Script:regular,400&amp;display=swap&amp;ver=3.9"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #4338ca;
-      --accent-dark: #3730a3;
-      --accent-soft: #eef2ff;
-      --accent-rgb: 67, 56, 202;
+      --site-bg: #ffffff;
+      --site-fg: rgb(0, 0, 0);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(72, 187, 198);
+      --site-accent-fg: #0b1324;
+      --site-radius: 2px;
+      --site-card-radius: 4px;
+      --site-font-body: Lato, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Lato, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #129 &bull; Source: neurologistparag.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#129 &bull; Original Design Preserved &amp; Upgraded from neurologistparag.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://neurologistparag.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://neurologistparag.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.P</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Parag</div>
-          <div class="brand-spec">Neurology &bull; নিউরোলজি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/129-neurologistparag-com/m_7a904931ed.png" alt="Dr. Parag" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.P</div>
+        <div>
+          <div class="zv-brand-name">Dr. Parag</div>
+          <div class="zv-brand-spec">Neurology &bull; নিউরোলজি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">HOME</a><a href="#chambers">APPOINTMENTS</a><a href="#chambers">PUBLICATIONS &amp; MEMBERSHIP</a><a href="#sec-2">TREATMENT &amp; SERVICES</a><a href="#chambers">রোগ জিজ্ঞাসা</a><a href="#chambers">VIDEO</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:10688">Call 10688</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:10688">10688</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">নিউরোলজি &bull; Neurology</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Parag</p>
-          <h1 class="hero-title">Dr. Parag</h1>
-          <p class="hero-designation">Associate Professor (Interventional Neurology)</p>
-          <div class="degree-tags"><span class="degree-tag">MBBS (DMC), MCPS (Medicine), MACP (USA) MD (Neurology)</span><span class="degree-tag">Fellow, Stroke &amp; Interventional Neuroradiology (France)</span><span class="degree-tag">MBBS</span><span class="degree-tag">MCPS (Medicine)</span></div>
-          <p class="hero-sub">Fellow, Stroke &amp; Interventional Neuroradiology (France) Neurologist and Stroke Specialist (Interventionalist)</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:10688">&#128222; Call Serial: 10688</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Neurology (নিউরোলজি)</span><span><strong>Primary Chamber:</strong> United Medical College Hospital</span><span><strong>Email:</strong> parag007us@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/129-neurologistparag-com/portrait.png" alt="Dr. Parag" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.P</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Parag</div>
-              <div class="portrait-caption-sub">Neurology</div>
-            </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Parag</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Fellow, Stroke &amp; Interventional Neuroradiology (France) Neurologist and Stroke Specialist (Interventionalist)</p><p>Associate Professor (Interventional Neurology) National Institute of Neurosciences, Dhaka</p><p>United City, Madani Avenue, Satarkul Dhaka, Bangladesh</p><p>Saturday to Wednesday : 3 PM to 9 PM</p><p>House#52, Garib-E-Newaz Avenue, Sector # 13, Uttara, Dhaka-1230</p><p>Saturday / Monday/ Wednesday – 7 PM to 10 PM</p><p>তিনি নটরডেম কলেজ থেকে কৃতিত্বের সাথে এইচএসসি পাশ করার পর ঢাকা মেডিকেল কলেজ থেকে এমবিবিএস পাশ করেন। পরবর্তীতে বাংলাদেশ কলেজ অব ফিজিশিয়ানস এন্ড সার্জনস হতে মেডিসিন বিষয়ে উচ্চতর এমসিপিএস ডিগ্রি লাভ করেন। এরপর তিনি ঢাকা বিশ্ববিদ্যালয়ের অধীনে ঢাকা মেডিকেল কলেজ হতে নিউরোলজি বিষয়ে স্নাতোকত্তর এম ডি ডিগ্রি অর্জন করেন। সর্বশেষ তিনি ওয়ার্ল্ড ফেডারেশন অব ইন্টারভেনশনাল এন্ড থেরাপিউটিক নিউরোরেডিওলজির হতে প্রাপ্ত স্কলারশিপে হসপিটাল ফস, প্যারিস, ফ্রান্সে বিখ্যাত ইন্টারভেনশনিস্ট ডাঃ জর্জ রোডেশ এর তত্বাবধানে স্ট্রোক এন্ড ইন্টারভেনশনাল নিউরোলজিতে ফেলোশিপ ডিগ্রি অর্জন করেন। তিনি দেশে ও বিদেশে ১০ এর অধিক গবেষণা প্রবন্ধ উপস্থাপন করে পুরস্কৃত হয়েছেন। ইতিমধ্যে তার ৫০ এর অধিক গবেষণা প্রবন্ধ দেশি ও আন্তর্জাতিক জার্নালে প্রকাশিত হয়েছে। তিনি কয়েকটি জার্নালের এডিটোরিয়াল বোর্ডের সদস্য হিসাবেও দায়িত্ব পালন করছেন। তিনি WFITN, SVIN, AAN, ACP সহ কয়েকটি আন্তর্জাতিক সংগঠনের সক্রিয় সদস্য।</p><p>I had been awarded a training grant for fellowship in INR at Hospital Foch, Paris, France by the World Federation of Interventional and Therapeutic Neuroradiology (WFITN).</p></div>
-            
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Associate Professor (Interventional Neurology) National Institute of Neurosciences, Dhaka</span></li><li><span class="edu-bullet"></span><span>Appointments</span></li><li><span class="edu-bullet"></span><span>Publications &amp; Membership</span></li><li><span class="edu-bullet"></span><span>Treatment &amp; Services</span></li><li><span class="edu-bullet"></span><span>রোগ জিজ্ঞাসা</span></li><li><span class="edu-bullet"></span><span>1. Hyper Acute Stroke Service:</span></li><li><span class="edu-bullet"></span><span>a. I/V Thrombolysis</span></li><li><span class="edu-bullet"></span><span>b. I/A and Mechanical Thrombectomy</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-eyebrow">নিউরোলজি • Neurology</div><h1 class="zv-h1">WORKING EXPERIENCE</h1><div class="zv-degrees"><span class="zv-degree-pill">MBBS (DMC), MCPS (Medicine), MACP (USA) MD (Neurology)</span><span class="zv-degree-pill">Fellow, Stroke &amp; Interventional Neuroradiology (France)</span><span class="zv-degree-pill">MBBS</span><span class="zv-degree-pill">MCPS (Medicine)</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:10688">&#128222; 10688</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div><div class="zv-grid-2"><article class="zv-card"><h3>WORKING EXPERIENCE</h3><p>SL POST DURATION 1 Post graduate training in Cardiology 01.01.2007- 30.06.2007 2 Post graduate training in Neurology 01.07.2007-31.12.2007 3 Post graduate training in Respiratory Medicine 01.07.2008-31.12.2008 4 Registrar (Cardiology), Dhaka Medical College Hospital 01.01.2011 -30.06.2011 5 Medical Officer (Medicine), Dhaka Medical Colleg</p></article><article class="zv-card"><h3>ACADEMIC PROFILE</h3><p>DEGREE INSTITUTION YEAR OF COMPLETION MBBS Dhaka Medical College May, 2005 MCPS (Medicine) Bangladesh College of Physicians and Surgeons Jan, 2015 MD (Neurology) Dhaka University July, 2016</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/129-neurologistparag-com/portrait.png" alt="Dr. Parag" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <h2 class="zv-h2">AWARD</h2><div class="zv-grid-2"><article class="zv-card"><h3>AWARD</h3><p>I had been awarded a training grant for fellowship in INR at Hospital Foch, Paris, France by the World Federation of Interventional and Therapeutic Neuroradiology (WFITN).</p></article><article class="zv-card"><h3>EDITORIAL EXPERIENCE:</h3><p>Academic Editor, Bangladesh Journal of National Institute of Neurosciences Academic Editor, Journal of Current and Advanced Medical Research Member, National Technical Committee for Integrated Health Science Research, Ministry of Health and Family Welfare, Bangladesh</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <h2 class="zv-h2">PARTICIPATION IN OVERSEAS SEMINARS:</h2><div class="zv-grid-3"><article class="zv-card"><h3>PARTICIPATION IN OVERSEAS SEMINARS:</h3><p>SL TITLE SEMINAR 1 Pattern of Brain AVMs in Bangladesh International Neurology Seminar 2014 2 Differential pattern of stroke between adult onset and childhood onset Moyamoya Disease International Neurology Seminar 2016 3 A Patient of MMD Presenting with Involuntary Movement National Neurology Seminar 2017 4 A young girl with Cobbe syndrom</p></article></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <h2 class="zv-h2">EXPERIENCE IN NEUROINTERVENTION</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">CONTACT NOW</a></div><div class="zv-grid-2"><article class="zv-card"><h3>EXPERIENCE IN NEUROINTERVENTION</h3><p>Fellowship Training in Stroke and Interventional Neuroradiology from Hospital Foch, Paris, France</p></article><article class="zv-card"><p>I have been working in the Department of Interventional Neurology, NINS for almost two and a half years now. Our department is equipped with dedicated neurointervention cathlabs with state of the art technology. I have performed more than 200 femoral artery puncture, more than 200 DSA under supervision and around 100 DSA as chief performe</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Parag.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Associate Professor (Interventional Neurology) National Institute of Neurosciences, Dhaka</h3>
-              <p>Fellow, Stroke &amp; Interventional Neuroradiology (France) Neurologist and Stroke Specialist (Interventionalist)</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>AWARD</h3>
-              <p>I had been awarded a training grant for fellowship in INR at Hospital Foch, Paris, France by the World Federation of Interventional and Therapeutic Neuroradiology (WFITN).</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>EDITORIAL EXPERIENCE:</h3>
-              <p>Academic Editor, Bangladesh Journal of National Institute of Neurosciences Academic Editor, Journal of Current and Advanced Medical Research Member, National Technical Committee for Integrated Health Science Research, Ministry of Health and Family Welfare, Bangladesh</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>EXPERIENCE IN NEUROINTERVENTION</h3>
-              <p>Fellowship Training in Stroke and Interventional Neuroradiology from Hospital Foch, Paris, France Training in Interventional Neurology at National Institute of Neurosciences and Hospital</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:#ffffff;--sec-fg:rgb(0, 0, 0);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>United Medical College Hospital</h3><p>United City, Madani Avenue, Satarkul Dhaka, Bangladesh Saturday to Wednesday : 3 PM to 9 PM Appointment 10688</p></div><div class="zv-chamber-box"><h3>Ibn Sina Diagnostic &amp; Consultation Center, Uttara</h3><p>House#52, Garib-E-Newaz Avenue, Sector # 13, Uttara, Dhaka-1230 Saturday / Monday/ Wednesday – 7 PM to 10 PM Hotline: 0961009612</p></div><div class="zv-chamber-box"><h3>Mount Adora Hospital</h3><p>Akhalia, Sylhet 3100 Every Thursday – 4 PM to 8 PM Hotline: 09678225566</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:10688">&#128222; 10688</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:0961009612">&#128222; 0961009612</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09678225566">&#128222; 09678225566</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>United Medical College Hospital</h3>
-              <p>United City, Madani Avenue, Satarkul Dhaka, Bangladesh Saturday to Wednesday : 3 PM to 9 PM Appointment 10688</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:10688">&#128222; 10688</a><a class="btn btn-outline btn-sm" href="tel:0961009612">&#128222; 0961009612</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Ibn Sina Diagnostic &amp; Consultation Center, Uttara</h3>
-              <p>House#52, Garib-E-Newaz Avenue, Sector # 13, Uttara, Dhaka-1230 Saturday / Monday/ Wednesday – 7 PM to 10 PM Hotline: 0961009612</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:10688">&#128222; 10688</a><a class="btn btn-outline btn-sm" href="tel:0961009612">&#128222; 0961009612</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Mount Adora Hospital</h3>
-              <p>Akhalia, Sylhet 3100 Every Thursday – 4 PM to 8 PM Hotline: 09678225566</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:10688">&#128222; 10688</a><a class="btn btn-outline btn-sm" href="tel:0961009612">&#128222; 0961009612</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Parag&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Parag" data-wa="" data-phone="10688">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="United Medical College Hospital">United Medical College Hospital</option><option value="Ibn Sina Diagnostic &amp; Consultation Center, Uttara">Ibn Sina Diagnostic &amp; Consultation Center, Uttara</option><option value="Mount Adora Hospital">Mount Adora Hospital</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="United Medical College Hospital">United Medical College Hospital</option><option value="Ibn Sina Diagnostic &amp; Consultation Center, Uttara">Ibn Sina Diagnostic &amp; Consultation Center, Uttara</option><option value="Mount Adora Hospital">Mount Adora Hospital</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:10688">&#128222; 10688</a><a class="phone-chip" href="tel:0961009612">&#128222; 0961009612</a><a class="phone-chip" href="tel:09678225566">&#128222; 09678225566</a><a class="phone-chip" href="mailto:parag007us@gmail.com">&#9993; parag007us@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Parag</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Neurology (নিউরোলজি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 10688 / 0961009612</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Parag</h3>
+          <div style="font-size:14px;color:#94a3b8;">Neurology (নিউরোলজি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 10688 / 0961009612</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/profile.php?id=100065216181554" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://neurologistparag.com" target="_blank" rel="noopener">Original Site (neurologistparag.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://neurologistparag.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (neurologistparag.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Parag. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:10688">&#128222; Call Serial</a>
+    
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

@@ -7,376 +7,197 @@
   <meta name="description" content="Dr. Golam Mustafa, colorectal surgeon and Assistant Professor at Dhaka Medical College. Laser treatment for piles, fistula and fissure. Book an appointment.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0f766e;
-      --accent-dark: #115e59;
-      --accent-soft: #f0fdfa;
-      --accent-rgb: 15, 118, 110;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(61, 77, 92);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(201, 162, 39);
+      --site-accent-fg: #0b1324;
+      --site-radius: 8px;
+      --site-card-radius: 16px;
+      --site-font-body: "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #069 &bull; Source: drgolammustafa.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#069 &bull; Original Design Preserved &amp; Upgraded from drgolammustafa.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drgolammustafa.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drgolammustafa.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.M</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Golam Mustafa</div>
-          <div class="brand-spec">Colorectal Surgery &bull; কোলোরেক্টাল সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.M</div>
+        <div>
+          <div class="zv-brand-name">Dr. Golam Mustafa</div>
+          <div class="zv-brand-spec">Colorectal Surgery &bull; কোলোরেক্টাল সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#chambers">EN</a><a href="#chambers">বাং</a><a href="#top">Home</a><a href="#sec-1">About</a><a href="#sec-3">Conditions &amp; Treatments</a><a href="#sec-1">Patient Guides</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801608058416">Call +8801608058416</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801608058416">+8801608058416</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">কোলোরেক্টাল সার্জারি &bull; Colorectal Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Golam Mustafa</p>
-          <h1 class="hero-title">Dr. Golam Mustafa, Advanced Laparoscopic Colorectal Surgeon in Dhaka</h1>
-          <p class="hero-designation">Dr. Golam Mustafa: Colorectal and Laparoscopic Surgeon, Dhaka</p>
-          <div class="degree-tags"><span class="degree-tag">MBBS · BCS (Health) · MRCS · FCPS (Surgery) · MS (Colorectal Surgery)</span><span class="degree-tag">MBBS</span><span class="degree-tag">FCPS</span><span class="degree-tag">Fellow, Surgery</span></div>
-          <p class="hero-sub">Dr. Golam Mustafa, colorectal surgeon and Assistant Professor at Dhaka Medical College. Laser treatment for piles, fistula and fissure. Book an appointment.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801608058416">&#128222; Call Serial: +8801608058416</a><a class="btn btn-whatsapp" href="https://wa.me/8801608058416" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Colorectal Surgery (কোলোরেক্টাল সার্জারি)</span><span><strong>Primary Chamber:</strong> Pelvic Floor Disorders</span><span><strong>Email:</strong> info@drgolammustafa.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/069-drgolammustafa-com/portrait.webp" alt="Dr. Golam Mustafa" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.M</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Golam Mustafa</div>
-              <div class="portrait-caption-sub">Colorectal Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(61, 77, 92);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">Colorectal Surgery</div><h1 class="zv-h1">Dr. Golam Mustafa, Advanced Laparoscopic Colorectal Surgeon in Dhaka</h1><div class="zv-degrees"><span class="zv-degree-pill">MBBS · BCS (Health) · MRCS · FCPS (Surgery) · MS (Colorectal Surgery)</span><span class="zv-degree-pill">MBBS</span><span class="zv-degree-pill">FCPS</span><span class="zv-degree-pill">Fellow, Surgery</span></div><div class="zv-prose"><p>Dr. Golam Mustafa</p><p>MBBS · BCS (Health) · MRCS · FCPS (Surgery) · MS (Colorectal Surgery)</p><p>Modern laser and laparoscopic treatment for piles, fistula, fissure, colorectal cancer and pelvic floor disorders — evidence-based and patient-centred care.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801608058416">&#128222; +8801608058416</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801608058416" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/069-drgolammustafa-com/m_e8281d5090.webp" alt="Dr. Golam Mustafa" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Golam Mustafa</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>MBBS · BCS (Health) · MRCS · FCPS (Surgery) · MS (Colorectal Surgery)</p><p>Modern laser and laparoscopic treatment for piles, fistula, fissure, colorectal cancer and pelvic floor disorders — evidence-based and patient-centred care.</p><p>Diagnosis, surgery and follow-up for colorectal conditions.</p><p>Laser treatment for selected cases of piles, fistula and fissure.</p><p>Piles treatment matched to the grade: diet and medicine first, surgery when needed.</p><p>A selection of photos from national and international conferences and professional activities.</p><p>Watch Dr. Golam Mustafa&#x27;s advisory videos on piles, fistula and colorectal treatment.</p><p>Learn the main causes of piles, the risk factors, and simple everyday habits that help prevent them.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/069-drgolammustafa-com/gallery_1.webp" alt="Dr. Golam Mustafa clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/069-drgolammustafa-com/gallery_2.webp" alt="Dr. Golam Mustafa clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/069-drgolammustafa-com/gallery_3.webp" alt="Dr. Golam Mustafa clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Conditions &amp; Treatments Piles (haemorrhoids) Anal fissure Anal fistula Colorectal cancer Constipation and pelvic floor All conditions and treatments</span></li><li><span class="edu-bullet"></span><span>Piles (haemorrhoids)</span></li><li><span class="edu-bullet"></span><span>Anal fissure</span></li><li><span class="edu-bullet"></span><span>Anal fistula</span></li><li><span class="edu-bullet"></span><span>Colorectal cancer</span></li><li><span class="edu-bullet"></span><span>Constipation and pelvic floor</span></li><li><span class="edu-bullet"></span><span>All conditions and treatments</span></li><li><span class="edu-bullet"></span><span>Patient Guides</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/069-drgolammustafa-com/m_e8281d5090.webp" alt="Assistant Professor" loading="lazy" onerror="this.remove()"><h3>Assistant Professor</h3><p>Colorectal Surgery</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(61, 77, 92);"><div class="zv-wrap">
+            <div class="zv-eyebrow">20+ Years in medicine DMC Assistant Professor</div><h2 class="zv-h2">An Experienced Surgeon Devoted to Patient Trust</h2><div class="zv-prose"><p>Dr. Golam Mustafa is a colorectal and laparoscopic surgeon in Dhaka. He treats piles, fistula, fissure, colorectal cancer and pelvic floor disorders, and is Assistant Professor of Colorectal Surgery.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View Full Profile</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Assistant Professor</h3><p>Colorectal Surgery</p></article><article class="zv-card"><h3>Surgical Specialist</h3><p>Laser &amp; Laparoscopic Surgery</p></article><article class="zv-card"><h3>Patient-Centred Care</h3><p>Personalised, compassionate treatment</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/069-drgolammustafa-com/m_e8281d5090.webp" alt="Dr. Golam Mustafa" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(61, 77, 92);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">Education &amp; Training</div><h2 class="zv-h2">Academic Degrees &amp; Professional Recognition</h2><div class="zv-prose"><p>Bachelor of Medicine</p><p>Royal College, UK</p><p>Colorectal Surgery</p></div>
+            </div>
+            
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(250, 247, 240);--sec-fg:rgb(61, 77, 92);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">Specialized Services</div><h2 class="zv-h2">Specialized Treatment Services</h2><div class="zv-prose"><p>Diagnosis, surgery and follow-up for colorectal conditions.</p><p>Laser treatment for selected cases of piles, fistula and fissure.</p><p>Piles treatment matched to the grade: diet and medicine first, surgery when needed.</p><p>Precise diagnosis of complex fistula and seton / laser surgery.</p><p>Reliable treatment and care for chronic fissure.</p><p>From early diagnosis to surgical management.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View details</a></div>
+            </div>
+            
+            </div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(61, 77, 92);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">Photo Gallery</div><h2 class="zv-h2">Conferences, Honours &amp; Professional Moments</h2><div class="zv-prose"><p>A selection of photos from national and international conferences and professional activities.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View All Photos</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/069-drgolammustafa-com/m_2d48f22b28.webp" alt="Dr. Golam Mustafa at a national conference" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/069-drgolammustafa-com/m_7e5d94197a.webp" alt="SOSB National Conference" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/069-drgolammustafa-com/m_5f2b02d779.webp" alt="Professional seminar" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/069-drgolammustafa-com/m_e4ef09ea63.webp" alt="Scientific session" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(250, 247, 240);--sec-fg:rgb(61, 77, 92);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">Video Gallery</div><h2 class="zv-h2">Health Advice &amp; Treatment Videos</h2><div class="zv-prose"><p>Watch Dr. Golam Mustafa&#x27;s advisory videos on piles, fistula and colorectal treatment.</p><p>Watch All Videos</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Watch All Videos</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/069-drgolammustafa-com/m_a6aabf3f43.webp" alt="Dr. Golam Mustafa" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/069-drgolammustafa-com/m_9822e66e12.webp" alt="Dr. Golam Mustafa" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/069-drgolammustafa-com/m_81951ae170.webp" alt="Dr. Golam Mustafa" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/069-drgolammustafa-com/m_b3213b7773.webp" alt="Dr. Golam Mustafa" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(61, 77, 92);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Appointment</div><h2 class="zv-h2">Book Your Appointment Today</h2><div class="zv-prose"><p>Consultations at AMZ Hospital Ltd., North Badda, Dhaka.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801608058416">01608-058416</a><a class="zv-btn zv-btn-primary" href="https://wa.me/8801608058416">WhatsApp Us</a></div><div class="zv-grid-3"><article class="zv-card"><h3>AMZ Hospital Ltd., North Badda, Dhaka</h3><p>Cha- 80/3, Shadhinota Sarani, Progati Sarani Rd, North Badda, Dhaka 1212</p></article></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(61, 77, 92);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">Health Awareness</div><h2 class="zv-h2">Health Blog: Latest Articles</h2><div class="zv-prose"><p>Learn the main causes of piles, the risk factors, and simple everyday habits that help prevent them.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Understanding Diseases</a><a class="zv-btn zv-btn-outline" href="#chambers">View All Blog Posts</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/069-drgolammustafa-com/m_152a5e4951.webp" alt="Dr. Golam Mustafa" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(61, 77, 92);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Get in Touch</div><h2 class="zv-h2">Contact for an Appointment</h2><div class="zv-prose"><p>Fill in the form or call/WhatsApp us directly — we will get back to you quickly.</p><p>Share your details and we&#x27;ll call you.</p><p>AMZ Hospital Ltd., North Badda</p><p>Saturday, Sunday, Monday and Wednesday</p><p>Time: 7:30 PM – 10:00 PM.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801608058416">Phone / WhatsApp 01608-058416</a><a class="zv-btn zv-btn-outline" href="#chambers">Confirm Appointment</a></div><div class="zv-grid-2"><article class="zv-card"><h3>01608-058416</h3><p>Phone / WhatsApp</p></article><article class="zv-card"><h3>AMZ Hospital Ltd., North Badda, Dhaka</h3><p>Chamber</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Golam Mustafa.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>MBBS</h3>
-              <p>Bachelor of Medicine</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>MRCS</h3>
-              <p>Royal College, UK</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>FCPS</h3>
-              <p>Fellow, Surgery</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Laser Surgery</h3>
-              <p>Laser treatment for selected cases of piles, fistula and fissure.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Piles (Haemorrhoids)</h3>
-              <p>Piles treatment matched to the grade: diet and medicine first, surgery when needed.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Fistula</h3>
-              <p>Precise diagnosis of complex fistula and seton / laser surgery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Anal Fissure</h3>
-              <p>Reliable treatment and care for chronic fissure.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Colorectal Cancer</h3>
-              <p>From early diagnosis to surgical management.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Laparoscopic Surgery</h3>
-              <p>Keyhole (laparoscopic) operations on the colon and rectum through small incisions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Why Piles Happen and How to Prevent Them</h3>
-              <p>Learn the main causes of piles, the risk factors, and simple everyday habits that help prevent them.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Assistant Professor — Colorectal Surgery</h3>
-              <p>engaged in teaching, training and patient care.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>More than two decades in medicine</h3>
-              <p>Specialising in colorectal surgery since 2014.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>The Royal College of Surgeons of Edinburgh, UK</h3>
-              <p>Member (MRCS).</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Bangladesh Society of Colon and Rectal Surgeons (BSCRS)</h3>
-              <p>Life Member and Executive Member.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Society of Endo-Laparoscopic Surgeons of Bangladesh (SELSB)</h3>
-              <p>Life Member.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Common symptoms</h3>
-              <p>Piles develop when the blood vessels inside or around the anus become swollen. Long-standing constipation, straining during bowel movements, a low-fibre diet and sitting for long periods are the main causes. In the early stages, medication and lifestyle changes can bring relief; in more advanced cases, surgery or laser treatment may be needed. Bleeding during bowel movements A lump or swelling that comes out Itching and burning Pain and discomfort Initial treatment with diet changes and medication Laser haemorrhoidoplasty (LHP) Stapler or conventional surgery when needed</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(61, 77, 92);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Pelvic Floor Disorders</h3><p>Specialised assessment and treatment of pelvic floor problems.</p></div><div class="zv-chamber-box"><h3>Appointment Form</h3><p>Fill in the form or call/WhatsApp us directly — we will get back to you quickly. Phone / WhatsApp 01608-058416 Chamber AMZ Hospital Ltd., North Badda, Dhaka Saturday, Sunday, Monday and Wednesday · 7:30 PM – 10:00 PM Share your details and we&#x27;ll call you. AMZ Hospital Ltd., North Badda Select a chamber first — then you can choose a date.</p></div><div class="zv-chamber-box"><h3>Consultant Surgeon</h3><p>AMZ Hospital Limited, North Badda, Dhaka — regular chamber and surgery.</p></div><div class="zv-chamber-box"><h3>Common symptoms</h3><p>When the pelvic floor muscles are weak or uncoordinated, it can lead to difficulty passing stool, an inability to hold stool, or rectal prolapse. It is especially common after childbirth and in older patients. A personalised treatment plan is made after a specialised assessment. A feeling of incomplete emptying Difficulty holding stool Rectum coming out Pressure in the lower abdomen Laparoscopic rectopexy for rectal prolapse Diet and lifestyle advice</p></div><div class="zv-chamber-box"><h3>Book Your Appointment Today</h3><p>AMZ Hospital Ltd., North Badda, Dhaka Cha- 80/3, Shadhinota Sarani, Progati Sarani Rd, North Badda, Dhaka 1212 Saturday, Sunday, Monday and Wednesday · 7:30 PM – 10:00 PM View on Google Maps</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801608058416">&#128222; +8801608058416</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Pelvic Floor Disorders</h3>
-              <p>Specialised assessment and treatment of pelvic floor problems.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801608058416">&#128222; +8801608058416</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Appointment Form</h3>
-              <p>Fill in the form or call/WhatsApp us directly — we will get back to you quickly. Phone / WhatsApp 01608-058416 Chamber AMZ Hospital Ltd., North Badda, Dhaka Saturday, Sunday, Monday and Wednesday · 7:30 PM – 10:00 PM Share your details and we&#x27;ll call you. AMZ Hospital Ltd., North Badda Select a chamber first — then you can choose a date.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801608058416">&#128222; +8801608058416</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Consultant Surgeon</h3>
-              <p>AMZ Hospital Limited, North Badda, Dhaka — regular chamber and surgery.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801608058416">&#128222; +8801608058416</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Common symptoms</h3>
-              <p>When the pelvic floor muscles are weak or uncoordinated, it can lead to difficulty passing stool, an inability to hold stool, or rectal prolapse. It is especially common after childbirth and in older patients. A personalised treatment plan is made after a specialised assessment. A feeling of incomplete emptying Difficulty holding stool Rectum coming out Pressure in the lower abdomen Laparoscopic rectopexy for rectal prolapse Diet and lifestyle advice</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801608058416">&#128222; +8801608058416</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Book Your Appointment Today</h3>
-              <p>AMZ Hospital Ltd., North Badda, Dhaka Cha- 80/3, Shadhinota Sarani, Progati Sarani Rd, North Badda, Dhaka 1212 Saturday, Sunday, Monday and Wednesday · 7:30 PM – 10:00 PM View on Google Maps</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801608058416">&#128222; +8801608058416</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Book Your Appointment Today</h3>
-              <p>Consultations at AMZ Hospital Ltd., North Badda, Dhaka.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801608058416">&#128222; +8801608058416</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Golam Mustafa&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Golam Mustafa" data-wa="https://wa.me/8801608058416" data-phone="+8801608058416">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Pelvic Floor Disorders">Pelvic Floor Disorders</option><option value="Appointment Form">Appointment Form</option><option value="Consultant Surgeon">Consultant Surgeon</option><option value="Common symptoms">Common symptoms</option><option value="Book Your Appointment Today">Book Your Appointment Today</option><option value="Book Your Appointment Today">Book Your Appointment Today</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Pelvic Floor Disorders">Pelvic Floor Disorders</option><option value="Appointment Form">Appointment Form</option><option value="Consultant Surgeon">Consultant Surgeon</option><option value="Common symptoms">Common symptoms</option><option value="Book Your Appointment Today">Book Your Appointment Today</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801608058416">&#128222; +8801608058416</a><a class="phone-chip" href="mailto:info@drgolammustafa.com">&#9993; info@drgolammustafa.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-        <section class="section" id="reviews">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Patient Feedback</span>
-              <h2 class="section-title">What Patients Say</h2>
-            </div>
-            <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;When cancer of the colon and rectum is caught early, it is easier to treat. A change in bowel habits or bleeding should never be dismissed as “just piles”. Complete management is provided — from colonoscopy to surgery and follow-up care. Blood in the stool Change in bowel habits Unexplained weight loss Anaemia and weakness Diagnosis with colonoscopy and biopsy Laparoscopic cancer surgery Coordinated care with the oncology team&rdquo;</p>
-          <div class="testimonial-author">&mdash; Common symptoms</div>
-        </article></div>
-          </div>
-        </section>
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Can piles heal without surgery?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Early-stage piles can be managed with medication, a fibre-rich diet and adequate water intake. However, recurring bleeding or prolapse requires surgical treatment.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>What should you do if you notice rectal bleeding?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Bleeding can be caused by piles or a fissure, but it can also be a sign of a more serious condition. Consult a colorectal specialist without delay.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>What should you bring to the first visit?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Bring any previous prescriptions, test reports (if available), and a list of medicines you are currently taking.</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Golam Mustafa, Advanced Laparoscopic Colorectal Surgeon in Dhaka</h3><p>MBBS · BCS (Health) · MRCS · FCPS (Surgery) · MS (Colorectal Surgery)</p><p>Modern laser and laparoscopic treatment for piles, fistula, fissure, colorectal cancer and pelvic floor disorders — evidence-based and patient-centred care.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Conferences, Honours &amp; Professional Moments</h3><p>A selection of photos from national and international conferences and professional activities.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Health Blog: Latest Articles</h3><p>Why Piles Happen and How to Prevent Them</p><p>Learn the main causes of piles, the risk factors, and simple everyday habits that help prevent them.</p><p>Modern Surgical Treatment of Fistula</p><p>Easy Ways to Prevent Constipation</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Quick Links</h3><p>About Dr. Golam Mustafa</p><p>Conditions &amp; Treatments</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Golam Mustafa</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Colorectal Surgery (কোলোরেক্টাল সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801608058416</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Golam Mustafa</h3>
+          <div style="font-size:14px;color:#94a3b8;">Colorectal Surgery (কোলোরেক্টাল সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801608058416</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/doctorgolammustafa" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.youtube.com/@drgolammustafa" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://drgolammustafa.com" target="_blank" rel="noopener">Original Site (drgolammustafa.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drgolammustafa.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drgolammustafa.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Golam Mustafa. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801608058416">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801608058416" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

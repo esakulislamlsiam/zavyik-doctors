@@ -7,317 +7,210 @@
   <meta name="description" content="Dr. Lubna Khondker, Best Dermatologist in Dhaka Bangladesh. Best Skin Specialist in Dhaka Bangladesh. Dermatology and Venereology, Allergy,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400|Rubik:500&amp;display=swap&amp;ver=4.14.5"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0047e5;
-      --accent-dark: #0033ab;
-      --accent-soft: #eef4ff;
-      --accent-rgb: 0, 71, 229;
+      --site-bg: rgb(247, 253, 251);
+      --site-fg: rgb(87, 92, 116);
+      --site-hdr-bg: rgb(247, 253, 251);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(27, 95, 193);
+      --site-accent-fg: #ffffff;
+      --site-radius: 8px;
+      --site-card-radius: 16px;
+      --site-font-body: "Open Sans", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Rubik, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #058 &bull; Source: skinspecialistdrlubnakhondker.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#058 &bull; Original Design Preserved &amp; Upgraded from skinspecialistdrlubnakhondker.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://skinspecialistdrlubnakhondker.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://skinspecialistdrlubnakhondker.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.K</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Lubna Khondker</div>
-          <div class="brand-spec">Dermatology &amp; Venereology &bull; চর্মরোগ</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.K</div>
+        <div>
+          <div class="zv-brand-name">Dr. Lubna Khondker</div>
+          <div class="zv-brand-spec">Dermatology &amp; Venereology &bull; চর্মরোগ</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">About Us</a><a href="#sec-0">Services</a><a href="#chambers">Image Gallery</a><a href="#chambers">Public Awareness Activities</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:01766662888">Call 01766662888</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:01766662888">01766662888</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">চর্মরোগ &bull; Dermatology &amp; Venereology</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Lubna Khondker</p>
-          <h1 class="hero-title">Best Dermatologist in Dhaka Bangladesh</h1>
-          <p class="hero-designation">Dermatologist / Skin Specialist in Bangladesh</p>
-          <div class="degree-tags"><span class="degree-tag">MBBS, FRCP(UK), MACP(USA), FCPS (Dermatology and Venereology),</span><span class="degree-tag">MPH(NIPSOM), DDV (BSMMU), MCPS(Dermatology and Venereology)</span><span class="degree-tag">MBBS</span><span class="degree-tag">FRCP-Fellowship from Royal College of Physicians and Surgeons of Glasgow, United Kingdom</span></div>
-          <p class="hero-sub">Dr. Lubna Khondker, Best Dermatologist in Dhaka Bangladesh. Best Skin Specialist in Dhaka Bangladesh. Dermatology and Venereology, Allergy,</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:01766662888">&#128222; Call Serial: 01766662888</a><a class="btn btn-whatsapp" href="https://wa.me/8801766662888?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Dermatology &amp; Venereology (চর্মরোগ)</span><span><strong>Primary Chamber:</strong> Professional Statement</span><span><strong>Email:</strong> lubnaderma@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/portrait.jpg" alt="Dr. Lubna Khondker" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.K</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Lubna Khondker</div>
-              <div class="portrait-caption-sub">Dermatology &amp; Venereology</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">SERVICES:</div><h1 class="zv-h1">Dr. Lubna Khondker</h1><div class="zv-degrees"><span class="zv-degree-pill">MBBS, FRCP(UK), MACP(USA), FCPS (Dermatology and Venereology),</span><span class="zv-degree-pill">MPH(NIPSOM), DDV (BSMMU), MCPS(Dermatology and Venereology)</span><span class="zv-degree-pill">MBBS</span><span class="zv-degree-pill">FRCP-Fellowship from Royal College of Physicians and Surgeons of Glasgow, United Kingdom</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01766662888">&#128222; 01766662888</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801766662888?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/m_16cb669d36.jpg" alt="Dr. Lubna Khondker" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Lubna Khondker</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Dermatologist / Skin Specialist in Bangladesh</p><p>MBBS, FRCP(UK), MACP(USA), FCPS (Dermatology and Venereology), MPH(NIPSOM), DDV (BSMMU), MCPS(Dermatology and Venereology) Dermatology and Venereology, Allergy, Cosmetic and Laser Specialist Associate Professor, Department of Dermatology and Venereology Bangabandhu Sheikh Mujib Medical University (BSMMU), Dhaka BMDC Reg No: A26280 Experience: 28 years</p><p>Dr. Lubna Khondker has been working as Associate Professor, Department of Dermatology and Venereology at Bangabandhu Sheikh Mujib Medical University (BSMMU), which is a postgraduate medical university at Dhaka, Bangladesh. She is well reputed as one of the best dermatologist and dermatosurgeon of Bangladesh. She has a brilliant record both academically and professionally. She is highly qualified dermatologist, treating patients having diseases of skin, hair and nail issues. She has records of proficiently managing exceptionally difficult and complicated referred patients of clinical dermatology in Bangladesh. She has qualified FCPS and MCPS in Dermatology and Venereology from Bangladesh College of Physicians and Surgeons (BCPS), Diploma in Dermatology and Venereology(DDV) from Bangabandhu Sheikh Mujib Medical University (BSMMU) and Master of Public health (MPH) from National Institute of Preventive and Social Medicine(NIPSOM), under University of Dhaka, Bangladesh. She has also achieved FRCP from Royal College of Physicians and Surgeons of Glasgow, United Kingdom(UK) and MACP from American College of Physicians(ACP) in USA.</p><p>01. Diseases of the Skin 02. ⁠Diseases of the Hair 03. Diseases of the Nails 04. ⁠Sexually Transmitted Infections 05. Sexual disorders 06. Disorders of the Mucous membranes 07. Aesthetic procedures</p><p>LabAid Ltd (Diagnostic), Mirpur Plot: 9, Section 1, Block: B, Mirpur 1, Dhaka</p><p>Plot: 9, Section 1, Block: B, Mirpur 1, Dhaka Visiting Hour: 07 pm to 9 pm (Except Friday) Phone for Serial: 02-48038668-71, 01766661602-3</p><p>Associate Professor Dr. Lubna Khondker is a renowned and one of the most prominent and skilled dermatologist in Dhaka, Bangladesh. If you are looking to see one of the best dermatologists in Bangladesh, we are here to help. She is known for her Dermatology and Venereology, Allergy, Cosmetic, Sexual Medicine treatments and multiple kinds of Laser treatments alongside quick appointments and timely solutions.</p><p>LabAid Ltd (Diagnostic), Mirpur Aalok healthcare &amp; Hospital Ltd</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/gallery_1.jpg" alt="Dr. Lubna Khondker clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/gallery_2.jpg" alt="Dr. Lubna Khondker clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/gallery_3.jpg" alt="Dr. Lubna Khondker clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Dr. Lubna Khondker a renowned and skilled dermatologist in Dhaka, Bangladesh. If you are looking to see one of the best dermatologists in Dhaka Bangladesh, we are here to help. She is known for her Dermatology and Venereology, Allergy, Cosmetic, Sexual Medicine treatments and multiple kinds of Laser treatments alongside quick appointments and timely solutions.</span></li><li><span class="edu-bullet"></span><span>FRCP-Fellowship from Royal College of Physicians and Surgeons of Glasgow, United Kingdom</span></li><li><span class="edu-bullet"></span><span>Membership from American College of Physicians(ACP) in USA.</span></li><li><span class="edu-bullet"></span><span>Fellowship in Dermatology and Venereology from Bangladesh College of Physicians and Surgeons (BCPS).</span></li><li><span class="edu-bullet"></span><span>Master of Public health (MPH) from National Institute of Preventive and Social Medicine(NIPSOM), under University of Dhaka, Bangladesh.</span></li><li><span class="edu-bullet"></span><span>Diploma in Dermatology and Venereology(DDV) from Bangabandhu Sheikh Mujib Medical University (BSMMU)</span></li><li><span class="edu-bullet"></span><span>Membership in Dermatology and Venereology from Bangladesh College of Physicians and Surgeons (BCPS).</span></li><li><span class="edu-bullet"></span><span>Moreover, she also regularly presents her studies in diversified national and international conferences of highly esteemed Medical Associations.</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/m_4dc461fba3.jpg" alt="Best Dermatologist in Dhaka Bangladesh" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/m_732b16760c.jpg" alt="Dr. Lubna Khondker" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/m_fa5861a501.jpg" alt="Dr. Lubna Khondker" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <h2 class="zv-h2">Best Dermatologist In Dhaka Bangladesh</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Make An Appointment</a><a class="zv-btn zv-btn-outline" href="#chambers">Learn More</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/m_5dcb66d93d.jpg" alt="Dr. Lubna Khondker" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>Make An Appointment</p></article></div>
+            </div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <h2 class="zv-h2">Associate Professor Dr. Lubna Khondker</h2><div class="zv-prose"><p>MBBS, FRCP(UK), MACP(USA), FCPS (Dermatology and Venereology), MPH(NIPSOM), DDV (BSMMU), MCPS(Dermatology and Venereology) Dermatology and Venereology, Allergy, Cosmetic and Laser Specialist Associate Professor, Department of Dermatology and Venereology Bangabandhu Sheikh Mujib Medical University (BSMMU), Dhaka BMDC Reg No: A26280 Experience: 28 years</p></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Make An Appointment</a><a class="zv-btn zv-btn-outline" href="#chambers">Learn More</a></div><div class="zv-grid-3"><article class="zv-card"><p>Make An Appointment</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Educational Qualification</h2>
+            </div>
+            
+            </div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-grid-3"><article class="zv-card"><p>FRCP-Fellowship from Royal College of Physicians and Surgeons of Glasgow, United Kingdom</p></article><article class="zv-card"><p>Membership from American College of Physicians(ACP) in USA.</p></article><article class="zv-card"><p>Fellowship in Dermatology and Venereology from Bangladesh College of Physicians and Surgeons (BCPS).</p></article><article class="zv-card"><p>Master of Public health (MPH) from National Institute of Preventive and Social Medicine(NIPSOM), under University of Dhaka, Bangladesh.</p></article><article class="zv-card"><p>Diploma in Dermatology and Venereology(DDV) from Bangabandhu Sheikh Mujib Medical University (BSMMU)</p></article><article class="zv-card"><p>Membership in Dermatology and Venereology from Bangladesh College of Physicians and Surgeons (BCPS).</p></article></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">All Your Skin Treatment Needs At One Place</h2>
+            </div>
+            
+            </div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">Acne</div><h2 class="zv-h2">Special Interest</h2>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/m_c6b8d135a8.jpg" alt="Best Dermatologist in Dhaka Bangladesh" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>Play The Video</p></article></div>
+            </div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Hair Disorders-Alopecia (Hair loss)</div><div class="zv-grid-2"><article class="zv-card"><p>Hair Disorders-Alopecia (Hair loss)</p></article><article class="zv-card"><p>Erectile dysfunction</p></article></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Oral ulcer</div><div class="zv-grid-3"><article class="zv-card"><p>LASER for facial pigmentation</p></article></div></div></section><section id="sec-10" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-eyebrow">06. Disorders of the Mucous membranes 07. Aesthetic procedures</div><h2 class="zv-h2">Our Main Service</h2><div class="zv-prose"><p>01. Diseases of the Skin 02. ⁠Diseases of the Hair 03. Diseases of the Nails 04. ⁠Sexually Transmitted Infections 05. Sexual disorders 06. Disorders of the Mucous membranes 07. Aesthetic procedures</p><p>Quick appointments and timely solutions.</p><p>LabAid Ltd (Diagnostic), Mirpur Plot: 9, Section 1, Block: B, Mirpur 1, Dhaka</p><p>Get One Step Ahead Of Your Treatment</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Start Now</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Book An Appointment</h3><p>Start Now</p></article></div></div></section><section id="sec-11" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">LabAid Ltd (Diagnostic), Mirpur</h2><div class="zv-prose"><p>Plot: 9, Section 1, Block: B, Mirpur 1, Dhaka Visiting Hour: 07 pm to 9 pm (Except Friday) Phone for Serial: 02-48038668-71, 01766661602-3</p></div>
+            </div>
+            
+            </div></section><section id="sec-12" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/m_e56494fcf5.jpg" alt="Dr. Lubna Khondker" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/058-skinspecialistdrlubnakhondker-com/m_93222eab4d.jpg" alt="Best Dermatologist in Dhaka Bangladesh" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-13" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Get One Step Ahead Of Your Treatment</h2><div class="zv-prose"><p>Associate Professor Dr. Lubna Khondker is a renowned and one of the most prominent and skilled dermatologist in Dhaka, Bangladesh. If you are looking to see one of the best dermatologists in Bangladesh, we are here to help. She is known for her Dermatology and Venereology, Allergy, Cosmetic, Sexual Medicine treatments and multiple kinds of Laser treatments alongside quick appointments and timely solutions.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Make An Appointment</a></div>
+            </div>
+            
+            </div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Lubna Khondker.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>01. Skin</h3>
-              <p>Play The Video Acne scars Vitiligo Dandruff/Seborrheic Dermatitis Psoriasis Fungal infection Cosmetic dermatology Clinical Dermatology Pediatric dermatology Drug reaction Blistering disease Skin cancers</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>02. Hair</h3>
-              <p>Hair Disorders-Alopecia (Hair loss) Hair Treatments Procedures for Hair Restoration Non-Surgical Hair Regrowth Treatments Premature graying of hair Hirsutism ( Excessive hair growth for female)</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>03. Sexual Disorder and Sexually Trasmitted Infection</h3>
-              <p>Erectile dysfunction Premature ejaculation Gonorrhoea Syphilis</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>04. Mucous Membrane</h3>
-              <p>Oral ulcer Genital Ulcer Drug reaction</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>05. Nail Disease</h3>
-              <p>Paronychia Nail dystrophy Nail discoloration Broken nails</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>06. Aesthetic Procedures</h3>
-              <p>LASER for facial pigmentation Scar Reduction, Tattoo Removal Mole removal Skin tags Acne scars Hair removal Chemical peels for -acne, anti-aging, glow, pigmentation, freckles PRP for hair loss treatment Mesotherapy</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Our Main Service</h3>
-              <p>01. Diseases of the Skin 02. ⁠Diseases of the Hair 03. Diseases of the Nails 04. ⁠Sexually Transmitted Infections 05. Sexual disorders 06. Disorders of the Mucous membranes 07. Aesthetic procedures</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Our Facilities</h3>
-              <p>Quick appointments and timely solutions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Book an appointment</h3>
-              <p>01766662888</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Call Us</h3>
-              <p>01766662888</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Email Us</h3>
-              <p>lubnaderma@gmail.com</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Play The Video</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Address</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Our Service</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Professional Statement</h3><p>MBBS, FRCP(UK), MACP(USA), FCPS (Dermatology and Venereology), MPH(NIPSOM), DDV (BSMMU), MCPS(Dermatology and Venereology) Dermatology and Venereology, Allergy, Cosmetic and Laser Specialist Associate Professor, Department of Dermatology and Venereology Bangabandhu Sheikh Mujib Medical University (BSMMU), Dhaka BMDC Reg No: A26280 Experience: 28 years</p></div><div class="zv-chamber-box"><h3>Our Location</h3><p>LabAid Ltd (Diagnostic), Mirpur Plot: 9, Section 1, Block: B, Mirpur 1, Dhaka</p></div><div class="zv-chamber-box"><h3>Address</h3><p>LabAid Ltd (Diagnostic), Mirpur Plot: 9, Section 1, Block: B, Mirpur 1, Dhaka</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01766662888">&#128222; 01766662888</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:0248038668">&#128222; 02-48038668</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01766661602">&#128222; 01766661602</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Professional Statement</h3>
-              <p>MBBS, FRCP(UK), MACP(USA), FCPS (Dermatology and Venereology), MPH(NIPSOM), DDV (BSMMU), MCPS(Dermatology and Venereology) Dermatology and Venereology, Allergy, Cosmetic and Laser Specialist Associate Professor, Department of Dermatology and Venereology Bangabandhu Sheikh Mujib Medical University (BSMMU), Dhaka BMDC Reg No: A26280 Experience: 28 years</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01766662888">&#128222; 01766662888</a><a class="btn btn-outline btn-sm" href="tel:0248038668">&#128222; 02-48038668</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Our Location</h3>
-              <p>LabAid Ltd (Diagnostic), Mirpur Plot: 9, Section 1, Block: B, Mirpur 1, Dhaka</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01766662888">&#128222; 01766662888</a><a class="btn btn-outline btn-sm" href="tel:0248038668">&#128222; 02-48038668</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Address</h3>
-              <p>LabAid Ltd (Diagnostic), Mirpur Plot: 9, Section 1, Block: B, Mirpur 1, Dhaka</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01766662888">&#128222; 01766662888</a><a class="btn btn-outline btn-sm" href="tel:0248038668">&#128222; 02-48038668</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Lubna Khondker&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Lubna Khondker" data-wa="https://wa.me/8801766662888?text=Assalamu Alaikum, I would like to book an appointment." data-phone="01766662888">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Professional Statement">Professional Statement</option><option value="Our Location">Our Location</option><option value="Address">Address</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Professional Statement">Professional Statement</option><option value="Our Location">Our Location</option><option value="Address">Address</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:01766662888">&#128222; 01766662888</a><a class="phone-chip" href="tel:0248038668">&#128222; 02-48038668</a><a class="phone-chip" href="tel:01766661602">&#128222; 01766661602</a><a class="phone-chip" href="mailto:lubnaderma@gmail.com">&#9993; lubnaderma@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Best Dermatologist in Dhaka Bangladesh</h3><p>Professional Statement</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Associate Professor Dr. Lubna Khondker</h3><p>MBBS, FRCP(UK), MACP(USA), FCPS (Dermatology and Venereology), MPH(NIPSOM), DDV (BSMMU), MCPS(Dermatology and Venereology) Dermatology and Venereology, Allergy, Cosmetic and Laser Specialist Associate Professor, Department of Dermatology and Venereology Bangabandhu Sheikh Mujib Medical University (BSMMU), Dhaka BMDC Reg No: A26280 Experience: 28 years</p><p>Dr. Lubna Khondker has been working as Associate Professor, Department of Dermatology and Venereology at Bangabandhu Sheikh Mujib Medical University (BSMMU), which is a postgraduate medical university at Dhaka, Bangladesh. She is well reputed as one of the best dermatologist and dermatosurgeon of Bangladesh. She has a brilliant record both academically and professionally. She is highly qualified dermatologist, treating patients having diseases of skin, hair and nail issues. She has records of proficiently managing exceptionally difficult and complicated referred patients of clinical dermatology in Bangladesh. She has qualified FCPS and MCPS in Dermatology and Venereology from Bangladesh College of Physicians and Surgeons (BCPS), Diploma in Dermatology and Venereology(DDV) from Bangabandhu Sheikh Mujib Medical University (BSMMU) and Master of Public health (MPH) from National Institute of Preventive and Social Medicine(NIPSOM), under University of Dhaka, Bangladesh. She has also achieved FRCP from Royal College of Physicians and Surgeons of Glasgow, United Kingdom(UK) and MACP from American College of Physicians(ACP) in USA.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Special Interest</h3><p>Dandruff/Seborrheic Dermatitis</p><p>Pediatric dermatology</p><p>Hair Disorders-Alopecia (Hair loss)</p><p>Procedures for Hair Restoration</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">LabAid Ltd (Diagnostic), Mirpur</h3><p>Plot: 9, Section 1, Block: B, Mirpur 1, Dhaka Visiting Hour: 07 pm to 9 pm (Except Friday) Phone for Serial: 02-48038668-71, 01766661602-3</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Lubna Khondker</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Dermatology &amp; Venereology (চর্মরোগ)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 01766662888 / 02-48038668</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Lubna Khondker</h3>
+          <div style="font-size:14px;color:#94a3b8;">Dermatology &amp; Venereology (চর্মরোগ)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 01766662888 / 02-48038668</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://skinspecialistdrlubnakhondker.com" target="_blank" rel="noopener">Original Site (skinspecialistdrlubnakhondker.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://skinspecialistdrlubnakhondker.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (skinspecialistdrlubnakhondker.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Lubna Khondker. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:01766662888">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801766662888?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

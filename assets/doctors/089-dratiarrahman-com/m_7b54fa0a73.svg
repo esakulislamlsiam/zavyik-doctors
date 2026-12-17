@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="100%" height="100%">
+  <defs>
+    <style>
+      .title { font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; font-weight: 800; fill: #ffffff; font-size: 46px; }
+      .text-item { font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; font-weight: 700; fill: #2c3e38; font-size: 38px; }
+      .subtext { font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; font-weight: 700; fill: #2c3e38; font-size: 36px; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="500" fill="#ffffff" rx="24" />
+
+  <!-- Green Top Pill Badge: Dr. Md. Atiar Rahman -->
+  <rect x="50" y="55" width="670" height="105" rx="52" fill="#1b6348" />
+  <text x="85" y="125" class="title">Dr. Md. Atiar Rahman</text>
+
+  <!-- Item 1: MBBS (Dhaka), DCH (Dhaka) -->
+  <g transform="translate(60, 205)">
+    <!-- Bullet Icon -->
+    <circle cx="12" cy="10" r="5" fill="#1b6348" />
+    <circle cx="28" cy="10" r="5" fill="#1b6348" />
+    <rect x="42" y="7" width="34" height="6" rx="3" fill="#1b6348" />
+    <circle cx="12" cy="28" r="5" fill="#1b6348" />
+    <circle cx="28" cy="28" r="5" fill="#1b6348" />
+    <rect x="42" y="25" width="34" height="6" rx="3" fill="#1b6348" />
+    
+    <text x="96" y="28" class="text-item">MBBS (Dhaka), DCH (Dhaka)</text>
+  </g>
+
+  <!-- Item 2: Assistant professor, pediatrics Department BSMMU (PG Hospital) Dhaka -->
+  <g transform="translate(60, 290)">
+    <!-- Bullet Icon -->
+    <circle cx="12" cy="10" r="5" fill="#1b6348" />
+    <circle cx="28" cy="10" r="5" fill="#1b6348" />
+    <rect x="42" y="7" width="34" height="6" rx="3" fill="#1b6348" />
+    <circle cx="12" cy="28" r="5" fill="#1b6348" />
+    <circle cx="28" cy="28" r="5" fill="#1b6348" />
+    <rect x="42" y="25" width="34" height="6" rx="3" fill="#1b6348" />
+
+    <text x="96" y="26" class="subtext">Assistant professor, pediatrics Department</text>
+    <text x="96" y="68" class="subtext">BSMMU (PG Hospital) Dhaka</text>
+  </g>
+
+  <!-- Item 3: Mobile: 01552-417057 -->
+  <g transform="translate(60, 420)">
+    <!-- Bullet Icon -->
+    <circle cx="12" cy="10" r="5" fill="#1b6348" />
+    <circle cx="28" cy="10" r="5" fill="#1b6348" />
+    <rect x="42" y="7" width="34" height="6" rx="3" fill="#1b6348" />
+    <circle cx="12" cy="28" r="5" fill="#1b6348" />
+    <circle cx="28" cy="28" r="5" fill="#1b6348" />
+    <rect x="42" y="25" width="34" height="6" rx="3" fill="#1b6348" />
+
+    <text x="96" y="28" class="text-item">Mobile: 01552-417057</text>
+  </g>
+</svg>

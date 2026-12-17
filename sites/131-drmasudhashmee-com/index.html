@@ -7,355 +7,160 @@
   <meta name="description" content="International Fellowship Trained (UK)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0369a1;
-      --accent-dark: #075985;
-      --accent-soft: #f0f9ff;
-      --accent-rgb: 3, 105, 161;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(46, 46, 46);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(97, 94, 252);
+      --site-accent-fg: #ffffff;
+      --site-radius: 50px;
+      --site-card-radius: 16px;
+      --site-font-body: Rubik, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Saira, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #131 &bull; Source: drmasudhashmee.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#131 &bull; Original Design Preserved &amp; Upgraded from drmasudhashmee.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drmasudhashmee.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drmasudhashmee.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.H</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Masud Hashmee</div>
-          <div class="brand-spec">Ophthalmology (Eye Specialist) &bull; চক্ষু</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.H</div>
+        <div>
+          <div class="zv-brand-name">Dr. Masud Hashmee</div>
+          <div class="zv-brand-spec">Ophthalmology (Eye Specialist) &bull; চক্ষু</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#sec-0">Home</a><a href="#sec-1">About</a><a href="#chambers">Chambers</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801726277777">Call +8801726277777</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801726277777">+8801726277777</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">চক্ষু &bull; Ophthalmology (Eye Specialist)</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Masud Hashmee</p>
-          <h1 class="hero-title">Dr. Masud Hashmee</h1>
-          <p class="hero-designation">Dr. Masud Hashmee — Vitreo-Retina &amp; Phaco Surgeon</p>
-          <div class="degree-tags"><span class="degree-tag">International Fellowship Trained (UK)</span><span class="degree-tag">Md. Nazrul Islam Chowdhury</span><span class="degree-tag">Dr. Masud Hashmee is a Senior Consultant Vitreo-Retina &amp; Phaco Surgeon with 20+ years of experience. International Fellowship trained at Moorfields Eye Hospital, London — a pioneer in Diabetic Retina care in Bangladesh.</span><span class="degree-tag">One of Bangladesh&#x27;s most trusted retina specialists, widely recognized for advanced retina surgery, expert cataract care, and international fellowship training from world-renowned institutions.</span></div>
-          <p class="hero-sub">International Fellowship Trained (UK)</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801726277777">&#128222; Call Serial: +8801726277777</a><a class="btn btn-whatsapp" href="https://wa.me/8801726277777" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Ophthalmology (Eye Specialist) (চক্ষু)</span><span><strong>Primary Chamber:</strong> Advanced Tech</span><span><strong>Email:</strong> info@drmasudhashmee.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/131-drmasudhashmee-com/portrait.png" alt="Dr. Masud Hashmee" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.H</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Masud Hashmee</div>
-              <div class="portrait-caption-sub">Ophthalmology (Eye Specialist)</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(46, 46, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Image Gallery Video Gallery</div><h1 class="zv-h1">Dr. Masud Hashmee</h1><div class="zv-degrees"><span class="zv-degree-pill">International Fellowship Trained (UK)</span><span class="zv-degree-pill">Md. Nazrul Islam Chowdhury</span><span class="zv-degree-pill">Dr. Masud Hashmee is a Senior Consultant Vitreo-Retina &amp; Phaco Surgeon with 20+ years of experience. International Fellowship trained at Moorfields Eye Hospital, London — a pioneer in Diabetic Retina care in Bangladesh.</span><span class="zv-degree-pill">One of Bangladesh&#x27;s most trusted retina specialists, widely recognized for advanced retina surgery, expert cataract care, and international fellowship training from world-renowned institutions.</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801726277777">&#128222; +8801726277777</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801726277777" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div><div class="zv-multi-imgs"><img src="../../assets/doctors/131-drmasudhashmee-com/portrait.png" alt="Dr. Masud Hashmee" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(46, 46, 46);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">EXPERT Phaco Surgeon</div><h2 class="zv-h2">Dr. Masud Hashmee</h2><div class="zv-prose"><p>A pioneer Diabetic Retina Specialist with 20+ years of clinical authority. Expert in advanced Phaco surgery (Cataract) and micro-surgical retina repair. Trained at the world-renowned Moorfields Eye Hospital, London.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="https://wa.me/8801726277777">Get Appointment</a><a class="zv-btn zv-btn-primary" href="tel:+8801726277777">Call Chamber</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/131-drmasudhashmee-com/m_b7d72cfe7e.png" alt="Dr. Masud Hashmee — Vitreo-Retina &amp; Phaco Surgeon" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Masud Hashmee</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>A pioneer Diabetic Retina Specialist with 20+ years of clinical authority. Expert in advanced Phaco surgery (Cataract) and micro-surgical retina repair. Trained at the world-renowned Moorfields Eye Hospital, London.</p><p>Expert surgical care for complex retinal issues including detachment and diabetic cases.</p><p>Advanced stitchless cataract removal techniques for safe and rapid vision recovery.</p><p>Specialized screening and management for patients at risk of diabetic retinopathy.</p><p>When searching for the best eye doctor in Dhaka , patients trust Dr. Masud Hashmee for his patient-centered approach to complex eye conditions. As a leading retina specialist in Dhaka , he combines extensive experience with advanced technology to ensure the highest quality treatment. Our eye care center at Malibagh, Dhaka , is the premier destination for anyone needing specialized retinal surgery, modern phaco cataract surgery, or comprehensive management of diabetic retinopathy. We are committed to protecting your sight with personalized care.</p><p>A leading retina specialist in Dhaka for advanced phaco and vitrectomy surgery.</p><p>Modern lasers and advanced diagnostics for precise treatment of diabetic retinopathy.</p><p>From advanced retinal surgery to diabetic eye care management, Dr. Masud Hashmee provides a full spectrum of expert eye care solutions in Dhaka.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/131-drmasudhashmee-com/gallery_1.jpg" alt="Dr. Masud Hashmee clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/131-drmasudhashmee-com/gallery_2.jpg" alt="Dr. Masud Hashmee clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/131-drmasudhashmee-com/gallery_3.jpg" alt="Dr. Masud Hashmee clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Saturday – Thursday 10:30 AM – 9:00 PM</span></li><li><span class="edu-bullet"></span><span>Call Now : 01726277777</span></li><li><span class="edu-bullet"></span><span>Follow Us -</span></li><li><span class="edu-bullet"></span><span>Schedule Now</span></li><li><span class="edu-bullet"></span><span>Advanced training from world-class institutions across the globe</span></li><li><span class="edu-bullet"></span><span>London, UK • 2019</span></li><li><span class="edu-bullet"></span><span>Higher Training in Advanced Ophthalmology &amp; Retina Surgery</span></li><li><span class="edu-bullet"></span><span>United Kingdom • 2007</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-2"><article class="zv-card"><p>Diabetic Retinopathy Expert</p></article><article class="zv-card"><p>2,000+ Retina Surgeries</p></article><article class="zv-card"><p>Moorfields UK Trained</p></article><article class="zv-card"><p>Advanced Phaco Surgery</p></article></div>
+            </div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(46, 46, 46);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">SPECIALIZED CARE</div><h2 class="zv-h2">Our Expert Services</h2>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>Advanced Retinal Surgery</h3><p>Expert surgical care for complex retinal issues including detachment and diabetic cases.</p></article></div>
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(46, 46, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">ABOUT DR MASUD HASHMEE - EYE SPECIALIST</div><h2 class="zv-h2">The Best Eye Doctor In Dhaka For Specialized Retina &amp; Cataract Surgery</h2><div class="zv-prose"><p>When searching for the best eye doctor in Dhaka, patients trust Dr. Masud Hashmee for his patient-centered approach to complex eye conditions. As a leading retina specialist in Dhaka, he combines extensive experience with advanced technology to ensure the highest quality treatment. Our eye care center at Malibagh, Dhaka, is the premier destination for anyone needing specialized retinal surgery, modern phaco cataract surgery, or comprehensive management of diabetic retinopathy. We are committed to protecting your sight with personalized care.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">READ MORE</a><a class="zv-btn zv-btn-outline" href="#chambers">OPERATION THEATRE</a></div><div class="zv-grid-3"><article class="zv-card"><p>ABOUT DR MASUD HASHMEE - EYE SPECIALIST</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(46, 46, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">OUR SPECIALIZED SERVICES</div><h2 class="zv-h2">Best Eye Specialist &amp; Phaco Surgeon In Dhaka</h2><div class="zv-prose"><p>From advanced retinal surgery to diabetic eye care management, Dr. Masud Hashmee provides a full spectrum of expert eye care solutions in Dhaka.</p></div><div class="zv-grid-3"><article class="zv-card"><p>OUR SPECIALIZED SERVICES</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(46, 46, 46);"><div class="zv-wrap">
+            </div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(241, 241, 255);--sec-fg:rgb(46, 46, 46);"><div class="zv-wrap">
+            <div class="zv-centered">
+              
+            </div>
+            
+            </div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(46, 46, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">WHY CHOOSE US - DR MASUD HASHMEE</div><h2 class="zv-h2">Your Vision Deserves Care From The Best Eye Doctor In Dhaka</h2><div class="zv-prose"><p>At our Malibagh eye clinic, we combine expert knowledge, cutting-edge technology, and a compassionate approach to deliver the highest quality eye care.</p></div><div class="zv-grid-2"><article class="zv-card"><p>WHY CHOOSE US - DR MASUD HASHMEE</p></article><article class="zv-card"><h3>Advanced Tech</h3><p>We use state-of-the-art diagnostic, laser, and surgical equipment for precise treatment.</p></article></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(241, 241, 255);--sec-fg:rgb(46, 46, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">TESTIMONIALS</div><h2 class="zv-h2">What Patients Say About The Best Eye Doctor In Dhaka</h2><div class="zv-prose"><p>The numbers reflect our commitment to excellence. We are dedicated to providing the highest standard of care and achieving the best possible outcomes for every patient who trusts us with their vision.</p></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(46, 46, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">SEND</div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">SEND</a></div><div class="zv-grid-2"><article class="zv-card"><p>Email Address</p></article><article class="zv-card"><p>Appointment Date</p></article><article class="zv-card"><h3>Gemcon Business Center 255, New Circular Road, Malibagh</h3></article><article class="zv-card"><h3>+ 88 01726277777​</h3><p>CALL 24/7 ANYTIME</p></article></div></div></section><section id="sec-10" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(46, 46, 46);"><div class="zv-wrap">
+            <div class="zv-prose"><p>Dr. Masud Hashmee is a Senior Consultant Vitreo-Retina &amp; Phaco Surgeon with 20+ years of experience. International Fellowship trained at Moorfields Eye Hospital, London — a pioneer in Diabetic Retina care in Bangladesh.</p><p>© 2026 Dr. Masud Hashmee. All Rights Reserved.</p><p>Designed &amp; Developed by Bongo IT Solution</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801726277777">+880 1726 277777</a></div><div class="zv-grid-2"><article class="zv-card"><p>Diabetic Retinopathy</p></article><article class="zv-card"><p>PHONE / WHATSAPP</p></article><article class="zv-card"><p>EMAIL info@drmasudhashmee.com</p></article><article class="zv-card"><p>BLOG English | বাংলা</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Masud Hashmee.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Advanced Retinal Surgery</h3>
-              <p>Expert surgical care for complex retinal issues including detachment and diabetic cases.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Modern Phaco Surgery</h3>
-              <p>Advanced stitchless cataract removal techniques for safe and rapid vision recovery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Diabetic Eye Care</h3>
-              <p>Specialized screening and management for patients at risk of diabetic retinopathy.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Laser &amp; Injections</h3>
-              <p>Precision laser treatments and vital injections to effectively manage retinal diseases.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Surgical Care</h3>
-              <p>A leading retina specialist in Dhaka for advanced phaco and vitrectomy surgery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Laser &amp; Scans</h3>
-              <p>Modern lasers and advanced diagnostics for precise treatment of diabetic retinopathy.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Tailored Care</h3>
-              <p>A trusted name on the Bangladesh Eye Hospital doctor list for tailored care plans.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Retinal Surgery</h3>
-              <p>Expert care in Dhaka for diabetic retinopathy, retinal detachment, and macular degeneration. Your vision is our priority.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Phaco Surgery</h3>
-              <p>Advanced phacoemulsification cataract surgery for clear vision. We use safe, quick, and effective modern techniques.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Laser</h3>
-              <p>Offering advanced laser procedures like PRP, Focal, Barrage, Grid, and YAG Laser for a wide range of eye conditions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>ROP</h3>
-              <p>Targeted eye injections including Avastin, Lucentis, and Eylea to effectively treat retinal diseases and protect sight.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Eye njections</h3>
-              <p>Comprehensive screening and expert management to prevent vision loss from diabetes-related eye damage issues.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Diabetic Retinopathy</h3>
-              <p>Specialized screening and timely management for premature infants to detect and treat ROP early, ensuring lifelong vision.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Expert Surgery</h3>
-              <p>A leading retina specialist and phaco surgeon in Dhaka with a history of successful outcomes.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Specialist Care</h3>
-              <p>Offering advanced lasers, injections, and care for conditions like diabetic retinopathy.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Patient Care</h3>
-              <p>You will receive a compassionate, personalized approach with a treatment plan tailored to you.</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(46, 46, 46);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Advanced Tech</h3><p>We use state-of-the-art diagnostic, laser, and surgical equipment for precise treatment.</p></div><div class="zv-chamber-box"><h3>ICO Certification</h3><p>International Council of Ophthalmology, United Kingdom</p></div><div class="zv-chamber-box"><h3>Higher Training – Moorfields Eye Hospital</h3><p>London, United Kingdom</p></div><div class="zv-chamber-box"><h3>Founder Director</h3><p>Bangladesh Eye Hospital Malibagh, Dhaka</p></div><div class="zv-chamber-box"><h3>Bangladesh Eye Hospital</h3><p>Malibagh, Dhaka Location 255, New Circular Road, Malibagh, Dhaka, Bangladesh Chamber Timings Sat – Thu: 10:00 AM – 1:00 PM Sat – Thu: 5:00 PM – 8:00 PM Friday Closed WhatsApp</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801726277777">&#128222; +8801726277777</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Advanced Tech</h3>
-              <p>We use state-of-the-art diagnostic, laser, and surgical equipment for precise treatment.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801726277777">&#128222; +8801726277777</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>ICO Certification</h3>
-              <p>International Council of Ophthalmology, United Kingdom</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801726277777">&#128222; +8801726277777</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Higher Training – Moorfields Eye Hospital</h3>
-              <p>London, United Kingdom</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801726277777">&#128222; +8801726277777</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Founder Director</h3>
-              <p>Bangladesh Eye Hospital Malibagh, Dhaka</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801726277777">&#128222; +8801726277777</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Bangladesh Eye Hospital</h3>
-              <p>Malibagh, Dhaka Location 255, New Circular Road, Malibagh, Dhaka, Bangladesh Chamber Timings Sat – Thu: 10:00 AM – 1:00 PM Sat – Thu: 5:00 PM – 8:00 PM Friday Closed WhatsApp</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801726277777">&#128222; +8801726277777</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Eye Checkup</h3>
-              <p>Detailed diagnostic exams to detect and prevent vision-related issues early.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801726277777">&#128222; +8801726277777</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Masud Hashmee&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Masud Hashmee" data-wa="https://wa.me/8801726277777" data-phone="+8801726277777">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Advanced Tech">Advanced Tech</option><option value="ICO Certification">ICO Certification</option><option value="Higher Training – Moorfields Eye Hospital">Higher Training – Moorfields Eye Hospital</option><option value="Founder Director">Founder Director</option><option value="Bangladesh Eye Hospital">Bangladesh Eye Hospital</option><option value="Eye Checkup">Eye Checkup</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Advanced Tech">Advanced Tech</option><option value="ICO Certification">ICO Certification</option><option value="Higher Training – Moorfields Eye Hospital">Higher Training – Moorfields Eye Hospital</option><option value="Founder Director">Founder Director</option><option value="Bangladesh Eye Hospital">Bangladesh Eye Hospital</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801726277777">&#128222; +8801726277777</a><a class="phone-chip" href="mailto:info@drmasudhashmee.com">&#9993; info@drmasudhashmee.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Still have questions?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Our support team is ready to assist you. Send us a message for quick help.</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Senior Consultant — Vitreo-Retina &amp; Phaco Surgeon</h3><p>A pioneer Diabetic Retina Specialist with 20+ years of clinical authority. Expert in advanced Phaco surgery (Cataract) and micro-surgical retina repair. Trained at the world-renowned Moorfields Eye Hospital, London.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Best Eye Specialist &amp; Phaco Surgeon in Dhaka</h3><p>From advanced retinal surgery to diabetic eye care management, Dr. Masud Hashmee provides a full spectrum of expert eye care solutions in Dhaka.</p><p>Expert care in Dhaka for diabetic retinopathy, retinal detachment, and macular degeneration. Your vision is our priority.</p><p>Advanced phacoemulsification cataract surgery for clear vision. We use safe, quick, and effective modern techniques.</p><p>Offering advanced laser procedures like PRP, Focal, Barrage, Grid, and YAG Laser for a wide range of eye conditions.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">WHAT OUR PATIENTS SAY</h3><p>See why patients trust our retina &amp; phaco surgeon as the best eye doctor in Dhaka for their vision.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Musician, Reciter and Presenter President, Voice Star Avarit Parishad</h3><p>WHY CHOOSE US - Dr masud Hashmee</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Masud Hashmee</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Ophthalmology (Eye Specialist) (চক্ষু)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801726277777</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Masud Hashmee</h3>
+          <div style="font-size:14px;color:#94a3b8;">Ophthalmology (Eye Specialist) (চক্ষু)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801726277777</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/eyespecialistdr.masudhashmee" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.youtube.com/@DrMasudHashmeeEyeSpecialist/videos" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://drmasudhashmee.com" target="_blank" rel="noopener">Original Site (drmasudhashmee.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drmasudhashmee.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drmasudhashmee.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Masud Hashmee. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801726277777">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801726277777" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

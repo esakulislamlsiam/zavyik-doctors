@@ -7,315 +7,182 @@
   <meta name="description" content="Prof. Dr. Israt Jahan Ila is an experienced infertility specialist and gynaecologist in Dhaka, providing infertility treatment, IVF, IUI, ICSI and fertility care.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #be185d;
-      --accent-dark: #9d174d;
-      --accent-soft: #fdf2f8;
-      --accent-rgb: 190, 24, 93;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(0, 0, 0);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(144, 39, 142);
+      --site-accent-fg: #ffffff;
+      --site-radius: 3px;
+      --site-card-radius: 16px;
+      --site-font-body: "Open Sans", Helvetica, Arial, Lucida, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Montserrat, Helvetica, Arial, Lucida, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #053 &bull; Source: drisratjahanila.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#053 &bull; Original Design Preserved &amp; Upgraded from drisratjahanila.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drisratjahanila.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drisratjahanila.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.I</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. Israt Jahan Ila</div>
-          <div class="brand-spec">Infertility &amp; IVF &bull; ইনফার্টিলিটি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/053-drisratjahanila-com/m_b719253849.jpg" alt="Prof. Dr. Israt Jahan Ila" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.I</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. Israt Jahan Ila</div>
+          <div class="zv-brand-spec">Infertility &amp; IVF &bull; ইনফার্টিলিটি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#chambers">+8801958030009</a><a href="#chambers">+8801958030008</a><a href="#top">Home</a><a href="#chambers">Dr. Israt Jahan Ila</a><a href="#sec-3">IVF &amp; Fertility Treatments</a><a href="#chambers">Gynaecology</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801958030009">Call +8801958030009</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801958030009">+8801958030009</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">ইনফার্টিলিটি &bull; Infertility &amp; IVF</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. Israt Jahan Ila</p>
-          <h1 class="hero-title">Prof. Dr. Israt Jahan Ila</h1>
-          <p class="hero-designation">Prof. Dr. Israt Jahan Ila | Infertility Specialist in Dhaka</p>
-          <div class="degree-tags"><span class="degree-tag">MBBS, FCPS, MPH</span><span class="degree-tag">FACS (America), FMAS (India)</span><span class="degree-tag">Dr. Israt Jahan Ila graduated from Mymensingh Medical College in 1997. She obtained her FCPS degree in 2007.</span><span class="degree-tag">The Fellow of College of Physicians and Surgeons (FCPS)</span></div>
-          <p class="hero-sub">Prof. Dr. Israt Jahan Ila is an experienced infertility specialist and gynaecologist in Dhaka, providing infertility treatment, IVF, IUI, ICSI and fertility care.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801958030009">&#128222; Call Serial: +8801958030009</a><a class="btn btn-whatsapp" href="https://wa.me/8801958030009?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Infertility &amp; IVF (ইনফার্টিলিটি)</span><span><strong>Primary Chamber:</strong> Chamber</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/053-drisratjahanila-com/portrait.jpg" alt="Prof. Dr. Israt Jahan Ila" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.I</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. Israt Jahan Ila</div>
-              <div class="portrait-caption-sub">Infertility &amp; IVF</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-eyebrow">ইনফার্টিলিটি • Infertility &amp; IVF</div><h1 class="zv-h1">Prof. Dr. Israt Jahan Ila</h1><div class="zv-degrees"><span class="zv-degree-pill">MBBS, FCPS, MPH</span><span class="zv-degree-pill">FACS (America), FMAS (India)</span><span class="zv-degree-pill">Dr. Israt Jahan Ila graduated from Mymensingh Medical College in 1997. She obtained her FCPS degree in 2007.</span><span class="zv-degree-pill">The Fellow of College of Physicians and Surgeons (FCPS)</span></div><div class="zv-prose"><p>Providing comprehensive women’s healthcare, fertility treatment, pregnancy care, and advanced gynecological services for every stage of life.</p><p>From routine gynecological check-ups to advanced infertility treatment, we provide comprehensive women’s healthcare with compassionate, personalized care.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801958030009">&#128222; +8801958030009</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801958030009?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div><div class="zv-multi-imgs"><img src="../../assets/doctors/053-drisratjahanila-com/portrait.jpg" alt="Prof. Dr. Israt Jahan Ila" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">Experience</div><h2 class="zv-h2">Prof. Dr. Israt Jahan Ila – Infertility Specialist &amp; Gynaecologist in Dhaka</h2><div class="zv-prose"><p>MBBS, FCPS, MPH FACS (America), FMAS (India) Professor of Obstetrics &amp; Gynecology Laparoscopic Surgeon &amp; Infertility Specialist Shaheed Suhrawardy Medical College Hospital, Dhaka</p><p>Prof. Dr. Israt Jahan Ila is a Professor of Obstetrics &amp; Gynecology and an experienced Gynaecologist, Infertility Specialist and Laparoscopic Surgeon in Dhaka, Bangladesh. She provides comprehensive care for women’s health, pregnancy, gynecological conditions, infertility and assisted reproductive treatments, including IVF, IUI and ICSI.</p><p>She is currently working as a Professor of Obstetrics &amp; Gynecology at Shaheed Suhrawardy Medical College &amp; Hospital, Dhaka. Alongside her clinical practice, she actively participates in and conducts academic seminars, workshops and professional activities, contributing to the advancement of modern obstetric and gynecological care.</p><p>Prof. Dr. Israt Jahan Ila provides specialized care across a wide range of obstetrics and gynaecology, with particular expertise in infertility treatment, assisted reproductive technology and minimally invasive gynecological surgery. Her areas of practice include laparoscopic surgery, infertility treatment including IVF, IUI and ICSI, hysteroscopy, hysterectomy, myomectomy, laparoscopic tubal recanalization, fistula repair, pregnancy care, normal delivery and cesarean delivery.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View Full Profile</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/053-drisratjahanila-com/m_53a318f5fb.jpg" alt="Best Gynaecologist in Dhaka– Prof. Dr. Israt Jahan Ila" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. Israt Jahan Ila</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Providing comprehensive women’s healthcare, fertility treatment, pregnancy care, and advanced gynecological services for every stage of life.</p><p>From routine gynecological check-ups to advanced infertility treatment, we provide comprehensive women’s healthcare with compassionate, personalized care.</p><p>MBBS, FCPS, MPH FACS (America), FMAS (India) Professor of Obstetrics &amp; Gynecology Laparoscopic Surgeon &amp; Infertility Specialist Shaheed Suhrawardy Medical College Hospital, Dhaka</p><p>Prof. Dr. Israt Jahan Ila is a Professor of Obstetrics &amp; Gynecology and an experienced Gynaecologist, Infertility Specialist and Laparoscopic Surgeon in Dhaka, Bangladesh. She provides comprehensive care for women’s health, pregnancy, gynecological conditions, infertility and assisted reproductive treatments, including IVF, IUI and ICSI.</p><p>She is currently working as a Professor of Obstetrics &amp; Gynecology at Shaheed Suhrawardy Medical College &amp; Hospital, Dhaka . Alongside her clinical practice, she actively participates in and conducts academic seminars, workshops and professional activities, contributing to the advancement of modern obstetric and gynecological care.</p><p>Specializing in comprehensive women’s healthcare, Prof. Dr. Israt Jahan Ila offers a full range of gynaecological care and treatments. As an experienced infertility expert, she provides expert services in gynaecology, obstetrics, fertility care, and hormonal wellness, including the diagnosis and treatment of menstrual disorders, gynecological infections, pelvic pain, infertility, and other women’s health conditions with compassionate, evidence-based care.</p><p>Consult Prof. Dr. Israt Jahan Ila for personalized care in infertility, IVF, IUI, pregnancy and women’s health.</p><p>ফার্টিলিটি জানার সবচেয়ে গুরুত্বপূর্ণ ধাপ – “Egg Reserve Test” মাতৃত্বের স্বপ্ন পূরণে সবচেয়ে জরুরি বিষয় হলো ডিম্বাণুর সংখ্যা ও গুণগত মান। অনেক সময় বয়স বাড়ার সাথে সাথে নারীদের ডিম্বাণুর পরিমাণ (Egg Reserve) কমতে থাকে, যা গর্ভধারণে সমস্যা তৈরি করতে পারে। Egg...</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/053-drisratjahanila-com/gallery_1.jpg" alt="Prof. Dr. Israt Jahan Ila clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>MBBS, FCPS, MPH</span></li><li><span class="edu-bullet"></span><span>FACS (America), FMAS (India)</span></li><li><span class="edu-bullet"></span><span>Dr. Israt Jahan Ila graduated from Mymensingh Medical College in 1997. She obtained her FCPS degree in 2007.</span></li><li><span class="edu-bullet"></span><span>The Fellow of College of Physicians and Surgeons (FCPS)</span></li><li><span class="edu-bullet"></span><span>MBBS: Mymensingh Medical College, Mymensingh, Bangladesh 1997.</span></li><li><span class="edu-bullet"></span><span>Fellow of the American College of Surgeons (ACS).</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>Experience</h3><p>Publications</p></article></div>
+            </div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-eyebrow">WHO WE ARE</div><div class="zv-prose"><p>We offers excellent facilities and well equipped infrastructure for advanced fertility treatments to tackle male and female infertility challenges.</p><p>To be the preferred comprehensive care provider for Women, Children and male &amp; female infertility. Specializing in ObGyn, Pregnancy Care &amp; Delivery</p><p>To set the standard of excellence in ART in Bangladesh and Asia to continuously innovate to deliver superior customer satisfaction beyond expectations…</p><p>We treat all those we serve with the utmost compassion and confidentiality. We act with honesty, integrity and fairness and aim to inspire trust</p></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">Ovulation Induction</div><h2 class="zv-h2">Best Gynaecological Care &amp; IVF Treatments by Prof. Dr. Israt Jahan Ila</h2><div class="zv-prose"><p>Specializing in comprehensive women’s healthcare, Prof. Dr. Israt Jahan Ila offers a full range of gynaecological care and treatments. As an experienced infertility expert, she provides expert services in gynaecology, obstetrics, fertility care, and hormonal wellness, including the diagnosis and treatment of menstrual disorders, gynecological infections, pelvic pain, infertility, and other women’s health conditions with compassionate, evidence-based care.</p></div>
+            </div>
+            
+            </div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(250, 185, 215);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Need an Infertility Specialist or Gynaecologist in Dhaka?</h2><div class="zv-prose"><p>Consult Prof. Dr. Israt Jahan Ila for personalized care in infertility, IVF, IUI, pregnancy and women’s health.</p><p>Call for an Appointment: +8801715-818883</p></div>
+            </div>
+            
+            </div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">Aug 31, 2025</div><h2 class="zv-h2">Blog</h2>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/053-drisratjahanila-com/m_d67883be23.jpg" alt="Prof. Dr. Israt Jahan Ila - IVF Doctor in Dhaka" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/053-drisratjahanila-com/m_7f269f5642.jpg" alt="Egg Reserve Test বন্ধ্যাত্ব চিকিৎসায় কেনো জরুরী?" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <h2 class="zv-h2">Chamber</h2><div class="zv-prose"><p>Global Specialized Hospital Almas Tower, 282/1, First Colony Mazar Road, Dhaka 1216 Phone: +8001715-818883, 02-226624522, 02-226624544 Website: www.globalspecializedhospital.com</p></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/053-drisratjahanila-com/m_472833c167.jpg" alt="Prof. Dr. Israt Jahan Ila" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/053-drisratjahanila-com/m_2fc30c821e.jpg" alt="Prof. Dr. Israt Jahan Ila" loading="lazy" onerror="this.remove()"></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. Israt Jahan Ila.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Leading Gynecologist &amp; Infertility Specialist in Dhaka</h3>
-              <p>Providing comprehensive women’s healthcare, fertility treatment, pregnancy care, and advanced gynecological services for every stage of life. From routine gynecological check-ups to advanced infertility treatment, we provide comprehensive women’s healthcare with compassionate, personalized care.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>WHO WE ARE</h3>
-              <p>We offers excellent facilities and well equipped infrastructure for advanced fertility treatments to tackle male and female infertility challenges.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>OUR VISION</h3>
-              <p>To be the preferred comprehensive care provider for Women, Children and male &amp; female infertility. Specializing in ObGyn, Pregnancy Care &amp; Delivery</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>OUR MISSION</h3>
-              <p>To set the standard of excellence in ART in Bangladesh and Asia to continuously innovate to deliver superior customer satisfaction beyond expectations …</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>VALUES</h3>
-              <p>We treat all those we serve with the utmost compassion and confidentiality. We act with honesty, integrity and fairness and aim to inspire trust</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Click Below to view full profile of Dr. Ila</h3>
-              <p>MBBS, FCPS, MPH FACS (America), FMAS (India) Laparoscopic Surgeon &amp; Infertility Specialist Professor(Obs. &amp; Gynae)</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Infertility evaluation &amp; fertility assessment</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Follicular monitoring &amp; ovulation induction</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Laparoscopic &amp; hysteroscopic fertility surgery</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>IUI (Intrauterine Insemination)</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>IVF (In Vitro Fertilization) &amp; ICSI</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Blastocyst culture and transfer</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Why should you choose best IVF specialist for fertility treatment?</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Chamber</h3><p>Global Specialized Hospital Almas Tower, 282/1, First Colony Mazar Road, Dhaka 1216 Phone: +8001715-818883, 02-226624522, 02-226624544 Website: www.globalspecializedhospital.com</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801958030009">&#128222; +8801958030009</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801958030008">&#128222; +8801958030008</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:0222662452">&#128222; 02-22662452</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:0222662454">&#128222; 02-22662454</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Chamber</h3>
-              <p>Global Specialized Hospital Almas Tower, 282/1, First Colony Mazar Road, Dhaka 1216 Phone: +8001715-818883, 02-226624522, 02-226624544 Website: www.globalspecializedhospital.com</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801958030009">&#128222; +8801958030009</a><a class="btn btn-outline btn-sm" href="tel:+8801958030008">&#128222; +8801958030008</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. Israt Jahan Ila&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. Israt Jahan Ila" data-wa="https://wa.me/8801958030009?text=Assalamu Alaikum, I would like to book an appointment." data-phone="+8801958030009">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Chamber">Chamber</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Chamber">Chamber</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801958030009">&#128222; +8801958030009</a><a class="phone-chip" href="tel:+8801958030008">&#128222; +8801958030008</a><a class="phone-chip" href="tel:0222662452">&#128222; 02-22662452</a><a class="phone-chip" href="tel:0222662454">&#128222; 02-22662454</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Why should you choose best IVF specialist for fertility treatment?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">We see an increasing trend of women having children at a later age over the past decade. As there can be various reasons for delaying childbirth, some women may have difficulty in getting pregnant naturally. If you have been trying for a baby for more than 6 months (age 35 &amp; above) and have yet to conceive, we advise you to see our fertility specialist. Our team is ready to support and assist you throughout your journey.</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Prof. Dr. Israt Jahan Ila</h3><p>Leading Gynecologist &amp; Infertility Specialist in Dhaka</p><p>Providing comprehensive women’s healthcare, fertility treatment, pregnancy care, and advanced gynecological services for every stage of life.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Prof. Dr. Israt Jahan Ila – Infertility Specialist &amp; Gynaecologist in Dhaka</h3><p>MBBS, FCPS, MPH FACS (America), FMAS (India) Professor of Obstetrics &amp; Gynecology Laparoscopic Surgeon &amp; Infertility Specialist Shaheed Suhrawardy Medical College Hospital, Dhaka</p><p>Prof. Dr. Israt Jahan Ila is a Professor of Obstetrics &amp; Gynecology and an experienced Gynaecologist, Infertility Specialist and Laparoscopic Surgeon in Dhaka, Bangladesh. She provides comprehensive care for women’s health, pregnancy, gynecological conditions, infertility and assisted reproductive treatments, including IVF, IUI and ICSI.</p><p>She is currently working as a Professor of Obstetrics &amp; Gynecology at Shaheed Suhrawardy Medical College &amp; Hospital, Dhaka . Alongside her clinical practice, she actively participates in and conducts academic seminars, workshops and professional activities, contributing to the advancement of modern obstetric and gynecological care.</p><p>Prof. Dr. Israt Jahan Ila provides specialized care across a wide range of obstetrics and gynaecology , with particular expertise in infertility treatment, assisted reproductive technology and minimally invasive gynecological surgery. Her areas of practice include laparoscopic surgery, infertility treatment including IVF, IUI and ICSI, hysteroscopy, hysterectomy, myomectomy, laparoscopic tubal recanalization, fistula repair, pregnancy care, normal delivery and cesarean delivery.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Need an Infertility Specialist or Gynaecologist in Dhaka?</h3><p>Consult Prof. Dr. Israt Jahan Ila for personalized care in infertility, IVF, IUI, pregnancy and women’s health.</p><p>Call for an Appointment: +8801715-818883</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Contact Detail</h3><p>Global Specialized Hospital Almas Tower 282/1, 1st Colony Mazar Road, Mirpur-1, Dhaka, Bangladesh 01958030009, 01958030008</p><p>© 2022 Prof. Dr. Israt Jahan Ila, Best Obstetrics, Gynecology, and IVF Doctor in Dhaka, Bangladesh</p><p>Design &amp; Development by</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. Israt Jahan Ila</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Infertility &amp; IVF (ইনফার্টিলিটি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801958030009 / +8801958030008</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. Israt Jahan Ila</h3>
+          <div style="font-size:14px;color:#94a3b8;">Infertility &amp; IVF (ইনফার্টিলিটি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801958030009 / +8801958030008</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/drisratjahanila" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.youtube.com/@GlobalFertilityCenter" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://drisratjahanila.com" target="_blank" rel="noopener">Original Site (drisratjahanila.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drisratjahanila.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drisratjahanila.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. Israt Jahan Ila. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801958030009">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801958030009?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

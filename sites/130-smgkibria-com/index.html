@@ -7,359 +7,184 @@
   <meta name="description" content="Best surgeon in Bangladesh — Prof. Dr. SMG Kibria, FRCS (Eng, Glasgow, Edinburgh, General). 40 years&#x27; experience · 35,000+ surgeries. Book a consultation.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #be185d;
-      --accent-dark: #9d174d;
-      --accent-soft: #fdf2f8;
-      --accent-rgb: 190, 24, 93;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(17, 24, 39);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(24, 103, 166);
+      --site-accent-fg: #ffffff;
+      --site-radius: 0px 0px 6px 6px;
+      --site-card-radius: 16px;
+      --site-font-body: Inter, -apple-system, BlinkMacSystemFont, system-ui, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Manrope, Inter, -apple-system, BlinkMacSystemFont, system-ui, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #130 &bull; Source: smgkibria.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#130 &bull; Original Design Preserved &amp; Upgraded from smgkibria.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://smgkibria.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://smgkibria.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.K</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. S M G Kibria</div>
-          <div class="brand-spec">Breast Surgery &bull; ব্রেস্ট সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/130-smgkibria-com/m_ab46514eb4.webp" alt="Dr. S M G Kibria" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.K</div>
+        <div>
+          <div class="zv-brand-name">Dr. S M G Kibria</div>
+          <div class="zv-brand-spec">Breast Surgery &bull; ব্রেস্ট সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        <a href="#reviews">Reviews</a>
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">About</a><a href="#sec-2">Treatment Options</a><a href="#chambers">Publications</a><a href="#chambers">Request For Appointment</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801711402445">Call +8801711402445</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801711402445">+8801711402445</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">ব্রেস্ট সার্জারি &bull; Breast Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. S M G Kibria</p>
-          <h1 class="hero-title">SURGICAL SPECIALIST IN BANGLADESH</h1>
-          <p class="hero-designation">Prof. Dr. SMG Kibria — Best Surgeon in Bangladesh</p>
-          <div class="degree-tags"><span class="degree-tag">FRCS</span><span class="degree-tag">MBBS</span><span class="degree-tag">FRCS fellowships</span><span class="degree-tag">About Prof. Dr. SMG Kibria — FRCS x4 Surgeon, Dhaka</span></div>
-          <p class="hero-sub">Best surgeon in Bangladesh — Prof. Dr. SMG Kibria, FRCS (Eng, Glasgow, Edinburgh, General). 40 years&#x27; experience · 35,000+ surgeries. Book a consultation.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801711402445">&#128222; Call Serial: +8801711402445</a><a class="btn btn-whatsapp" href="https://wa.me/8801711402445?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Breast Surgery (ব্রেস্ট সার্জারি)</span><span><strong>Primary Chamber:</strong> Lake View Clinic</span><span><strong>Email:</strong> info@smgkibria.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/130-smgkibria-com/portrait.webp" alt="Dr. S M G Kibria" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.K</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. S M G Kibria</div>
-              <div class="portrait-caption-sub">Breast Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(17, 24, 39);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">BRITISH TRAINED SURGEON</div><h1 class="zv-h1">SURGICAL SPECIALIST IN BANGLADESH</h1><div class="zv-degrees"><span class="zv-degree-pill">FRCS</span><span class="zv-degree-pill">MBBS</span><span class="zv-degree-pill">FRCS fellowships</span><span class="zv-degree-pill">About Prof. Dr. SMG Kibria — FRCS x4 Surgeon, Dhaka</span></div><div class="zv-prose"><p>Professor Dr. S.M.G. Kibria</p><p>GENERAL · LAPAROSCOPIC · VASCULAR SURGEON</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801711402445">&#128222; +8801711402445</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801711402445?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/130-smgkibria-com/m_6886a02079.webp" alt="Professor Dr. SMG Kibria — Best Surgeon in Bangladesh" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. S M G Kibria</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>General · Laparoscopic · Vascular Surgeon</p><p>Prof. Dr. SMG Kibria is one of the most decorated and experienced surgical consultants in South Asia. With a complete British training spanning London, Leeds, Hull, Bristol, Gloucester and Bath — and 18 years as a UK Consultant Surgeon — he brings unrivalled expertise to every patient in Bangladesh.</p><p>Holding four FRCS fellowships (England, Glasgow, Edinburgh, and General), he is registered with the General Medical Council, UK, and stands among the most qualified surgeons practising in Dhaka today.</p><p>Eleven specialised fields of surgical care, delivered with 40 years of British-trained precision and compassionate bedside dedication.</p><p>Four decades of surgical mastery, world-class research, and a patient-first philosophy — every consultation carries the weight of British medical excellence.</p><p>The latest advancements in surgical equipment and laparoscopic techniques — every procedure is minimally invasive and maximally effective.</p><p>Decades of keyhole surgical experience from world-leading UK hospitals — gold-standard minimally invasive care brought home to Bangladesh.</p><p>Trusted by thousands of patients across Dhaka and Bangladesh — their words reflect the care that defines Professor Kibria&#x27;s practice.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/130-smgkibria-com/gallery_1.webp" alt="Dr. S M G Kibria clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/130-smgkibria-com/gallery_3.webp" alt="Dr. S M G Kibria clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>About Prof. Kibria</span></li><li><span class="edu-bullet"></span><span>Treatment Options All Treatment Options Gallbladder Surgery Hernia Surgery Piles &amp; Anal Fissure Parathyroid Surgery Vascular Treatment Varicose Veins Diabetic Foot &amp; Gangrene Dialysis &amp; AV Fistula Breast Surgery Endoscopy &amp; Colonoscopy General &amp; Laparoscopic Surgery</span></li><li><span class="edu-bullet"></span><span>All Treatment Options</span></li><li><span class="edu-bullet"></span><span>Gallbladder Surgery</span></li><li><span class="edu-bullet"></span><span>Hernia Surgery</span></li><li><span class="edu-bullet"></span><span>Piles &amp; Anal Fissure</span></li><li><span class="edu-bullet"></span><span>Parathyroid Surgery</span></li><li><span class="edu-bullet"></span><span>Vascular Treatment</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(17, 24, 39);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">40+ YEARS OF EXCELLENCE</div><h2 class="zv-h2">Trusted by Thousands. Trained by the Best.</h2><div class="zv-prose"><p>Prof. Dr. SMG Kibria is one of the most decorated and experienced surgical consultants in South Asia. With a complete British training spanning London, Leeds, Hull, Bristol, Gloucester and Bath — and 18 years as a UK Consultant Surgeon — he brings unrivalled expertise to every patient in Bangladesh.</p><p>Holding four FRCS fellowships (England, Glasgow, Edinburgh, and General), he is registered with the General Medical Council, UK, and stands among the most qualified surgeons practising in Dhaka today.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read Full Profile</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/130-smgkibria-com/m_e214b908dd.webp" alt="Professor Dr. SMG Kibria — British trained Consultant Surgeon, Dhaka" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(17, 24, 39);"><div class="zv-wrap">
+            <div class="zv-grid-2"><article class="zv-card"><p>0 YEARS OF EXPERIENCE</p></article><article class="zv-card"><p>0 YEARS UK PRACTICE</p></article><article class="zv-card"><p>0 INT. PUBLICATIONS</p></article><article class="zv-card"><p>0 SUCCESSFUL SURGERIES</p></article></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(248, 250, 253);--sec-fg:rgb(17, 24, 39);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">MEDICAL SERVICES</div><h2 class="zv-h2">Comprehensive Surgical Expertise</h2><div class="zv-prose"><p>Eleven specialised fields of surgical care, delivered with 40 years of British-trained precision and compassionate bedside dedication.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Gallbladder Surgery</a><a class="zv-btn zv-btn-outline" href="#chambers">Hernia Surgery</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>Gallbladder Surgery</p></article></div>
+            </div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(248, 250, 253);--sec-fg:rgb(17, 24, 39);"><div class="zv-wrap">
+            <div class="zv-eyebrow">WHY CHOOSE</div><h2 class="zv-h2">Why Patients Choose Professor Kibria</h2><div class="zv-prose"><p>Four decades of surgical mastery, world-class research, and a patient-first philosophy — every consultation carries the weight of British medical excellence.</p></div><div class="zv-grid-3"><article class="zv-card"><p>The latest advancements in surgical equipment and laparoscopic techniques — every procedure is minimally invasive and maximally effective.</p></article><article class="zv-card"><p>Advanced Laparoscopic Expertise</p></article><article class="zv-card"><p>Decades of keyhole surgical experience from world-leading UK hospitals — gold-standard minimally invasive care brought home to Bangladesh.</p></article><article class="zv-card"><p>Engaged in global medical initiatives and partnerships, keeping Professor Kibria at the forefront of surgical innovation worldwide.</p></article><article class="zv-card"><p>Author of 15+ internationally published research papers in vascular and general surgery — contributing directly to global medical knowledge.</p></article><article class="zv-card"><p>&quot;I believe in giving patients time — dignified, transparent care — while reducing unnecessary investigations and expenses.&quot;</p></article><article class="zv-card"><p>Renowned for mentoring the next generation of surgeons — committed to elevating surgical standards across Bangladesh.</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(17, 24, 39);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">WATCH &amp; LEARN</div><h2 class="zv-h2">Health Education by Prof. Kibria</h2><div class="zv-prose"><p>Authoritative videos on surgery, recovery and preventive health — straight from four decades of British consultant experience.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Visit Our YouTube Channel</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/130-smgkibria-com/m_2ecd3525d1.jpg" alt="Dr. S M G Kibria" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/130-smgkibria-com/m_a6f286ff9b.jpg" alt="Dr. S M G Kibria" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/130-smgkibria-com/m_2d192bc15d.jpg" alt="Dr. S M G Kibria" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/130-smgkibria-com/m_16894eb7b8.jpg" alt="Dr. S M G Kibria" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(248, 250, 253);--sec-fg:rgb(17, 24, 39);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PATIENT TESTIMONIALS</div><h2 class="zv-h2">What Our Patients Say</h2><div class="zv-prose"><p>Trusted by thousands of patients across Dhaka and Bangladesh — their words reflect the care that defines Professor Kibria&#x27;s practice.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read All Reviews on Google</a></div><div class="zv-grid-3"><article class="zv-card"><p>Professor Kibria is simply exceptional. His British training shows in every detail — from the thorough consultation to the minimally invasive surgery. My varicose veins procedure was painless and recovery was quick. Highly recommended.</p></article><article class="zv-card"><p>After struggling with gallstone pain for months, I was referred to Prof. Kibria. The laparoscopic surgery was flawless and I was home the same day. A consultant of the highest calibre — Dhaka is fortunate to have him.</p></article><article class="zv-card"><p>Honest, transparent, and never pushes unnecessary tests or treatments. My father&#x27;s AV fistula surgery was a complete success. Professor Kibria&#x27;s patience and dedication to his patients is rare to find.</p></article></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(240, 247, 255);--sec-fg:rgb(17, 24, 39);"><div class="zv-wrap">
+            <div class="zv-eyebrow">VISIT US</div><h2 class="zv-h2">Our Chambers in Dhaka</h2><div class="zv-prose"><p>Two dedicated surgical chambers in Gulshan — with easy access, modern facilities, and Prof. Kibria&#x27;s personal attention at every visit.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801711402445">+880 1711-402445</a><a class="zv-btn zv-btn-primary" href="tel:+8801711402446">402446</a></div><div class="zv-grid-2"><article class="zv-card"><h3>Lake View Clinic</h3><p>CHAMBER 1</p></article><article class="zv-card"><h3>The SMG Kibria Foundation</h3><p>CHAMBER 2</p></article></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(17, 24, 39);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">TAKE THE FIRST STEP</div><h2 class="zv-h2">World-Class Surgical Care, Right Here in Dhaka</h2><div class="zv-prose"><p>Whether you need a surgical consultation, a second opinion, or emergency care — Professor Dr. SMG Kibria and his team are here for you.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Book Your Appointment</a><a class="zv-btn zv-btn-primary" href="tel:+8801711402445">Call +880 1711-402445</a></div>
+            </div>
+            
+            </div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. S M G Kibria.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Modern Surgical Technology</h3>
-              <p>The latest advancements in surgical equipment and laparoscopic techniques — every procedure is minimally invasive and maximally effective.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Advanced Laparoscopic Expertise</h3>
-              <p>Decades of keyhole surgical experience from world-leading UK hospitals — gold-standard minimally invasive care brought home to Bangladesh.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>International Collaborations</h3>
-              <p>Engaged in global medical initiatives and partnerships, keeping Professor Kibria at the forefront of surgical innovation worldwide.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Cutting-Edge Research</h3>
-              <p>Author of 15+ internationally published research papers in vascular and general surgery — contributing directly to global medical knowledge.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Medical Educator</h3>
-              <p>Renowned for mentoring the next generation of surgeons — committed to elevating surgical standards across Bangladesh.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Quick Links</h3>
-              <p>About Prof. Kibria Frequently Asked Questions Publications Request For Appointment Diabetic Foot Care Guide</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Services</h3>
-              <p>Gallbladder Surgery Hernia Surgery Piles &amp; Anal Fissure Parathyroid Surgery Vascular Treatment Varicose Veins Diabetic Foot Care Dialysis AV Fistula Endoscopy &amp; Colonoscopy</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>A Career of Surgical Impact</h3>
-              <p>Across a 40-year career, Prof. Kibria has personally performed over 35,000 surgeries — spanning laparoscopic general surgery, vascular surgery, endocrine surgery, colorectal procedures, breast surgery, and modern dialysis access. He practises at Lake View Clinic and the SMG Kibria Foundation in Gulshan, alongside senior appointments at several of Bangladesh&#x27;s leading hospitals.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>MBBS — Dhaka Medical College</h3>
-              <p>Medical degree from Bangladesh&#x27;s most prestigious medical institution, laying the foundation for a lifelong career in surgery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>FRCS — Royal Colleges of Surgeons</h3>
-              <p>Earned four FRCS fellowships — from the Royal Colleges of Surgeons of England, Glasgow, Edinburgh, and the FRCS in General Surgery. A rare quadruple-fellowship distinction.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>MSc Surgery — University of Leeds</h3>
-              <p>Master of Science in Surgery — research, scholarship, and advanced surgical practice from one of the UK&#x27;s leading medical universities.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Consultant Surgeon Across the UK</h3>
-              <p>Eighteen years as a Consultant General, Laparoscopic and Vascular Surgeon serving NHS patients in London, Leeds, Hull, Bristol, Gloucester and Bath. GMC registered throughout.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>35,000+ Surgeries · 15+ Publications</h3>
-              <p>Among the most experienced surgeons in Bangladesh — combining four decades of practice, international research published in peer-reviewed journals, and a calm, patient-first approach honed in the NHS.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>FRCS (England)</h3>
-              <p>Royal College of Surgeons of England</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>FRCS (Glasgow)</h3>
-              <p>Royal College of Physicians &amp; Surgeons of Glasgow</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>FRCS (Edinburgh)</h3>
-              <p>Royal College of Surgeons of Edinburgh</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(17, 24, 39);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Lake View Clinic</h3><p>House-05, Road 79, Gulshan-2, Dhaka 1212 +880 1711-402445 · 402446 · 402447 info@smgkibria.com</p></div><div class="zv-chamber-box"><h3>The SMG Kibria Foundation</h3><p>Ta-97, 5th Floor, Middle Badda, Gulshan, Dhaka 1212 +880 1711-402445 · 402446 · 402447 info@smgkibriafoundation.org</p></div><div class="zv-chamber-box"><h3>United Kingdom — NHS Specialist Training</h3><p>Years of rigorous specialist surgical training across major NHS teaching hospitals — gaining the breadth and depth of experience that defines a British Consultant Surgeon.</p></div><div class="zv-chamber-box"><h3>Practising in Dhaka</h3><p>Returned home to bring British surgical standards to Bangladeshi patients. Now consults at Lake View Clinic and the SMG Kibria Foundation in Gulshan, performing the full range of laparoscopic, vascular and endocrine surgery.</p></div><div class="zv-chamber-box"><h3>GMC Registered</h3><p>General Medical Council, United Kingdom</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801711402445">&#128222; +8801711402445</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801711402446">&#128222; +8801711402446</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801711402447">&#128222; +8801711402447</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Lake View Clinic</h3>
-              <p>House-05, Road 79, Gulshan-2, Dhaka 1212 +880 1711-402445 · 402446 · 402447 info@smgkibria.com</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711402445">&#128222; +8801711402445</a><a class="btn btn-outline btn-sm" href="tel:+8801711402446">&#128222; +8801711402446</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>The SMG Kibria Foundation</h3>
-              <p>Ta-97, 5th Floor, Middle Badda, Gulshan, Dhaka 1212 +880 1711-402445 · 402446 · 402447 info@smgkibriafoundation.org</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711402445">&#128222; +8801711402445</a><a class="btn btn-outline btn-sm" href="tel:+8801711402446">&#128222; +8801711402446</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>United Kingdom — NHS Specialist Training</h3>
-              <p>Years of rigorous specialist surgical training across major NHS teaching hospitals — gaining the breadth and depth of experience that defines a British Consultant Surgeon.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711402445">&#128222; +8801711402445</a><a class="btn btn-outline btn-sm" href="tel:+8801711402446">&#128222; +8801711402446</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Practising in Dhaka</h3>
-              <p>Returned home to bring British surgical standards to Bangladeshi patients. Now consults at Lake View Clinic and the SMG Kibria Foundation in Gulshan, performing the full range of laparoscopic, vascular and endocrine surgery.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711402445">&#128222; +8801711402445</a><a class="btn btn-outline btn-sm" href="tel:+8801711402446">&#128222; +8801711402446</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>GMC Registered</h3>
-              <p>General Medical Council, United Kingdom</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711402445">&#128222; +8801711402445</a><a class="btn btn-outline btn-sm" href="tel:+8801711402446">&#128222; +8801711402446</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>United Kingdom · NHS Consultant</h3>
-              <p>London Consultant Surgeon Consultant Surgeon Leeds Consultant Surgeon Consultant Surgeon Hull Consultant Surgeon Consultant Surgeon Bristol Consultant Surgeon Consultant Surgeon Gloucester Consultant Surgeon Gloucester Consultant Surgeon Bath Consultant Surgeon Consultant Surgeon London Consultant Surgeon Consultant Surgeon Leeds Consultant Surgeon Consultant Surgeon Hull Consultant Surgeon Consultant Surgeon Bristol Consultant Surgeon Consultant Surgeon Gloucester Consultant Surgeon Gloucester Consultant Surgeon Bath Consultant Surgeon Consultant Surgeon</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801711402445">&#128222; +8801711402445</a><a class="btn btn-outline btn-sm" href="tel:+8801711402446">&#128222; +8801711402446</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. S M G Kibria&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. S M G Kibria" data-wa="https://wa.me/8801711402445?text=Assalamu Alaikum, I would like to book an appointment." data-phone="+8801711402445">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Lake View Clinic">Lake View Clinic</option><option value="The SMG Kibria Foundation">The SMG Kibria Foundation</option><option value="United Kingdom — NHS Specialist Training">United Kingdom — NHS Specialist Training</option><option value="Practising in Dhaka">Practising in Dhaka</option><option value="GMC Registered">GMC Registered</option><option value="United Kingdom · NHS Consultant">United Kingdom · NHS Consultant</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Lake View Clinic">Lake View Clinic</option><option value="The SMG Kibria Foundation">The SMG Kibria Foundation</option><option value="United Kingdom — NHS Specialist Training">United Kingdom — NHS Specialist Training</option><option value="Practising in Dhaka">Practising in Dhaka</option><option value="GMC Registered">GMC Registered</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801711402445">&#128222; +8801711402445</a><a class="phone-chip" href="tel:+8801711402446">&#128222; +8801711402446</a><a class="phone-chip" href="tel:+8801711402447">&#128222; +8801711402447</a><a class="phone-chip" href="mailto:info@smgkibria.com">&#9993; info@smgkibria.com</a><a class="phone-chip" href="mailto:info@smgkibriafoundation.org">&#9993; info@smgkibriafoundation.org</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-        <section class="section" id="reviews">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Patient Feedback</span>
-              <h2 class="section-title">What Patients Say</h2>
-            </div>
-            <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;&quot;I believe in giving patients time — dignified, transparent care — while reducing unnecessary investigations and expenses.&quot;&rdquo;</p>
-          <div class="testimonial-author">&mdash; Patient-First Philosophy</div>
-        </article>
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;His clinical philosophy combines British technical precision with a deep, personal commitment to every patient. Every consultation is approached with the same standards he delivered for nearly two decades in the NHS — careful listening, honest discussion of all options, and a firm rule never to recommend unnecessary tests or procedures.&rdquo;</p>
-          <div class="testimonial-author">&mdash; A Patient-First Philosophy</div>
-        </article></div>
-          </div>
-        </section>
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">SURGICAL SPECIALIST IN BANGLADESH</h3><p>Professor Dr. S.M.G. Kibria</p><p>General · Laparoscopic · Vascular Surgeon</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Trusted by Thousands. Trained by the Best.</h3><p>Prof. Dr. SMG Kibria is one of the most decorated and experienced surgical consultants in South Asia. With a complete British training spanning London, Leeds, Hull, Bristol, Gloucester and Bath — and 18 years as a UK Consultant Surgeon — he brings unrivalled expertise to every patient in Bangladesh.</p><p>Holding four FRCS fellowships (England, Glasgow, Edinburgh, and General), he is registered with the General Medical Council, UK, and stands among the most qualified surgeons practising in Dhaka today.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Why Patients Choose Professor Kibria</h3><p>Four decades of surgical mastery, world-class research, and a patient-first philosophy — every consultation carries the weight of British medical excellence.</p><p>Modern Surgical Technology</p><p>The latest advancements in surgical equipment and laparoscopic techniques — every procedure is minimally invasive and maximally effective.</p><p>Advanced Laparoscopic Expertise</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">What Our Patients Say</h3><p>Trusted by thousands of patients across Dhaka and Bangladesh — their words reflect the care that defines Professor Kibria&#x27;s practice.</p><p>Google Professor Kibria is simply exceptional. His British training shows in every detail — from the thorough consultation to the minimally invasive surgery. My varicose veins procedure was painless and recovery was quick. Highly recommended. RA Rahat Ahmed Verified Google Review</p><p>Professor Kibria is simply exceptional. His British training shows in every detail — from the thorough consultation to the minimally invasive surgery. My varicose veins procedure was painless and recovery was quick. Highly recommended.</p><p>Google After struggling with gallstone pain for months, I was referred to Prof. Kibria. The laparoscopic surgery was flawless and I was home the same day. A consultant of the highest calibre — Dhaka is fortunate to have him. FK Farhana Karim Verified Google Review</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. S M G Kibria</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Breast Surgery (ব্রেস্ট সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801711402445 / +8801711402446</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. S M G Kibria</h3>
+          <div style="font-size:14px;color:#94a3b8;">Breast Surgery (ব্রেস্ট সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801711402445 / +8801711402446</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.youtube.com/@SMGKibria" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://facebook.com/smgkibria" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://instagram.com/smgkibria" target="_blank" rel="noopener">Instagram Profile &#8599;</a></li><li><a href="https://linkedin.com/in/smgkibria" target="_blank" rel="noopener">Linkedin Profile &#8599;</a></li><li><a href="https://smgkibria.com" target="_blank" rel="noopener">Original Site (smgkibria.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://smgkibria.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (smgkibria.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. S M G Kibria. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801711402445">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801711402445?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

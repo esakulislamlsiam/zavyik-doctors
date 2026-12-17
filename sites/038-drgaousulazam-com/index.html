@@ -7,292 +7,178 @@
   <meta name="description" content="Dr. Gaousul Azam: Renowned and One of the Best Neurosurgeons in Dhaka, Bangladesh. Expert in Brain &amp; Spine Surgery, trained in Turkey, India &amp; South Korea.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #3730a3;
-      --accent-dark: #312e81;
-      --accent-soft: #eef2ff;
-      --accent-rgb: 55, 48, 163;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(51, 51, 51);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(6, 111, 117);
+      --site-accent-fg: #ffffff;
+      --site-radius: 5px;
+      --site-card-radius: 16px;
+      --site-font-body: "Open Sans", "Noto Serif Bengali", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Montserrat, "Noto Serif Bengali", sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #038 &bull; Source: drgaousulazam.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#038 &bull; Original Design Preserved &amp; Upgraded from drgaousulazam.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drgaousulazam.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drgaousulazam.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.A</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Gaousul Azam</div>
-          <div class="brand-spec">Neurosurgery &bull; নিউরোসার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/038-drgaousulazam-com/m_e9af550765.webp" alt="Dr. Gaousul Azam" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.A</div>
+        <div>
+          <div class="zv-brand-name">Dr. Gaousul Azam</div>
+          <div class="zv-brand-spec">Neurosurgery &bull; নিউরোসার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">HOME</a><a href="#chambers">CHAMBER</a><a href="#chambers">SPECIALTIES</a><a href="#chambers">GALLERY</a><a href="#chambers">BLOGS</a><a href="#chambers">Book An Appointment</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801320766504">Call +880 1320-766504</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801320766504">+880 1320-766504</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">নিউরোসার্জারি &bull; Neurosurgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Gaousul Azam</p>
-          <h1 class="hero-title">Dr. Md. Gaousul Azam</h1>
-          <p class="hero-designation">Dr. Gaousul Azam | Asst. Prof. and Neurosurgeon at DMCH</p>
-          <div class="degree-tags"><span class="degree-tag">Dr. Md. Gaousul Azam</span><span class="degree-tag">MBBS, BCS (Health), MS (Neurosurgery), FACS (USA), FICS (USA)</span><span class="degree-tag">Fellowship:</span><span class="degree-tag">Dr. Md Gaousul Azam</span></div>
-          <p class="hero-sub">Dr. Gaousul Azam: Renowned and One of the Best Neurosurgeons in Dhaka, Bangladesh. Expert in Brain &amp; Spine Surgery, trained in Turkey, India &amp; South Korea.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801320766504">&#128222; Call Serial: +880 1320-766504</a><a class="btn btn-whatsapp" href="https://wa.me/8801320766504?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Neurosurgery (নিউরোসার্জারি)</span><span><strong>Primary Chamber:</strong> DMCH Trained</span><span><strong>Email:</strong> gaousulazam@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/038-drgaousulazam-com/portrait.webp" alt="Dr. Gaousul Azam" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.A</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Gaousul Azam</div>
-              <div class="portrait-caption-sub">Neurosurgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(238, 237, 238);--sec-fg:rgb(51, 51, 51);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">BARAIN &amp; SPINE</div><h1 class="zv-h1">Dr. Md. Gaousul Azam</h1><div class="zv-degrees"><span class="zv-degree-pill">Dr. Md. Gaousul Azam</span><span class="zv-degree-pill">MBBS, BCS (Health), MS (Neurosurgery), FACS (USA), FICS (USA)</span><span class="zv-degree-pill">Fellowship:</span><span class="zv-degree-pill">Dr. Md Gaousul Azam</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801320766504">&#128222; +880 1320-766504</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801320766504?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/038-drgaousulazam-com/m_57a92955ca.webp" alt="img" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Gaousul Azam</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>234/C (Second Floor), Kantaban Mor, New Elephant Road, Dhaka - 1205.</p><p>Chamber time: Saturday, Monday &amp; Wednesday (03:00 PM - 06:00 PM)</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/038-drgaousulazam-com/gallery_1.webp" alt="Dr. Gaousul Azam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/038-drgaousulazam-com/gallery_2.webp" alt="Dr. Gaousul Azam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/038-drgaousulazam-com/gallery_3.webp" alt="Dr. Gaousul Azam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>+880 1320-766504</span></li><li><span class="edu-bullet"></span><span>gaousulazam@gmail.com</span></li><li><span class="edu-bullet"></span><span>Specialties Neuro Oncology Neurovascular Surgery Spine Surgery Functional Neurosurgery Peripheral Nerve Surgery Pediatric Neurosurgery Trauma Neurosurgery Skull Base Surgery Neuroendoscopy</span></li><li><span class="edu-bullet"></span><span>Neuro Oncology</span></li><li><span class="edu-bullet"></span><span>Neurovascular Surgery</span></li><li><span class="edu-bullet"></span><span>Spine Surgery</span></li><li><span class="edu-bullet"></span><span>Functional Neurosurgery</span></li><li><span class="edu-bullet"></span><span>Peripheral Nerve Surgery</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>MBBS, BCS (Health), MS (Neurosurgery), FACS (USA), FICS (USA)</p></article></div>
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/038-drgaousulazam-com/m_983cbff883.webp" alt="Dr. Gaousul Azam | Asst. Prof. and Neurosurgeon at DMCH" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(51, 51, 51);"><div class="zv-wrap">
+            <h2 class="zv-h2">Specialties include</h2><div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_7376dffdc6.webp" alt="Neuro Oncology" loading="lazy" onerror="this.remove()"><h3>Neuro Oncology</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_2e596271b7.webp" alt="Neurovascular Surgery" loading="lazy" onerror="this.remove()"><h3>Neurovascular Surgery</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_659563e8c3.webp" alt="Spine Surgery" loading="lazy" onerror="this.remove()"><h3>Spine Surgery</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_cb3bbe69ec.webp" alt="Functional Neurosurgery" loading="lazy" onerror="this.remove()"><h3>Functional Neurosurgery</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_4ad7678a49.webp" alt="Peripheral Nerve Surgery" loading="lazy" onerror="this.remove()"><h3>Peripheral Nerve Surgery</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_3059abe1c6.webp" alt="Pediatric Neurosurgery" loading="lazy" onerror="this.remove()"><h3>Pediatric Neurosurgery</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_97acdccf73.webp" alt="Trauma Neurosurgery" loading="lazy" onerror="this.remove()"><h3>Trauma Neurosurgery</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_f5e62ca8a8.webp" alt="Skull Base Surgery" loading="lazy" onerror="this.remove()"><h3>Skull Base Surgery</h3></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_1c7bd965ea.webp" alt="Neuroendoscopy" loading="lazy" onerror="this.remove()"><h3>Neuroendoscopy</h3></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/038-drgaousulazam-com/m_7376dffdc6.webp" alt="Neuro Oncology" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/038-drgaousulazam-com/m_2e596271b7.webp" alt="Neurovascular Surgery" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/038-drgaousulazam-com/m_659563e8c3.webp" alt="Spine Surgery" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/038-drgaousulazam-com/m_cb3bbe69ec.webp" alt="Functional Neurosurgery" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(51, 51, 51);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Explore Your Knowledge</h2>
+            </div>
+            
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(238, 237, 238);--sec-fg:rgb(51, 51, 51);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">20 December 20122 at Good Moonhwa hospital</div><h2 class="zv-h2">UBE training program</h2><div class="zv-prose"><p>Training program for Unilateral Biportal Endoscopy (UBE) spine surgery at Good MOONHWA HOSPITAL, South Korea.</p></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/038-drgaousulazam-com/m_a23fbfce0e.webp" alt="UBE training program" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(51, 51, 51);"><div class="zv-wrap">
+            <h2 class="zv-h2">Training</h2><div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_0b921435c4.webp" alt="Unilateral Biportal Endoscopy (UBE)" loading="lazy" onerror="this.remove()"><h3>Unilateral Biportal Endoscopy (UBE)</h3><p>Trained in Unilateral Biportal Endoscopy (UBE) at Good MOONHWA HOSPITAL, South Korea.</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_83f1d6ea15.webp" alt="DMCH Trained" loading="lazy" onerror="this.remove()"><h3>DMCH Trained</h3><p>He is also specially trained in brain and spinal surgery at Dhaka Medical College &amp; Hospital</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_16851130e2.webp" alt="Membership" loading="lazy" onerror="this.remove()"><h3>Membership</h3><p>Member, World Spinal Column Society</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_0e5b7a979b.webp" alt="Minimally-invasive spine surgery" loading="lazy" onerror="this.remove()"><h3>Minimally-invasive spine surgery</h3><p>Specially trained in minimally-invasive spine surgery, Bombay spine Society, India</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/038-drgaousulazam-com/m_5411fd0078.webp" alt="Bangladesh Society of Neurosurgeons" loading="lazy" onerror="this.remove()"><h3>Bangladesh Society of Neurosurgeons</h3><p>Trained in microsurgical skull conducted by Bangladesh Society Of Neurosurgeons</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/038-drgaousulazam-com/m_0b921435c4.webp" alt="Unilateral Biportal Endoscopy (UBE)" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/038-drgaousulazam-com/m_83f1d6ea15.webp" alt="DMCH Trained" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/038-drgaousulazam-com/m_16851130e2.webp" alt="Membership" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/038-drgaousulazam-com/m_0e5b7a979b.webp" alt="Minimally-invasive spine surgery" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-5" class="zv-sec  is-dark" style="--sec-bg:rgb(6, 111, 117);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <h2 class="zv-h2">AWARDS</h2>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/038-drgaousulazam-com/m_b6e95440a0.webp" alt="5. Udemy DSA CERTIFICATE" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/038-drgaousulazam-com/m_e25a5028d1.webp" alt="6. Bangladesh Society of neurosurgeon and Asian Congress of neurological surgeon" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/038-drgaousulazam-com/m_673a278bef.webp" alt="7. Hands on Bangladesh Society of neurosurgeon and Asian Congress of neurological surgeon" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/038-drgaousulazam-com/m_97db624faf.webp" alt="1. Bombay Spine Socity" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(51, 51, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Contact Us</div><h2 class="zv-h2">Dr. Md. Gaousul Azam</h2><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+880 1320-766504">+880 1320-766504</a><a class="zv-btn zv-btn-outline" href="#chambers">Get Appointment</a></div><div class="zv-grid-2"><article class="zv-card"><h3>BCR | Kantaban Mor, New Elephant Road, Dhaka -1205</h3><p>234/C (Second Floor), Kantaban Mor, New Elephant Road, Dhaka - 1205.</p></article><article class="zv-card"><h3>Online (Video Consultation)</h3><p>Chamber time: Every Day (24 Hrs)</p></article><article class="zv-card"><h3>Graduate Diagnostic Center and Hospital | Amtali, Joypurhat.</h3><p>Graduate Diagnostic Center and Hospital, Amtali Joypurhat.</p></article><article class="zv-card"><h3>Al Madina Diagnostic Center &amp; Hospital, Oppo Panir Tank, Jaipurhat.</h3><p>Al Madina Diagnostic Center &amp; Hospital, Opposite Panir Tank, Jaipurhat.</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Gaousul Azam.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Unilateral Biportal Endoscopy (UBE)</h3>
-              <p>Trained in Unilateral Biportal Endoscopy (UBE) at Good MOONHWA HOSPITAL, South Korea.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Membership</h3>
-              <p>Member, World Spinal Column Society</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Minimally-invasive spine surgery</h3>
-              <p>Specially trained in minimally-invasive spine surgery, Bombay spine Society, India</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Bangladesh Society of Neurosurgeons</h3>
-              <p>Trained in microsurgical skull conducted by Bangladesh Society Of Neurosurgeons</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Follow Dr. Md Gaousul Azam</h3>
-              <p>Video Gallery Image Gallery Chambers</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Online (Video Consultation)</h3>
-              <p>Address Online Day &amp; Time Every Day (24 Hrs) Map Google Map Contact +880 1320-766504</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(51, 51, 51);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>DMCH Trained</h3><p>He is also specially trained in brain and spinal surgery at Dhaka Medical College &amp; Hospital</p></div><div class="zv-chamber-box"><h3>BCR | Kantaban Mor, New Elephant Road, Dhaka -1205</h3><p>Address 234/C (Second Floor), Kantaban Mor, New Elephant Road, Dhaka - 1205. Day &amp; Time Saturday, Monday &amp; Wednesday (03:00 PM - 06:00 PM) Map Google Map Contact +880 1320-766504</p></div><div class="zv-chamber-box"><h3>Graduate Diagnostic Center and Hospital | Amtali, Joypurhat.</h3><p>Address Graduate Diagnostic Center and Hospital, Amtali Joypurhat. Day &amp; Time 2nd and 4th Friday of every month Map Google Map Contact 01861050208</p></div><div class="zv-chamber-box"><h3>Al Madina Diagnostic Center &amp; Hospital, Oppo Panir Tank, Jaipurhat.</h3><p>Address Al Madina Diagnostic Center &amp; Hospital, Opposite Panir Tank, Jaipurhat. Day &amp; Time 2nd and 4th Friday of every month Map Google Map Contact 01861050208</p></div><div class="zv-chamber-box"><h3>Chamber</h3><p>Address 234/C (Second Floor), Kantaban Mor, New Elephant Road, Dhaka - 1205.</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801320766504">&#128222; +880 1320-766504</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01861050208">&#128222; 01861050208</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>DMCH Trained</h3>
-              <p>He is also specially trained in brain and spinal surgery at Dhaka Medical College &amp; Hospital</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801320766504">&#128222; +880 1320-766504</a><a class="btn btn-outline btn-sm" href="tel:01861050208">&#128222; 01861050208</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>BCR | Kantaban Mor, New Elephant Road, Dhaka -1205</h3>
-              <p>Address 234/C (Second Floor), Kantaban Mor, New Elephant Road, Dhaka - 1205. Day &amp; Time Saturday, Monday &amp; Wednesday (03:00 PM - 06:00 PM) Map Google Map Contact +880 1320-766504</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801320766504">&#128222; +880 1320-766504</a><a class="btn btn-outline btn-sm" href="tel:01861050208">&#128222; 01861050208</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Graduate Diagnostic Center and Hospital | Amtali, Joypurhat.</h3>
-              <p>Address Graduate Diagnostic Center and Hospital, Amtali Joypurhat. Day &amp; Time 2nd and 4th Friday of every month Map Google Map Contact 01861050208</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801320766504">&#128222; +880 1320-766504</a><a class="btn btn-outline btn-sm" href="tel:01861050208">&#128222; 01861050208</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Al Madina Diagnostic Center &amp; Hospital, Oppo Panir Tank, Jaipurhat.</h3>
-              <p>Address Al Madina Diagnostic Center &amp; Hospital, Opposite Panir Tank, Jaipurhat. Day &amp; Time 2nd and 4th Friday of every month Map Google Map Contact 01861050208</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801320766504">&#128222; +880 1320-766504</a><a class="btn btn-outline btn-sm" href="tel:01861050208">&#128222; 01861050208</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber</h3>
-              <p>Address 234/C (Second Floor), Kantaban Mor, New Elephant Road, Dhaka - 1205.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801320766504">&#128222; +880 1320-766504</a><a class="btn btn-outline btn-sm" href="tel:01861050208">&#128222; 01861050208</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber</h3>
-              <p>Day &amp; Time Saturday, Monday &amp; Wednesday (03:00 PM - 06:00 PM)</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801320766504">&#128222; +880 1320-766504</a><a class="btn btn-outline btn-sm" href="tel:01861050208">&#128222; 01861050208</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Gaousul Azam&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Gaousul Azam" data-wa="https://wa.me/8801320766504?text=Assalamu Alaikum, I would like to book an appointment." data-phone="+880 1320-766504">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="DMCH Trained">DMCH Trained</option><option value="BCR | Kantaban Mor, New Elephant Road, Dhaka -1205">BCR | Kantaban Mor, New Elephant Road, Dhaka -1205</option><option value="Graduate Diagnostic Center and Hospital | Amtali, Joypurhat.">Graduate Diagnostic Center and Hospital | Amtali, Joypurhat.</option><option value="Al Madina Diagnostic Center &amp; Hospital, Oppo Panir Tank, Jaipurhat.">Al Madina Diagnostic Center &amp; Hospital, Oppo Panir Tank, Jaipurhat.</option><option value="Chamber">Chamber</option><option value="Chamber">Chamber</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="DMCH Trained">DMCH Trained</option><option value="BCR | Kantaban Mor, New Elephant Road, Dhaka -1205">BCR | Kantaban Mor, New Elephant Road, Dhaka -1205</option><option value="Graduate Diagnostic Center and Hospital | Amtali, Joypurhat.">Graduate Diagnostic Center and Hospital | Amtali, Joypurhat.</option><option value="Al Madina Diagnostic Center &amp; Hospital, Oppo Panir Tank, Jaipurhat.">Al Madina Diagnostic Center &amp; Hospital, Oppo Panir Tank, Jaipurhat.</option><option value="Chamber">Chamber</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801320766504">&#128222; +880 1320-766504</a><a class="phone-chip" href="tel:01861050208">&#128222; 01861050208</a><a class="phone-chip" href="mailto:gaousulazam@gmail.com">&#9993; gaousulazam@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Specialties include</h3><p>Neurovascular Surgery</p><p>Functional Neurosurgery</p><p>Peripheral Nerve Surgery</p><p>Pediatric Neurosurgery</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Md. Gaousul Azam</h3><p>BCR | Kantaban Mor, New Elephant Road, Dhaka -1205 234/C (Second Floor), Kantaban Mor, New Elephant Road, Dhaka - 1205. Chamber time: Saturday, Monday &amp; Wednesday (03:00 PM - 06:00 PM) Contact an Appointment +880 1320-766504 Google Map Location Get Appointment</p><p>234/C (Second Floor), Kantaban Mor, New Elephant Road, Dhaka - 1205.</p><p>Chamber time: Saturday, Monday &amp; Wednesday (03:00 PM - 06:00 PM)</p><p>Contact an Appointment +880 1320-766504</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Send Us a Message</h3><p>Follow Dr. Md Gaousul Azam</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Gaousul Azam</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Neurosurgery (নিউরোসার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +880 1320-766504 / 01861050208</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Gaousul Azam</h3>
+          <div style="font-size:14px;color:#94a3b8;">Neurosurgery (নিউরোসার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +880 1320-766504 / 01861050208</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/DrGaousulAzam" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.linkedin.com/in/DrGaousulAzam" target="_blank" rel="noopener">Linkedin Profile &#8599;</a></li><li><a href="https://www.youtube.com/DrGaousulAzam" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://drgaousulazam.com" target="_blank" rel="noopener">Original Site (drgaousulazam.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drgaousulazam.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drgaousulazam.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Gaousul Azam. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801320766504">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801320766504?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

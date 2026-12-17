@@ -7,355 +7,149 @@
   <meta name="description" content="Consult Dr. Md. Rifat Zia Hossain (MBBS, MD Oncology), Associate Professor at BMU (BSMMU / PG Hospital), Dhaka. Chemotherapy, targeted therapy, immunotherapy &amp; second opinion across Shahbag, Mogbazar, Mirpur Delta &amp; Feni.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Bengali:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #047857;
-      --accent-dark: #065f46;
-      --accent-soft: #ecfdf5;
-      --accent-rgb: 4, 120, 87;
+      --site-bg: rgb(244, 251, 249);
+      --site-fg: rgb(11, 31, 58);
+      --site-hdr-bg: rgba(255, 255, 255, 0.95);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(14, 165, 164);
+      --site-accent-fg: #ffffff;
+      --site-radius: 12px;
+      --site-card-radius: 16px;
+      --site-font-body: "Plus Jakarta Sans", Inter, "Noto Sans Bengali", system-ui, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Plus Jakarta Sans", Inter, "Noto Sans Bengali", system-ui, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #097 &bull; Source: drrifatziacancercare.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#097 &bull; Original Design Preserved &amp; Upgraded from drrifatziacancercare.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drrifatziacancercare.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drrifatziacancercare.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.H</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Md. Rifat Zia Hossain</div>
-          <div class="brand-spec">Medical Oncology (Cancer Specialist) &bull; ক্যান্সার</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.H</div>
+        <div>
+          <div class="zv-brand-name">Dr. Md. Rifat Zia Hossain</div>
+          <div class="zv-brand-spec">Medical Oncology (Cancer Specialist) &bull; ক্যান্সার</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#chambers">Dr. Md. Rifat Zia Oncologist, BMU</a><a href="#top">Home</a><a href="#sec-1">About</a><a href="#sec-2">Services</a><a href="#chambers">Chambers</a><a href="#chambers">Articles</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8809611777888">Call +8809611777888</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8809611777888">+8809611777888</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">ক্যান্সার &bull; Medical Oncology (Cancer Specialist)</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Md. Rifat Zia Hossain</p>
-          <h1 class="hero-title">Dr. Md. Rifat Zia Hossain</h1>
-          <p class="hero-designation">Dr. Md. Rifat Zia Hossain | Cancer Specialist &amp; Clinical Oncologist (BMU / BSMMU, Dhaka)</p>
-          <div class="degree-tags"><span class="degree-tag">Dr. Md. Rifat Zia Hossain | Cancer Specialist &amp; Clinical Oncologist (BMU / BSMMU, Dhaka)</span><span class="degree-tag">Dr. Md. Rifat Zia</span><span class="degree-tag">Dr. Md. Rifat Zia Hossain</span><span class="degree-tag">About the Doctor | Dr. Md. Rifat Zia Hossain</span></div>
-          <p class="hero-sub">Consult Dr. Md. Rifat Zia Hossain (MBBS, MD Oncology), Associate Professor at BMU (BSMMU / PG Hospital), Dhaka. Chemotherapy, targeted therapy, immunotherapy &amp; second opinion across Shahbag, Mogbazar, Mirpur Delta &amp; Feni.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8809611777888">&#128222; Call Serial: +8809611777888</a><a class="btn btn-whatsapp" href="https://wa.me/8801886105743?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20consultation%20with%20Dr.%20Md.%20Rifat%20Zia%20Hossain%20at%20Bangladesh%20Medical%20University%20%28BSMMU%20%2F%20PG%20Hospital%29." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Medical Oncology (Cancer Specialist) (ক্যান্সার)</span><span><strong>Primary Chamber:</strong> Bangladesh Medical University (formerly PG Hospital / B</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/097-drrifatziacancercare-com/portrait.jpg" alt="Dr. Md. Rifat Zia Hossain" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.H</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Md. Rifat Zia Hossain</div>
-              <div class="portrait-caption-sub">Medical Oncology (Cancer Specialist)</div>
-            </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Md. Rifat Zia Hossain</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Associate Professor, Department of Clinical Oncology, Bangladesh Medical University (formerly BSMMU / PG Hospital), Dhaka</p><p>Evidence-based care tailored to every patient.</p><p>Comprehensive diagnosis, staging review, and personalized cancer treatment planning.</p><p>Evidence-based chemotherapy protocols tailored across solid tumors and malignancies.</p><p>Practical medical guidance written for patients.</p><p>দীর্ঘদিনের কাশি বা শ্বাসকষ্টে অ্যান্টিবায়োটিক বা ভেষজ ওষুধে সময় নষ্ট করলে ফুসফুসের ক্যান্সার জটিল পর্যায়ে চলে যেতে পারে। জেনে নিন সঠিক পরীক্ষা-নিরীক্ষা, ক্যান্সারের স্টেজ এবং দেশেই বিশ্বমানের আধুনিক চিকিৎসা পদ্ধতি সম্পর্কে।</p><p>দীর্ঘদিনের কাশি, বুকে ব্যথা বা অকারণে ওজন কমে যাওয়া অনেকেই সাধারণ সমস্যা ভেবে এড়িয়ে যান। কিন্তু শুরুতে ফুসফুসের ক্যান্সার শনাক্ত করা গেলে চিকিৎসা অনেক সহজ ও কার্যকর হয়। জেনে নিন গুরুত্বপূর্ণ লক্ষণগুলো এবং কখন বিশেষজ্ঞ চিকিৎসকের কাছে যাবেন।</p><p>Oncology (Cancer &amp; Tumor Specialist; includes chemotherapy, targeted therapy, immunotherapy, radiotherapy/palliative care across various cancer types)</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/097-drrifatziacancercare-com/gallery_1.jpg" alt="Dr. Md. Rifat Zia Hossain clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/097-drrifatziacancercare-com/gallery_2.jpg" alt="Dr. Md. Rifat Zia Hossain clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/097-drrifatziacancercare-com/gallery_3.webp" alt="Dr. Md. Rifat Zia Hossain clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Verified feedback shared by patients and families.</span></li><li><span class="edu-bullet"></span><span>“Very attentive consultation and clear explanation of every medicine.”</span></li><li><span class="edu-bullet"></span><span>Insaf Barakah Hospital, Mogbazar</span></li><li><span class="edu-bullet"></span><span>“Checking the live serial online saved us over an hour in the waiting room.”</span></li><li><span class="edu-bullet"></span><span>Delta Hospital, Mirpur</span></li><li><span class="edu-bullet"></span><span>“Calm demeanor, thorough history taking, and no unnecessary tests.”</span></li><li><span class="edu-bullet"></span><span>MBBS Sir Salimullah Medical College (SSMC) SSMC</span></li><li><span class="edu-bullet"></span><span>MD (Oncology) Department of Clinical Oncology MD</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
-    
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Md. Rifat Zia Hossain.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Clinical Oncology Consultation</h3>
-              <p>Comprehensive diagnosis, staging review, and personalized cancer treatment planning.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Chemotherapy &amp; Systemic Therapy</h3>
-              <p>Evidence-based chemotherapy protocols tailored across solid tumors and malignancies.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Targeted Cancer Therapy</h3>
-              <p>Precision molecular and biomarker-guided therapies targeting specific cancer pathways.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Cancer Immunotherapy</h3>
-              <p>Modern immune-checkpoint and biological therapies to help the immune system fight cancer.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Radiotherapy Consultation &amp; Coordination</h3>
-              <p>Multidisciplinary radiation oncology coordination for curative and adjuvant cancer care.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Palliative &amp; Supportive Oncology Care</h3>
-              <p>Compassionate pain management, symptom relief, and quality-of-life support for patients.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Cancers Treated:</h3>
-              <p>Breast Cancer Lung Cancer Cervical Cancer Stomach Cancer Colon Cancer Liver Cancer Prostate Cancer Ovarian Cancer Pancreatic Cancer</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Insaf Barakah Kidney &amp; General Hospital</h3>
-              <p>11, Shaheed Tajuddin Ahmed Sarani, Mogbazar, Dhaka</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Al-Kamy Hospital Limited, Feni</h3>
-              <p>Shaheed Shahidullah Kaiser Road (SSK Road), Feni</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Online Consultation &amp; Second Opinion</h3>
-              <p>Consult remotely by sharing reports before visiting in person.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>WhatsApp Online Consultation</h3>
-              <p>Send your medical reports and get quick specialist guidance.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Second Opinion</h3>
-              <p>Independent review of previous reports and cancer treatment plans.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>ফুসফুসের ক্যান্সার নির্ণয় ও আধুনিক চিকিৎসা: ভুল চিকিৎসায় সময় নষ্ট করবেন না</h3>
-              <p>দীর্ঘদিনের কাশি বা শ্বাসকষ্টে অ্যান্টিবায়োটিক বা ভেষজ ওষুধে সময় নষ্ট করলে ফুসফুসের ক্যান্সার জটিল পর্যায়ে চলে যেতে পারে। জেনে নিন সঠিক পরীক্ষা-নিরীক্ষা, ক্যান্সারের স্টেজ এবং দেশেই বিশ্বমানের আধুনিক চিকিৎসা পদ্ধতি সম্পর্কে।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Quick Links</h3>
-              <p>Services Chambers Articles</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Chambers &amp; Booking</h3>
-              <p>Zero patient data stored online. All serial bookings are confirmed directly via phone or WhatsApp.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Breast Cancer</h3>
+    <section id="sec-0" class="zv-sec is-hero is-dark" style="--sec-bg:rgb(11, 31, 58);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">Your</div><h1 class="zv-h1">Dr. Md. Rifat Zia Hossain</h1><div class="zv-degrees"><span class="zv-degree-pill">Dr. Md. Rifat Zia Hossain | Cancer Specialist &amp; Clinical Oncologist (BMU / BSMMU, Dhaka)</span><span class="zv-degree-pill">Dr. Md. Rifat Zia</span><span class="zv-degree-pill">Dr. Md. Rifat Zia Hossain</span><span class="zv-degree-pill">About the Doctor | Dr. Md. Rifat Zia Hossain</span></div><div class="zv-prose"><p>Associate Professor, Department of Clinical Oncology, Bangladesh Medical University (formerly BSMMU / PG Hospital), Dhaka</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8809611777888">&#128222; +8809611777888</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801886105743?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20consultation%20with%20Dr.%20Md.%20Rifat%20Zia%20Hossain%20at%20Bangladesh%20Medical%20University%20%28BSMMU%20%2F%20PG%20Hospital%29." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
               
-            </article></div>
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/097-drrifatziacancercare-com/m_dac2a72a59.jpg" alt="Dr. Md. Rifat Zia Hossain Associate Professor of Oncology" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>Your Fight, Our Mission.</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(244, 251, 249);--sec-fg:rgb(11, 31, 58);"><div class="zv-wrap">
+            <div class="zv-eyebrow">10,000+</div><div class="zv-grid-2"><article class="zv-card"><p>Years Experience</p></article><article class="zv-card"><p>Procedures &amp; Cases</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(244, 251, 249);--sec-fg:rgb(11, 31, 58);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Breast Cancer</div><h2 class="zv-h2">Treatments &amp; Services</h2><div class="zv-prose"><p>Evidence-based care tailored to every patient.</p><p>Comprehensive diagnosis, staging review, and personalized cancer treatment planning.</p><p>Evidence-based chemotherapy protocols tailored across solid tumors and malignancies.</p><p>Precision molecular and biomarker-guided therapies targeting specific cancer pathways.</p><p>Modern immune-checkpoint and biological therapies to help the immune system fight cancer.</p><p>Multidisciplinary radiation oncology coordination for curative and adjuvant cancer care.</p></div><div class="zv-grid-3"><article class="zv-card"><p>Breast Cancer</p></article><article class="zv-card"><p>Cervical Cancer</p></article><article class="zv-card"><p>Stomach Cancer</p></article><article class="zv-card"><p>Prostate Cancer</p></article><article class="zv-card"><p>Ovarian Cancer</p></article><article class="zv-card"><p>Pancreatic Cancer</p></article></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(244, 251, 249);--sec-fg:rgb(11, 31, 58);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Chamber-1</div><h2 class="zv-h2">Consultation Chambers</h2><div class="zv-prose"><p>Real-time visiting status in Asia/Dhaka time zone.</p><p>Consult remotely by sharing reports before visiting in person.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8809611777888">For Serial</a><a class="zv-btn zv-btn-primary" href="https://wa.me/8801886105743?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20consultation%20with%20Dr.%20Md.%20Rifat%20Zia%20Hossain%20at%20Bangladesh%20Medical%20University%20%28BSMMU%20%2F%20PG%20Hospital%29.">WhatsApp</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Bangladesh Medical University (formerly PG Hospital / BSMMU)</h3><p>Chamber-1</p></article><article class="zv-card"><h3>Insaf Barakah Kidney &amp; General Hospital</h3><p>Chamber-2</p></article><article class="zv-card"><h3>Delta Hospital, Mirpur</h3><p>Chamber-3</p></article><article class="zv-card"><h3>Al-Kamy Hospital Limited, Feni</h3><p>Chamber-4</p></article><article class="zv-card"><h3>WhatsApp Online Consultation</h3><p>Send your medical reports and get quick specialist guidance.</p></article><article class="zv-card"><h3>Second Opinion</h3><p>Independent review of previous reports and cancer treatment plans.</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(244, 251, 249);--sec-fg:rgb(11, 31, 58);"><div class="zv-wrap">
+            <h2 class="zv-h2">Patient Experiences</h2><div class="zv-prose"><p>Verified feedback shared by patients and families.</p><p>“Very attentive consultation and clear explanation of every medicine.”</p><p>Insaf Barakah Hospital, Mogbazar</p><p>“Checking the live serial online saved us over an hour in the waiting room.”</p><p>Delta Hospital, Mirpur</p><p>“Calm demeanor, thorough history taking, and no unnecessary tests.”</p></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(244, 251, 249);--sec-fg:rgb(11, 31, 58);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Preventive Care</div><h2 class="zv-h2">Latest Health Articles</h2><div class="zv-prose"><p>Practical medical guidance written for patients.</p><p>দীর্ঘদিনের কাশি বা শ্বাসকষ্টে অ্যান্টিবায়োটিক বা ভেষজ ওষুধে সময় নষ্ট করলে ফুসফুসের ক্যান্সার জটিল পর্যায়ে চলে যেতে পারে। জেনে নিন সঠিক পরীক্ষা-নিরীক্ষা, ক্যান্সারের স্টেজ এবং দেশেই বিশ্বমানের আধুনিক চিকিৎসা পদ্ধতি সম্পর্কে।</p><p>দীর্ঘদিনের কাশি, বুকে ব্যথা বা অকারণে ওজন কমে যাওয়া অনেকেই সাধারণ সমস্যা ভেবে এড়িয়ে যান। কিন্তু শুরুতে ফুসফুসের ক্যান্সার শনাক্ত করা গেলে চিকিৎসা অনেক সহজ ও কার্যকর হয়। জেনে নিন গুরুত্বপূর্ণ লক্ষণগুলো এবং কখন বিশেষজ্ঞ চিকিৎসকের কাছে যাবেন।</p></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(244, 251, 249);--sec-fg:rgb(11, 31, 58);"><div class="zv-wrap">
+            <h2 class="zv-h2">Frequently Asked Questions</h2><div class="zv-prose"><p>Quick answers on serial booking, fees, and visiting hours.</p></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(244, 251, 249);--sec-fg:rgb(11, 31, 58);"><div class="zv-wrap">
+            <h2 class="zv-h2">Dr. Md. Rifat Zia Hossain</h2><div class="zv-prose"><p>Oncology (Cancer &amp; Tumor Specialist; includes chemotherapy, targeted therapy, immunotherapy, radiotherapy/palliative care across various cancer types)</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Book Appointment</a><a class="zv-btn zv-btn-primary" href="https://wa.me/8801886105743?text=Hello%2C%20I%20would%20like%20to%20book%20a%20Friday%20serial%20with%20Dr.%20Md.%20Rifat%20Zia%20Hossain%20at%20Al-Kamy%20Hospital%20Limited%2C%20Feni.">WhatsApp</a></div><div class="zv-grid-3"><article class="zv-card"><p>Book Appointment</p></article></div></div></section>
+    
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(244, 251, 249);--sec-fg:rgb(11, 31, 58);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Bangladesh Medical University (formerly PG Hospital / BSMMU)</h3><p>Shahbag, Dhaka-1000 (Kazi Nazrul Islam Avenue), Dhaka Schedule: Saturday to Thursday Time: 9:00 AM to 2:00 PM Off Day: Friday</p></div><div class="zv-chamber-box"><h3>Insaf Barakah Kidney &amp; General Hospital</h3><p>11, Shaheed Tajuddin Ahmed Sarani, Mogbazar, Dhaka Schedule: Saturday to Thursday Time: 2:30 PM to 7:30 PM Off Day: Friday</p></div><div class="zv-chamber-box"><h3>Delta Hospital, Mirpur</h3><p>26/2, Principal Abul Kashem Road, Mirpur-1, Dhaka-1216 Schedule: Saturday to Thursday Time: 8:00 PM to 10:00 PM Off Day: Friday</p></div><div class="zv-chamber-box"><h3>Al-Kamy Hospital Limited, Feni</h3><p>Shaheed Shahidullah Kaiser Road (SSK Road), Feni Schedule: Friday Time: 9:00 AM to 5:00 PM Off Day: Saturday to Thursday</p></div><div class="zv-chamber-box"><h3>Visiting Schedule</h3><p>Shahbag, Dhaka-1000 (Kazi Nazrul Islam Avenue), Dhaka Schedule: Saturday to Thursday Time: 9:00 AM to 2:00 PM Off Day: Friday Arrival Instructions: Bring hospital ticket/registration and previous oncology reports.</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8809611777888">&#128222; +8809611777888</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801886105743">&#128222; +8801886105743</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801716306631">&#128222; +8801716306631</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801301254924">&#128222; +8801301254924</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Bangladesh Medical University (formerly PG Hospital / BSMMU)</h3>
-              <p>Shahbag, Dhaka-1000 (Kazi Nazrul Islam Avenue), Dhaka Schedule: Saturday to Thursday Time: 9:00 AM to 2:00 PM Off Day: Friday</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809611777888">&#128222; +8809611777888</a><a class="btn btn-outline btn-sm" href="tel:+8801886105743">&#128222; +8801886105743</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Insaf Barakah Kidney &amp; General Hospital</h3>
-              <p>11, Shaheed Tajuddin Ahmed Sarani, Mogbazar, Dhaka Schedule: Saturday to Thursday Time: 2:30 PM to 7:30 PM Off Day: Friday</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809611777888">&#128222; +8809611777888</a><a class="btn btn-outline btn-sm" href="tel:+8801886105743">&#128222; +8801886105743</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Delta Hospital, Mirpur</h3>
-              <p>26/2, Principal Abul Kashem Road, Mirpur-1, Dhaka-1216 Schedule: Saturday to Thursday Time: 8:00 PM to 10:00 PM Off Day: Friday</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809611777888">&#128222; +8809611777888</a><a class="btn btn-outline btn-sm" href="tel:+8801886105743">&#128222; +8801886105743</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Al-Kamy Hospital Limited, Feni</h3>
-              <p>Shaheed Shahidullah Kaiser Road (SSK Road), Feni Schedule: Friday Time: 9:00 AM to 5:00 PM Off Day: Saturday to Thursday</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809611777888">&#128222; +8809611777888</a><a class="btn btn-outline btn-sm" href="tel:+8801886105743">&#128222; +8801886105743</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Visiting Schedule</h3>
-              <p>Shahbag, Dhaka-1000 (Kazi Nazrul Islam Avenue), Dhaka Schedule: Saturday to Thursday Time: 9:00 AM to 2:00 PM Off Day: Friday Arrival Instructions: Bring hospital ticket/registration and previous oncology reports.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809611777888">&#128222; +8809611777888</a><a class="btn btn-outline btn-sm" href="tel:+8801886105743">&#128222; +8801886105743</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Consultation Chambers</h3>
-              <p>Real-time visiting status in Asia/Dhaka time zone.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8809611777888">&#128222; +8809611777888</a><a class="btn btn-outline btn-sm" href="tel:+8801886105743">&#128222; +8801886105743</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Md. Rifat Zia Hossain&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Md. Rifat Zia Hossain" data-wa="https://wa.me/8801886105743?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20consultation%20with%20Dr.%20Md.%20Rifat%20Zia%20Hossain%20at%20Bangladesh%20Medical%20University%20%28BSMMU%20%2F%20PG%20Hospital%29." data-phone="+8809611777888">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Bangladesh Medical University (formerly PG Hospital / BSMMU)">Bangladesh Medical University (formerly PG Hospital / BSMMU)</option><option value="Insaf Barakah Kidney &amp; General Hospital">Insaf Barakah Kidney &amp; General Hospital</option><option value="Delta Hospital, Mirpur">Delta Hospital, Mirpur</option><option value="Al-Kamy Hospital Limited, Feni">Al-Kamy Hospital Limited, Feni</option><option value="Visiting Schedule">Visiting Schedule</option><option value="Consultation Chambers">Consultation Chambers</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Bangladesh Medical University (formerly PG Hospital / BSMMU)">Bangladesh Medical University (formerly PG Hospital / BSMMU)</option><option value="Insaf Barakah Kidney &amp; General Hospital">Insaf Barakah Kidney &amp; General Hospital</option><option value="Delta Hospital, Mirpur">Delta Hospital, Mirpur</option><option value="Al-Kamy Hospital Limited, Feni">Al-Kamy Hospital Limited, Feni</option><option value="Visiting Schedule">Visiting Schedule</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8809611777888">&#128222; +8809611777888</a><a class="phone-chip" href="tel:+8801886105743">&#128222; +8801886105743</a><a class="phone-chip" href="tel:+8801716306631">&#128222; +8801716306631</a><a class="phone-chip" href="tel:+8801301254924">&#128222; +8801301254924</a><a class="phone-chip" href="tel:+8801974062790">&#128222; +8801974062790</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>ফুসফুসের ক্যান্সারের প্রাথমিক লক্ষণ: কখন চিকিৎসকের পরামর্শ নেবেন?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">দীর্ঘদিনের কাশি, বুকে ব্যথা বা অকারণে ওজন কমে যাওয়া অনেকেই সাধারণ সমস্যা ভেবে এড়িয়ে যান। কিন্তু শুরুতে ফুসফুসের ক্যান্সার শনাক্ত করা গেলে চিকিৎসা অনেক সহজ ও কার্যকর হয়। জেনে নিন গুরুত্বপূর্ণ লক্ষণগুলো এবং কখন বিশেষজ্ঞ চিকিৎসকের কাছে যাবেন।</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Md. Rifat Zia Hossain</h3><p>Associate Professor, Department of Clinical Oncology, Bangladesh Medical University (formerly BSMMU / PG Hospital), Dhaka</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Latest Health Articles</h3><p>Practical medical guidance written for patients.</p><p>ফুসফুসের ক্যান্সার নির্ণয় ও আধুনিক চিকিৎসা: ভুল চিকিৎসায় সময় নষ্ট করবেন না</p><p>দীর্ঘদিনের কাশি বা শ্বাসকষ্টে অ্যান্টিবায়োটিক বা ভেষজ ওষুধে সময় নষ্ট করলে ফুসফুসের ক্যান্সার জটিল পর্যায়ে চলে যেতে পারে। জেনে নিন সঠিক পরীক্ষা-নিরীক্ষা, ক্যান্সারের স্টেজ এবং দেশেই বিশ্বমানের আধুনিক চিকিৎসা পদ্ধতি সম্পর্কে।</p><p>ফুসফুসের ক্যান্সারের প্রাথমিক লক্ষণ: কখন চিকিৎসকের পরামর্শ নেবেন?</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Md. Rifat Zia Hossain</h3><p>Oncology (Cancer &amp; Tumor Specialist; includes chemotherapy, targeted therapy, immunotherapy, radiotherapy/palliative care across various cancer types)</p><p>Oncology (Cancer &amp; Tumor Specialist; includes chemotherapy, targeted therapy, immunotherapy, radiotherapy/palliative care across various cancer types)</p><p>Zero patient data stored online. All serial bookings are confirmed directly via phone or WhatsApp.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Md. Rifat Zia Hossain</h3><p>Current Designation &amp; Affiliation</p><p>Associate Professor, Department of Clinical Oncology, Bangladesh Medical University (formerly BSMMU / PG Hospital), Dhaka</p><p>MBBS (Sir Salimullah Medical College / SSMC), MD (Oncology)</p><p>Oncology (Cancer &amp; Tumor Specialist; includes chemotherapy, targeted therapy, immunotherapy, radiotherapy/palliative care across various cancer types)</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Md. Rifat Zia Hossain</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Medical Oncology (Cancer Specialist) (ক্যান্সার)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8809611777888 / +8801886105743</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Md. Rifat Zia Hossain</h3>
+          <div style="font-size:14px;color:#94a3b8;">Medical Oncology (Cancer Specialist) (ক্যান্সার)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8809611777888 / +8801886105743</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/share/1ExZmefgP9/" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://drrifatziacancercare.com" target="_blank" rel="noopener">Original Site (drrifatziacancercare.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drrifatziacancercare.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drrifatziacancercare.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Md. Rifat Zia Hossain. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8809611777888">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801886105743?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20consultation%20with%20Dr.%20Md.%20Rifat%20Zia%20Hossain%20at%20Bangladesh%20Medical%20University%20%28BSMMU%20%2F%20PG%20Hospital%29." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

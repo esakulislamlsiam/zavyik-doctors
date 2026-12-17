@@ -7,337 +7,154 @@
   <meta name="description" content="Dr. O Z M Dastagir, Best Orthopedic and Spine Specialist in Dhaka Bangladesh, Best Orthopedic Doctor in Dhaka, Best Spine Specialist in Dhaka">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400|Rubik:500&amp;display=swap&amp;ver=4.14.5"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0047e5;
-      --accent-dark: #0033ab;
-      --accent-soft: #eef4ff;
-      --accent-rgb: 0, 71, 229;
+      --site-bg: rgb(247, 253, 251);
+      --site-fg: rgb(87, 92, 116);
+      --site-hdr-bg: rgb(247, 253, 251);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(27, 95, 193);
+      --site-accent-fg: #ffffff;
+      --site-radius: 8px;
+      --site-card-radius: 16px;
+      --site-font-body: "Open Sans", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Open Sans", sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #003 &bull; Source: drdastagir.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#003 &bull; Original Design Preserved &amp; Upgraded from drdastagir.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drdastagir.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drdastagir.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.D</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. O Z M Dastagir</div>
-          <div class="brand-spec">Orthopaedic &amp; Trauma Surgery &bull; অর্থোপেডিক</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.D</div>
+        <div>
+          <div class="zv-brand-name">Dr. O Z M Dastagir</div>
+          <div class="zv-brand-spec">Orthopaedic &amp; Trauma Surgery &bull; অর্থোপেডিক</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">About Us</a><a href="#sec-3">Services</a><a href="#chambers">Gallery</a><a href="#chambers">Contact Us</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:10636">Call 10636</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:10636">10636</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">অর্থোপেডিক &bull; Orthopaedic &amp; Trauma Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. O Z M Dastagir</p>
-          <h1 class="hero-title">Dr. O Z M Dastagir</h1>
-          <p class="hero-designation">Dr. O Z M Dastagir -Best Orthopedic and Spine Specialist in Dhaka Bangladesh</p>
-          <div class="degree-tags"><span class="degree-tag">Do You Want to Know About</span><span class="degree-tag">Do You Want to Know About Best Orthopedic and Spine Specialist in Dhaka Bangladesh! Dr. O Z M Dastagir is a Best Orthopedic and Spine Specialist in Dhaka Bangladesh.</span><span class="degree-tag">MBBS, D Ortho, MS (Ortho)</span><span class="degree-tag">FACS (USA), MRCPS (Glasgow, UK)</span></div>
-          <p class="hero-sub">Dr. O Z M Dastagir, Best Orthopedic and Spine Specialist in Dhaka Bangladesh, Best Orthopedic Doctor in Dhaka, Best Spine Specialist in Dhaka</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:10636">&#128222; Call Serial: 10636</a><a class="btn btn-whatsapp" href="https://wa.me/8801724388843?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</span><span><strong>Primary Chamber:</strong> Our Location</span><span><strong>Email:</strong> ozmdastagir@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/003-drdastagir-com/portrait.jpg" alt="Dr. O Z M Dastagir" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.D</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. O Z M Dastagir</div>
-              <div class="portrait-caption-sub">Orthopaedic &amp; Trauma Surgery</div>
-            </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. O Z M Dastagir</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>On Emergency: +880 17 2438 8843</p><p>Spine, Orthopaedic and Trauma Surgeon</p><p>Best Spine and Orthopedic Specialist in Dhaka Bangladesh</p><p>Do You Want to Know About Best Orthopedic and Spine Specialist in Dhaka Bangladesh! Dr. O Z M Dastagir is a Best Orthopedic and Spine Specialist in Dhaka Bangladesh.</p><p>MBBS, D Ortho, MS (Ortho) FACS (USA), MRCPS (Glasgow, UK) Advanced Training in Spine Surgery (USA, UK) Global Spine Diploma, AO Spine (Switzerland) Fellow AO Trauma (Helios Klinikum, Erfurt, Germany) Fellow APSS (St. Mary’s Hospital, Seoul, South Korea) Fellow Endoscopic Spine Surgery (India, South Korea) Fellow AO Spine (Ganga Hospital, Colmbatore, India) Fellow Minimally Invasive Spine Surgery (India) APOA-SIAA Fellow in Arthroplasty (India) WHO Fellow Arthroplasty, Arthroscopy (India) Senior Consultant Orthopaedic, Trauma &amp; Spine Surgery</p><p>এম বি বি এস, ডি-অর্থো, এম এস (অর্থো) গ্লোবাল স্পাইন ডিপ্লোমা ( সুইজারল্যান্ড) ফেলো এ ও ট্রমা ( জার্মানি) এফ এ সি এস(আমেরিকা) ফেলো এ ও স্পাইন এশিয়া প্যাসিফিক ( গংগা হাসপাতাল, কোয়েম্বাটোর,ইন্ডিয়া) ফেলো এন্ডোস্কোপিক স্পাইন সার্জারী ( ইন্ডিয়া, সাউথকোরিয়া) ফেলো মিনিমাল ইনভেসিভ স্পাইন সার্জারী ( ইন্ডিয়া) এপিওএ-এসআইএএ ফেলো আর্থ্রোপ্লাস্টি (ইন্ডিয়া) ডব্লিউ এইচ ও ফেলো আর্থ্রোপ্লাস্টি,আর্থ্রোস্কোপি (ইন্ডিয়া) অর্থোপেডিক, ট্রমা ও স্পাইন সার্জন সিনিয়র কনসালটেন্ট অর্থোপেডিক,ট্রমা ও স্পাইন সার্জারি</p><p>Dr O Z M Dastagir is one of the best Spine,Orthopaedic and Trauma Surgeon in Bangladesh. He is working in National Institute of Traumatology and Orthopaedic Rehabilitation, Dhaka as a Senior Consultant . He is highly trained in Upper Limb, Lower Limb, Pelvic Bone Fractures, Spine Fractures. He is also specilized in Knee ligament injuries( Arthroscopy), Total Hip replacement, Total Knee Replacement, and specializes in all complex Spine Surgeries, Minimal Invasive Spine Surgeries. From Delhi Institute of Trauma and Orthopaedics, he completed his post graduation training under the supervision of Dr. Shekhar Agarwal (Total Hip Replacement, Total Knee Replacement) in Arthroscopy under the supervision of Dr.Shekhar Srivastav with great efficiency. He had Completed Combined 4th ISAKOS Knee Course &amp; 8th Pune Knee Course from Pune (India). He received advanced training in Total Hip &amp; Knee Replacement in India ( Scholarship from the Asia Pacific Orthopedic Association – South Indian Arthroplasty Academy). He has completed post graduate Clinical Fellowship in Minimal Invasive Spine Surgery under supervision of Dr Arvind Kulkarni in Bombay Hospital, Mumbai, India. He has also completed prestigious AO Trauma Fellowship from Helios Klinikum, Erfurt,Germany under Supervision of Prof.Thomas Muckley. He has successfully completed Global Spine Diploma from AO Spine ( Switzerland). He has successfully completed Travelling Fellowship of Korean Society of Spine Surgery( Seoul, Korea).</p><p>Dr. O Z M Dastagir is an most important and best Spine &amp; Orthopedic Specialist in Dhaka Bangladesh. You can trust him for his wide rang of experience about orthopedic, Spinal Problem, Trauma, Accidental Trauma, Arthroplasty, Arthroscopy, Fractures, Pain Management, Bone &amp; Joint Infection</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/003-drdastagir-com/gallery_1.jpg" alt="Dr. O Z M Dastagir clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/003-drdastagir-com/gallery_2.jpg" alt="Dr. O Z M Dastagir clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/003-drdastagir-com/gallery_3.jpg" alt="Dr. O Z M Dastagir clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Do You Want to Know About</span></li><li><span class="edu-bullet"></span><span>Do You Want to Know About Best Orthopedic and Spine Specialist in Dhaka Bangladesh! Dr. O Z M Dastagir is a Best Orthopedic and Spine Specialist in Dhaka Bangladesh.</span></li><li><span class="edu-bullet"></span><span>MBBS, D Ortho, MS (Ortho)</span></li><li><span class="edu-bullet"></span><span>FACS (USA), MRCPS (Glasgow, UK)</span></li><li><span class="edu-bullet"></span><span>Global Spine Diploma, AO Spine (Switzerland)</span></li><li><span class="edu-bullet"></span><span>Fellow AO Trauma (Helios Klinikum, Erfurt, Germany)</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
-    
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. O Z M Dastagir.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Do You Want to Know About</h3>
-              <p>Do You Want to Know About Best Orthopedic and Spine Specialist in Dhaka Bangladesh! Dr. O Z M Dastagir is a Best Orthopedic and Spine Specialist in Dhaka Bangladesh.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Orthopedic</h3>
-              <p>Orthopedic specialists provide a wide range of services aimed at diagnosing, treating, and preventing musculoskeletal conditions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Spinal Problem</h3>
-              <p>Spinal problems can involve a variety of conditions affecting the spine, such as herniated discs, degenerative disc disease, scoliosis, spinal stenosis, or sciatica.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Trauma</h3>
-              <p>Trauma surgeons are specialized medical professionals who manage patients with severe, often life-threatening injuries caused by accidents, violence, or other traumatic events.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Accidental Trauma</h3>
-              <p>An Accident Trauma Specialist is a healthcare professional who specializes in the treatment and care of individuals who have experienced physical or emotional trauma due to accidents,</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Arthroplasty</h3>
-              <p>An Arthroplasty Specialist is a medical professional, typically an orthopedic surgeon, who specializes in joint replacement surgeries.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Arthroscopy</h3>
-              <p>Arthroscopy is a highly advanced, minimally invasive surgical technique used to diagnose and treat problems inside a joint. Instead of making large incisions</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Fractures</h3>
-              <p>A fracture is a medical term for a broken bone, ranging from a thin hairline crack to a complete break that pierces the skin.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Pain Management</h3>
-              <p>Pain management is a specialized branch of healthcare focused on diagnosing, treating, and easing different types of pain—whether acute (short-term), chronic (long-term), or related to specific conditions.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Bone &amp; Joint Infection</h3>
-              <p>A bone and joint infection, medically known as osteomyelitis (bone) and septic arthritis (joint), occurs when harmful bacteria or fungi invade the bones, cartilage, or surrounding soft tissues.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Our Main Service</h3>
-              <p>Orthopedic Spinal Problem Accidental Trauma Arthroplasty Arthroscopy Fractures Pain Management Bone &amp; Joint Infection</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Our Facilities</h3>
-              <p>wide rang of experience about orthopedic, Spinal Problem, Trauma, Accidental Trauma, Arthroplasty, Arthroscopy, Fractures, Pain Management, Bone &amp; Joint Infection</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Book an appoitnment</h3>
-              <p>10636, 09666787801, 01724388843</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Call Us</h3>
-              <p>10636, 09666787801, 01724388843</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Email Us</h3>
-              <p>ozmdastagir@gmail.com</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Play The Video</h3>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Best Spine and Orthopedic Specialist in Dhaka Bangladesh</div><h1 class="zv-h1">Dr. O Z M Dastagir</h1><div class="zv-degrees"><span class="zv-degree-pill">Do You Want to Know About</span><span class="zv-degree-pill">Do You Want to Know About Best Orthopedic and Spine Specialist in Dhaka Bangladesh! Dr. O Z M Dastagir is a Best Orthopedic and Spine Specialist in Dhaka Bangladesh.</span><span class="zv-degree-pill">MBBS, D Ortho, MS (Ortho)</span><span class="zv-degree-pill">FACS (USA), MRCPS (Glasgow, UK)</span></div><div class="zv-prose"><p>Best Spine and Orthopedic Specialist in Dhaka Bangladesh</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:10636">&#128222; 10636</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801724388843?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div><div class="zv-multi-imgs"><img src="../../assets/doctors/003-drdastagir-com/portrait.jpg" alt="Dr. O Z M Dastagir" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-prose"><p>Do You Want to Know About Best Orthopedic and Spine Specialist in Dhaka Bangladesh! Dr. O Z M Dastagir is a Best Orthopedic and Spine Specialist in Dhaka Bangladesh.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Make An Appointment</a><a class="zv-btn zv-btn-outline" href="#chambers">Learn More</a></div><div class="zv-grid-3"><article class="zv-card"><p>Make An Appointment</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-eyebrow">MBBS, D Ortho, MS (Ortho)</div><h2 class="zv-h2">Dr. O Z M Dastagir</h2><div class="zv-prose"><p>MBBS, D Ortho, MS (Ortho) FACS (USA), MRCPS (Glasgow, UK) Advanced Training in Spine Surgery (USA, UK) Global Spine Diploma, AO Spine (Switzerland) Fellow AO Trauma (Helios Klinikum, Erfurt, Germany) Fellow APSS (St. Mary’s Hospital, Seoul, South Korea) Fellow Endoscopic Spine Surgery (India, South Korea) Fellow AO Spine (Ganga Hospital, Colmbatore, India) Fellow Minimally Invasive Spine Surgery (India) APOA-SIAA Fellow in Arthroplasty (India) WHO Fellow Arthroplasty, Arthroscopy (India) Senior Consultant Orthopaedic, Trauma &amp; Spine Surgery</p><p>BMDC Reg. No-A46867</p><p>এম বি বি এস, ডি-অর্থো, এম এস (অর্থো) গ্লোবাল স্পাইন ডিপ্লোমা ( সুইজারল্যান্ড) ফেলো এ ও ট্রমা ( জার্মানি) এফ এ সি এস(আমেরিকা) ফেলো এ ও স্পাইন এশিয়া প্যাসিফিক ( গংগা হাসপাতাল, কোয়েম্বাটোর,ইন্ডিয়া) ফেলো এন্ডোস্কোপিক স্পাইন সার্জারী ( ইন্ডিয়া, সাউথকোরিয়া) ফেলো মিনিমাল ইনভেসিভ স্পাইন সার্জারী ( ইন্ডিয়া) এপিওএ-এসআইএএ ফেলো আর্থ্রোপ্লাস্টি (ইন্ডিয়া) ডব্লিউ এইচ ও ফেলো আর্থ্রোপ্লাস্টি,আর্থ্রোস্কোপি (ইন্ডিয়া) অর্থোপেডিক, ট্রমা ও স্পাইন সার্জন সিনিয়র কনসালটেন্ট অর্থোপেডিক,ট্রমা ও স্পাইন সার্জারি</p><p>Dr. O Z M Dastagir is an most important and best Spine &amp; Orthopedic Specialist in Dhaka Bangladesh. You can trust him for his wide rang of experience about orthopedic, Spinal Problem, Trauma, Accidental Trauma, Arthroplasty, Arthroscopy, Fractures, Pain Management, Bone &amp; Joint Infection</p><p>Orthopedic specialists provide a wide range of services aimed at diagnosing, treating, and preventing musculoskeletal conditions.</p><p>Spinal problems can involve a variety of conditions affecting the spine, such as herniated discs, degenerative disc disease, scoliosis, spinal stenosis, or sciatica.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read More</a></div><div class="zv-grid-2"><article class="zv-card"><p>Play The Video</p></article><article class="zv-card"><h3>High Quality Treatment</h3><p>Unmatched Expertise</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/003-drdastagir-com/m_3774b93cee.jpg" alt="Best Orthopedic and Spine Surgeon in Dhaka Bangladesh" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/003-drdastagir-com/m_99237fbdc7.jpg" alt="Dr. O Z M Dastagir" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/003-drdastagir-com/m_99237fbdc7.jpg" alt="Dr. O Z M Dastagir" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/003-drdastagir-com/m_99237fbdc7.jpg" alt="Dr. O Z M Dastagir" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Book An Appoitnment</div><h2 class="zv-h2">Our Main Service</h2><div class="zv-prose"><p>wide rang of experience about orthopedic, Spinal Problem, Trauma, Accidental Trauma, Arthroplasty, Arthroscopy, Fractures, Pain Management, Bone &amp; Joint Infection</p><p>Popular Diagnostic Center, Dhanmondi Room No. 513, House No. 16, Road No. 2, Dhanmondi, Dhaka</p><p>Do You Want to Know About Best Orthopedic and Spine Specialist in Dhaka Bangladesh! Dr. O Z M Dastagir is a Best Orthopedic and Spine Specialist in Dhaka Bangladesh.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Start Now</a></div><div class="zv-grid-3"><article class="zv-card"><h3>Book An Appoitnment</h3><p>Start Now</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                
+              </div>
               
-            </article></div>
-          </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/003-drdastagir-com/m_99237fbdc7.jpg" alt="Dr. O Z M Dastagir" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
             
-            <article class="chamber-card">
-              <h3>Our Location</h3>
-              <p>Popular Diagnostic Center, Dhanmondi Room No. 513, House No. 16, Road No. 2, Dhanmondi, Dhaka</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:10636">&#128222; 10636</a><a class="btn btn-outline btn-sm" href="tel:09666787801">&#128222; 09666787801</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Address</h3>
-              <p>Popular Diagnostic Center, Dhanmondi, Dhaka</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:10636">&#128222; 10636</a><a class="btn btn-outline btn-sm" href="tel:09666787801">&#128222; 09666787801</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Brahmanbaria Medical College Hospital Ltd</h3>
-              <p>Room No. 513, House No. 16, Road No. 2, Dhanmondi, Dhaka Visiting Hours: 5.00pm - 9.00pm (Friday Closed) For Appointment: 10636, 09666787801, 01724388843 Ghatura, Brahmanbaria Visiting Hours: Friday (11 am to 5 pm) For Appointment: +8801733382345</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:10636">&#128222; 10636</a><a class="btn btn-outline btn-sm" href="tel:09666787801">&#128222; 09666787801</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Our Location - Dhaka</h3>
-              <p>Popular Diagnostic Center, Dhanmondi Room No. 513, House No. 16, Road No. 2, Dhanmondi, Dhaka Visiting Hours: 5.00pm - 9.00pm (Friday Closed) For Appointment: 10636, 09666787801, 01724388843</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:10636">&#128222; 10636</a><a class="btn btn-outline btn-sm" href="tel:09666787801">&#128222; 09666787801</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Our Location - Brahmanbaria</h3>
-              <p>Brahmanbaria Medical College Hospital Ltd Ghatura, Brahmanbaria Visiting Hours: Friday (11 am to 5 pm) For Appointment: +8801733382345</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:10636">&#128222; 10636</a><a class="btn btn-outline btn-sm" href="tel:09666787801">&#128222; 09666787801</a></div>
-            </article>
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/003-drdastagir-com/m_a6141fa496.jpg" alt="Dr. O Z M Dastagir" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/003-drdastagir-com/m_0096dcd6f7.jpg" alt="Best Orthopedic and Spine Surgeon in Dhaka Bangladesh" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View Full Image Gallery</a></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            </div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Get One Step Ahead Of Disease</h2><div class="zv-prose"><p>Do You Want to Know About Best Orthopedic and Spine Specialist in Dhaka Bangladesh! Dr. O Z M Dastagir is a Best Orthopedic and Spine Specialist in Dhaka Bangladesh.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Make An Appointment</a></div>
+            </div>
+            
+            </div></section><section id="sec-8" class="zv-sec  is-dark" style="--sec-bg:rgb(27, 95, 193);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-eyebrow">Address</div><div class="zv-grid-3"><article class="zv-card"><h3>Address</h3><p>Popular Diagnostic Center, Dhanmondi, Dhaka</p></article><article class="zv-card"><h3>Call Us</h3><p>10636, 09666787801, 01724388843</p></article><article class="zv-card"><h3>Email Us</h3><p>ozmdastagir@gmail.com</p></article></div></div></section>
+    
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Our Location</h3><p>Popular Diagnostic Center, Dhanmondi Room No. 513, House No. 16, Road No. 2, Dhanmondi, Dhaka</p></div><div class="zv-chamber-box"><h3>Address</h3><p>Popular Diagnostic Center, Dhanmondi, Dhaka</p></div><div class="zv-chamber-box"><h3>Brahmanbaria Medical College Hospital Ltd</h3><p>Room No. 513, House No. 16, Road No. 2, Dhanmondi, Dhaka Visiting Hours: 5.00pm - 9.00pm (Friday Closed) For Appointment: 10636, 09666787801, 01724388843 Ghatura, Brahmanbaria Visiting Hours: Friday (11 am to 5 pm) For Appointment: +8801733382345</p></div><div class="zv-chamber-box"><h3>Our Location - Dhaka</h3><p>Popular Diagnostic Center, Dhanmondi Room No. 513, House No. 16, Road No. 2, Dhanmondi, Dhaka Visiting Hours: 5.00pm - 9.00pm (Friday Closed) For Appointment: 10636, 09666787801, 01724388843</p></div><div class="zv-chamber-box"><h3>Our Location - Brahmanbaria</h3><p>Brahmanbaria Medical College Hospital Ltd Ghatura, Brahmanbaria Visiting Hours: Friday (11 am to 5 pm) For Appointment: +8801733382345</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:10636">&#128222; 10636</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09666787801">&#128222; 09666787801</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01724388843">&#128222; 01724388843</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801733382345">&#128222; +8801733382345</a></div>
           </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. O Z M Dastagir&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. O Z M Dastagir" data-wa="https://wa.me/8801724388843?text=Assalamu Alaikum, I would like to book an appointment." data-phone="10636">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Our Location">Our Location</option><option value="Address">Address</option><option value="Brahmanbaria Medical College Hospital Ltd">Brahmanbaria Medical College Hospital Ltd</option><option value="Our Location - Dhaka">Our Location - Dhaka</option><option value="Our Location - Brahmanbaria">Our Location - Brahmanbaria</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Our Location">Our Location</option><option value="Address">Address</option><option value="Brahmanbaria Medical College Hospital Ltd">Brahmanbaria Medical College Hospital Ltd</option><option value="Our Location - Dhaka">Our Location - Dhaka</option><option value="Our Location - Brahmanbaria">Our Location - Brahmanbaria</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:10636">&#128222; 10636</a><a class="phone-chip" href="tel:09666787801">&#128222; 09666787801</a><a class="phone-chip" href="tel:01724388843">&#128222; 01724388843</a><a class="phone-chip" href="tel:+8801733382345">&#128222; +8801733382345</a><a class="phone-chip" href="tel:09613787801">&#128222; 09613787801</a><a class="phone-chip" href="mailto:ozmdastagir@gmail.com">&#9993; ozmdastagir@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. O Z M Dastagir</h3><p>Best Spine and Orthopedic Specialist in Dhaka Bangladesh</p><p>Do You Want to Know About</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Best Orthopedic and Spine Specialist in Dhaka Bangladesh!</h3><p>Do You Want to Know About Best Orthopedic and Spine Specialist in Dhaka Bangladesh! Dr. O Z M Dastagir is a Best Orthopedic and Spine Specialist in Dhaka Bangladesh.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. O Z M Dastagir</h3><p>Expertise : Spine (Degenerative, Trauma, Infection, Deformity), Orthopaedic Surgery, Accident &amp; Trauma Surgery, (Upper Limb Fractures,Lower Limb Fractures, Pelvis Fracture, Spinal Column Fractures, Arthroplasty ( Total Hip Replacement, Total Knee Replacement), Arthroscopy. Fractures, Pain Management, Bone &amp; Joint Infection</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. O Z M Dastagir</h3><p>MBBS, D Ortho, MS (Ortho) FACS (USA), MRCPS (Glasgow, UK) Advanced Training in Spine Surgery (USA, UK) Global Spine Diploma, AO Spine (Switzerland) Fellow AO Trauma (Helios Klinikum, Erfurt, Germany) Fellow APSS (St. Mary’s Hospital, Seoul, South Korea) Fellow Endoscopic Spine Surgery (India, South Korea) Fellow AO Spine (Ganga Hospital, Colmbatore, India) Fellow Minimally Invasive Spine Surgery (India) APOA-SIAA Fellow in Arthroplasty (India) WHO Fellow Arthroplasty, Arthroscopy (India) Senior Consultant Orthopaedic, Trauma &amp; Spine Surgery</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. O Z M Dastagir</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 10636 / 09666787801</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. O Z M Dastagir</h3>
+          <div style="font-size:14px;color:#94a3b8;">Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 10636 / 09666787801</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/ozmdastagir" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.youtube.com/@drozmdastagir1208" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://www.linkedin.com/in/dr-o-z-m-dastagir-1448b5136" target="_blank" rel="noopener">Linkedin Profile &#8599;</a></li><li><a href="https://drdastagir.com" target="_blank" rel="noopener">Original Site (drdastagir.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drdastagir.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drdastagir.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. O Z M Dastagir. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:10636">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801724388843?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

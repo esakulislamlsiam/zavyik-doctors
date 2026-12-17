@@ -7,319 +7,160 @@
   <meta name="description" content="Discover Dr. Samir Mohammad Tasrif, a renowned Nose, Ear, Throat, Head and Neck Specialist and Surgeon (ENT) in Dhaka, offering expert care and comprehensive ENT solutions for patients.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0f766e;
-      --accent-dark: #115e59;
-      --accent-soft: #f0fdfa;
-      --accent-rgb: 15, 118, 110;
+      --site-bg: oklch(1 0 0);
+      --site-fg: oklch(0.22 0 0);
+      --site-hdr-bg: oklch(1 0 0);
+      --site-hdr-fg: #0f172a;
+      --site-accent: #0f766e;
+      --site-accent-fg: #ffffff;
+      --site-radius: 999px;
+      --site-card-radius: 20px;
+      --site-font-body: "Baloo Da 2", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Baloo Da 2", sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #071 &bull; Source: entexpertbd.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#071 &bull; Original Design Preserved &amp; Upgraded from entexpertbd.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://entexpertbd.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://entexpertbd.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.T</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Samir Mohammad Tasrif</div>
-          <div class="brand-spec">ENT (Ear, Nose &amp; Throat) &bull; নাক কান গলা</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/071-entexpertbd-com/m_104460cc3f.webp" alt="Dr. Samir Mohammad Tasrif" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.T</div>
+        <div>
+          <div class="zv-brand-name">Dr. Samir Mohammad Tasrif</div>
+          <div class="zv-brand-spec">ENT (Ear, Nose &amp; Throat) &bull; নাক কান গলা</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">About</a><a href="#sec-2">Services</a><a href="#chambers">FAQ</a><a href="#chambers">Patient&#x27;s Talk</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:09678191911">Call 09678-191911</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:09678191911">09678-191911</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">নাক কান গলা &bull; ENT (Ear, Nose &amp; Throat)</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Samir Mohammad Tasrif</p>
-          <h1 class="hero-title">Dr. Samir Mohammad Tasrif, ENT Specialist &amp; Head-Neck Surgeon</h1>
-          <p class="hero-designation">ENT Specialist &amp; Head-Neck Surgeon</p>
-          <div class="degree-tags"><span class="degree-tag">MBBS – Sylhet MAG Osmani Medical College</span><span class="degree-tag">FCPS (ENT) – Fellow of the College of Physicians &amp; Surgeons, Bangladesh (BCPS)</span></div>
-          <p class="hero-sub">Discover Dr. Samir Mohammad Tasrif, a renowned Nose, Ear, Throat, Head and Neck Specialist and Surgeon (ENT) in Dhaka, offering expert care and comprehensive ENT solutions for patients.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:09678191911">&#128222; Call Serial: 09678-191911</a><a class="btn btn-whatsapp" href="https://wa.me/8801761901900?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</span><span><strong>Primary Chamber:</strong> Education</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/071-entexpertbd-com/portrait.jpg" alt="Dr. Samir Mohammad Tasrif" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.T</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Samir Mohammad Tasrif</div>
-              <div class="portrait-caption-sub">ENT (Ear, Nose &amp; Throat)</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:oklch(1 0 0);--sec-fg:oklch(0.22 0 0);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">নাক কান গলা • ENT (Ear, Nose &amp; Throat)</div><h1 class="zv-h1">Dr. Samir Mohammad Tasrif, ENT Specialist &amp; Head-Neck Surgeon</h1><div class="zv-degrees"><span class="zv-degree-pill">MBBS – Sylhet MAG Osmani Medical College</span><span class="zv-degree-pill">FCPS (ENT) – Fellow of the College of Physicians &amp; Surgeons, Bangladesh (BCPS)</span></div><div class="zv-prose"><p>ENT Surgeon | Specialist in ENT related diseases and associated Allergies &amp; Vertigo related ENT Disorders.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:09678191911">&#128222; 09678-191911</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801761901900?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/071-entexpertbd-com/m_0f38fcfa75.webp" alt="Image of Dr. Samir Mohammad Tasrif" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Samir Mohammad Tasrif</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>ENT Surgeon | Specialist in ENT related diseases and associated Allergies &amp; Vertigo related ENT Disorders.</p><p>Dr. Samir Mohammad Tasrif is a highly skilled and dedicated ENT (Ear, Nose &amp; Throat) and Head-Neck, Thyroid, and Parathyroid surgeon with a strong commitment to delivering comprehensive and compassionate care for patients with ENT and head-neck disorders. With years of clinical and surgical experience, he has earned a stellar reputation for his expertise in a wide range of ENT surgeries and non-surgical treatments, including vertigo management, allergic manifestations of ENT conditions as well as snoring and sleep apnoea .</p><p>MBBS – Sylhet MAG Osmani Medical College</p><p>FCPS (ENT) – Fellow of the College of Physicians &amp; Surgeons, Bangladesh (BCPS)</p><p>ENT surgeries, vertigo management, allergic ENT conditions, snoring &amp; sleep apnoea treatment.</p><p>Expert ENT care tailored to your unique needs</p><p>Includes tympanoplasty, mastoidectomy, myringotomy, ossiculoplasty, and stapedotomy for comprehensive ear care.</p><p>Functional Endoscopic Sinus Surgery (FESS), septoplasty, turbinoplasty, polypectomy, and rhinoplasty (cosmetic &amp; functional).</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/071-entexpertbd-com/gallery_1.jpg" alt="Dr. Samir Mohammad Tasrif clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Head &amp; Neck Cancer Surgery – Kailash Cancer Research Hospital, India</span></li><li><span class="edu-bullet"></span><span>Endoscopic Thyroid Surgery – Bumrungrad International Hospital, Thailand</span></li><li><span class="edu-bullet"></span><span>Endoscopic Sinus Surgery – Changi General Hospital, Singapore</span></li><li><span class="edu-bullet"></span><span>Laser Surgery for ENT Procedures</span></li><li><span class="edu-bullet"></span><span>Micro Ear Surgery</span></li><li><span class="edu-bullet"></span><span>Sleep Surgery</span></li><li><span class="edu-bullet"></span><span>Book Appointment</span></li><li><span class="edu-bullet"></span><span>Image Gallery</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>Book Appointment</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:oklch(0.22 0 0);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Schedule a Consultation</div><h2 class="zv-h2">About Dr. Samir</h2><div class="zv-prose"><p>Dr. Samir Mohammad Tasrif is a highly skilled and dedicated ENT (Ear, Nose &amp; Throat) and Head-Neck, Thyroid, and Parathyroid surgeon with a strong commitment to delivering comprehensive and compassionate care for patients with ENT and head-neck disorders. With years of clinical and surgical experience, he has earned a stellar reputation for his expertise in a wide range of ENT surgeries and non-surgical treatments, including vertigo management, allergic manifestations of ENT conditions as well as snoring and sleep apnoea.</p><p>MBBS – Sylhet MAG Osmani Medical College</p><p>FCPS (ENT) – Fellow of the College of Physicians &amp; Surgeons, Bangladesh (BCPS)</p><p>ENT surgeries, vertigo management, allergic ENT conditions, snoring &amp; sleep apnoea treatment.</p></div><div class="zv-grid-3"><article class="zv-card"><h3>Education</h3></article><article class="zv-card"><h3>Specialties</h3></article><article class="zv-card"><h3>Advanced Training</h3></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/071-entexpertbd-com/m_f17f313e20.webp" alt="Dr. Samir Mohammad Tasrif" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:oklch(0.977 0.013 236.62);--sec-fg:oklch(0.22 0 0);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Our Services</h2><div class="zv-prose"><p>Expert ENT care tailored to your unique needs</p><p>Includes tympanoplasty, mastoidectomy, myringotomy, ossiculoplasty, and stapedotomy for comprehensive ear care.</p><p>Functional Endoscopic Sinus Surgery (FESS), septoplasty, turbinoplasty, polypectomy, and rhinoplasty (cosmetic &amp; functional).</p><p>Tonsillectomy, adenoidectomy, microlaryngeal surgery, phonosurgery, UPPP for sleep apnea, laryngoscopy, and tracheostomy.</p><p>Thyroidectomy (including endoscopic), parotidectomy, gland excisions, neck dissection for cancer, and excision of neck masses.</p><p>Diagnosis and treatment of BPPV, Meniere’s, vestibular neuritis, migraines, and dizziness with rehab and tailored therapy.</p></div>
+            </div>
+            
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:oklch(1 0 0);--sec-fg:oklch(0.22 0 0);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">House 15, Road 12, Sector 06, Uttara, Dhaka- 1230</div><h2 class="zv-h2">Book Your Appointment</h2><div class="zv-prose"><p>Choose your preferred hospital location and get the care you deserve. Contact us directly or visit the hospital&#x27;s website to book an appointment.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:09678-191911">Contact Now</a><a class="zv-btn zv-btn-outline" href="#chambers">Visit Website</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>Visit Website</p></article></div>
+            </div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:oklch(1 0 0);--sec-fg:oklch(0.22 0 0);"><div class="zv-wrap">
+            <h2 class="zv-h2">Frequently Asked Questions</h2><div class="zv-prose"><p>Got questions? We’ve got the answers you’re looking for.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View More</a></div><div class="zv-grid-3"><article class="zv-card"><p>1. What should I do if my ear suddenly gets blocked, feels locked, muffled, or has a ringing sound?</p></article><article class="zv-card"><p>2. My ear itches all day, and even after using many medicines and ointments, it doesn’t get better. What should I do?</p></article><article class="zv-card"><p>3. Pus or water sometimes comes from my ear, heals on its own, but returns during a cold. How can it be cured?</p></article><article class="zv-card"><p>4. What should I do if my young child frequently has ear infections?</p></article><article class="zv-card"><p>5. My child has a hole in the eardrum. Will it heal on its own?</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:oklch(1 0 0);--sec-fg:oklch(0.22 0 0);"><div class="zv-wrap">
+            <div class="zv-prose"><p>Loading quotes...</p></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:oklch(0.22 0 0);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Image Gallery</h2><div class="zv-prose"><p>A glimpse of our facilities, treatments, and patient care in action.</p><p>Loading images...</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View More</a></div>
+            </div>
+            
+            </div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Samir Mohammad Tasrif.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Specialties</h3>
-              <p>ENT surgeries, vertigo management, allergic ENT conditions, snoring &amp; sleep apnoea treatment.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Advanced Training</h3>
-              <p>Head &amp; Neck Cancer Surgery – Kailash Cancer Research Hospital, India Endoscopic Thyroid Surgery – Bumrungrad International Hospital, Thailand Endoscopic Sinus Surgery – Changi General Hospital, Singapore Laser Surgery for ENT Procedures Micro Ear Surgery Sleep Surgery</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Ear Surgeries</h3>
-              <p>Includes tympanoplasty, mastoidectomy, myringotomy, ossiculoplasty, and stapedotomy for comprehensive ear care.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Nose &amp; Sinus Surgeries</h3>
-              <p>Functional Endoscopic Sinus Surgery (FESS), septoplasty, turbinoplasty, polypectomy, and rhinoplasty (cosmetic &amp; functional).</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Throat &amp; Voice Surgeries</h3>
-              <p>Tonsillectomy, adenoidectomy, microlaryngeal surgery, phonosurgery, UPPP for sleep apnea, laryngoscopy, and tracheostomy.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Head &amp; Neck Surgeries</h3>
-              <p>Thyroidectomy (including endoscopic), parotidectomy, gland excisions, neck dissection for cancer, and excision of neck masses.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Vertigo Management</h3>
-              <p>Diagnosis and treatment of BPPV, Meniere’s, vestibular neuritis, migraines, and dizziness with rehab and tailored therapy.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Allergy-Related ENT Care</h3>
-              <p>Treatment of allergic rhinitis, sinusitis, eustachian tube dysfunction, otitis media, and postnasal drip with advanced diagnostics.</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:oklch(1 0 0);--sec-fg:oklch(0.22 0 0);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Education</h3><p>MBBS – Sylhet MAG Osmani Medical College FCPS (ENT) – Fellow of the College of Physicians &amp; Surgeons, Bangladesh (BCPS)</p></div><div class="zv-chamber-box"><h3>Book Your Appointment</h3><p>Choose your preferred hospital location and get the care you deserve. Contact us directly or visit the hospital&#x27;s website to book an appointment.</p></div><div class="zv-chamber-box"><h3>Book Your Appointment</h3><p>Book Appointment</p></div><div class="zv-chamber-box"><h3>Book Your Appointment</h3><p>BRAC Healthcare Limited 09678-191911 House 15, Road 12, Sector 06, Uttara, Dhaka- 1230</p></div><div class="zv-chamber-box"><h3>Book Your Appointment</h3><p>Omnicare Diagnostic Limited 01761-901900 220/A, Begum Rokeya Avenue, Shewrapara, Dhaka 1207</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09678191911">&#128222; 09678-191911</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01761901900">&#128222; 01761-901900</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Education</h3>
-              <p>MBBS – Sylhet MAG Osmani Medical College FCPS (ENT) – Fellow of the College of Physicians &amp; Surgeons, Bangladesh (BCPS)</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09678191911">&#128222; 09678-191911</a><a class="btn btn-outline btn-sm" href="tel:01761901900">&#128222; 01761-901900</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Book Your Appointment</h3>
-              <p>Choose your preferred hospital location and get the care you deserve. Contact us directly or visit the hospital&#x27;s website to book an appointment.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09678191911">&#128222; 09678-191911</a><a class="btn btn-outline btn-sm" href="tel:01761901900">&#128222; 01761-901900</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Book Your Appointment</h3>
-              <p>Book Appointment</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09678191911">&#128222; 09678-191911</a><a class="btn btn-outline btn-sm" href="tel:01761901900">&#128222; 01761-901900</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Book Your Appointment</h3>
-              <p>BRAC Healthcare Limited 09678-191911 House 15, Road 12, Sector 06, Uttara, Dhaka- 1230</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09678191911">&#128222; 09678-191911</a><a class="btn btn-outline btn-sm" href="tel:01761901900">&#128222; 01761-901900</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Book Your Appointment</h3>
-              <p>Omnicare Diagnostic Limited 01761-901900 220/A, Begum Rokeya Avenue, Shewrapara, Dhaka 1207</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09678191911">&#128222; 09678-191911</a><a class="btn btn-outline btn-sm" href="tel:01761901900">&#128222; 01761-901900</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Book Your Appointment</h3>
-              <p>Loading quotes...</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09678191911">&#128222; 09678-191911</a><a class="btn btn-outline btn-sm" href="tel:01761901900">&#128222; 01761-901900</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Samir Mohammad Tasrif&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Samir Mohammad Tasrif" data-wa="https://wa.me/8801761901900?text=Assalamu Alaikum, I would like to book an appointment." data-phone="09678-191911">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Education">Education</option><option value="Book Your Appointment">Book Your Appointment</option><option value="Book Your Appointment">Book Your Appointment</option><option value="Book Your Appointment">Book Your Appointment</option><option value="Book Your Appointment">Book Your Appointment</option><option value="Book Your Appointment">Book Your Appointment</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Education">Education</option><option value="Book Your Appointment">Book Your Appointment</option><option value="Book Your Appointment">Book Your Appointment</option><option value="Book Your Appointment">Book Your Appointment</option><option value="Book Your Appointment">Book Your Appointment</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:09678191911">&#128222; 09678-191911</a><a class="phone-chip" href="tel:01761901900">&#128222; 01761-901900</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>1 . What should I do if my ear suddenly gets blocked, feels locked, muffled, or has a ringing sound? ১ . হঠাৎ করে কান বন্ধ হয়ে যাওয়া/কানে তালা লাগা /কান তব্দা লাগলে/কানের শো শো শব্দ হলে কি করব?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Got questions? We’ve got the answers you’re looking for.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>2 . My ear itches all day, and even after using many medicines and ointments, it doesn’t get better. What should I do? ২ . সারাদিন ধরে কান চুলকায়, অনেক ওষুধ, মলম ব্যবহার করার পরও কান চুলকানো ভালো হচ্ছে না। কি করব?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Loading quotes...</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Samir Mohammad Tasrif, ENT Specialist &amp; Head-Neck Surgeon</h3><p>ENT Surgeon | Specialist in ENT related diseases and associated Allergies &amp; Vertigo related ENT Disorders.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Image Gallery</h3><p>A glimpse of our facilities, treatments, and patient care in action.</p><p>Dr. Samir Mohammad Tasrif combines precision, patient education, and tailored care to restore comfort, function, and confidence through advanced treatments.</p><p>BRAC Healthcare Limited 09678-191911 House 15, Road 12, Sector 06, Uttara, Dhaka- 1230</p><p>BRAC Healthcare Limited</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Samir Mohammad Tasrif</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 09678-191911 / 01761-901900</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Samir Mohammad Tasrif</h3>
+          <div style="font-size:14px;color:#94a3b8;">ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 09678-191911 / 01761-901900</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/profile.php?id=61571225541829" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.youtube.com/@samirtasrif" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://entexpertbd.com" target="_blank" rel="noopener">Original Site (entexpertbd.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://entexpertbd.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (entexpertbd.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Samir Mohammad Tasrif. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:09678191911">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801761901900?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

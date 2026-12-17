@@ -7,383 +7,171 @@
   <meta name="description" content="Dr. Md. Mahbubur Rahman (Masum), MBBS, FCPS (Plastic Surgery), FACS (USA) — plastic, burn, cleft and aesthetic surgeon in Dhaka. Chamber: Central Hospital, Dhanmondi. Hotline 01556-304153.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0047e5;
-      --accent-dark: #0033ab;
-      --accent-soft: #eef4ff;
-      --accent-rgb: 0, 71, 229;
+      --site-bg: rgb(245, 248, 254);
+      --site-fg: rgb(14, 26, 51);
+      --site-hdr-bg: rgb(245, 248, 254);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(61, 107, 219);
+      --site-accent-fg: #ffffff;
+      --site-radius: 999px;
+      --site-card-radius: 20px;
+      --site-font-body: Manrope, "Hind Siliguri", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Cormorant, "Noto Serif Bengali", Georgia, "Times New Roman", serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #108 &bull; Source: plasticsurgeonbangladesh.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#108 &bull; Original Design Preserved &amp; Upgraded from plasticsurgeonbangladesh.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://plasticsurgeonbangladesh.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://plasticsurgeonbangladesh.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.R</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Md. Mahbubur Rahman</div>
-          <div class="brand-spec">Plastic, Reconstructive &amp; Cosmetic Surgery &bull; প্লাস্টিক সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.R</div>
+        <div>
+          <div class="zv-brand-name">Dr. Md. Mahbubur Rahman</div>
+          <div class="zv-brand-spec">Plastic, Reconstructive &amp; Cosmetic Surgery &bull; প্লাস্টিক সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">About</a><a href="#sec-3">Treatments</a><a href="#chambers">Before &amp; After</a><a href="#chambers">Videos</a><a href="#chambers">Articles</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801556304153">Call +8801556304153</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801556304153">+8801556304153</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">প্লাস্টিক সার্জারি &bull; Plastic, Reconstructive &amp; Cosmetic Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Md. Mahbubur Rahman</p>
-          <h1 class="hero-title">Restoring form returning confidence</h1>
-          <p class="hero-designation">Plastic Surgeon in Dhaka, Bangladesh — Dr. Md. Mahbubur Rahman (Masum)</p>
-          <div class="degree-tags"><span class="degree-tag">Plastic Surgeon in Dhaka, Bangladesh — Dr. Md. Mahbubur Rahman (Masum)</span><span class="degree-tag">Dr. Md. Mahbubur Rahman (Masum) — MBBS, FCPS (Plastic Surgery), FACS (USA)</span><span class="degree-tag">FCPS — Plastic Surgery</span><span class="degree-tag">FACS (USA)</span></div>
-          <p class="hero-sub">Dr. Md. Mahbubur Rahman (Masum), MBBS, FCPS (Plastic Surgery), FACS (USA) — plastic, burn, cleft and aesthetic surgeon in Dhaka. Chamber: Central Hospital, Dhanmondi. Hotline 01556-304153.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801556304153">&#128222; Call Serial: +8801556304153</a><a class="btn btn-whatsapp" href="https://wa.me/8801556304153" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Plastic, Reconstructive &amp; Cosmetic Surgery (প্লাস্টিক সার্জারি)</span><span><strong>Primary Chamber:</strong> Call the hotline</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/portrait.webp" alt="Dr. Md. Mahbubur Rahman" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.R</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Md. Mahbubur Rahman</div>
-              <div class="portrait-caption-sub">Plastic, Reconstructive &amp; Cosmetic Surgery</div>
-            </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Md. Mahbubur Rahman</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Plastic &amp; Reconstructive Surgeon · Dhaka</p><p>Dr. Md. Mahbubur Rahman (Masum) — MBBS, FCPS (Plastic Surgery), FACS (USA)</p><p>Associate Professor, National Institute of Burn &amp; Plastic Surgery. Chamber at Central Hospital, Dhanmondi.</p><p>A passionate, hard-working plastic surgeon born in Bangladesh. MBBS (2003) from Rajshahi Medical College and Fellow in Plastic &amp; Reconstructive Surgery of the Bangladesh College of Physicians and Surgeons (2015). Associate Professor at the National Institute of Burn &amp; Plastic Surgery, consultant plastic surgeon at Central Hospital Ltd., and Chief Plastic Surgeon &amp; Project Director of the Smile Train – Central Hospital Cleft Project.</p><p>Dr. Masum leads the Smile Train – Central Hospital Cleft Project. In this film he talks about treating children born with cleft lip and palate — free of charge — and the milestone of 8,000 surgeries.</p><p>Cleft lip and palate is a birth condition. With timely, modern surgery children can eat, breathe, hear and speak normally — parents should not panic…</p><p>Thirteen simple precautions — in the kitchen, with gas and electricity, hot water, candles and cigarettes — that prevent most burns.</p><p>What if a DNA test showed that your body carries the DNA of two different people? Such cases are real — this is chimerism.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/gallery_1.webp" alt="Dr. Md. Mahbubur Rahman clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/gallery_2.webp" alt="Dr. Md. Mahbubur Rahman clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/gallery_3.webp" alt="Dr. Md. Mahbubur Rahman clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>01 Specialist training Fellow in Plastic &amp; Reconstructive Surgery of the Bangladesh College of Physicians and Surgeons (2015), with FACS (USA).</span></li><li><span class="edu-bullet"></span><span>02 An academic surgeon Associate Professor of Plastic Surgery at the National Institute of Burn &amp; Plastic Surgery, Dhaka.</span></li><li><span class="edu-bullet"></span><span>03 Deep burn experience Managed critically ill burn and plastic surgical patients at Dhaka Medical College Hospital (2015–2019).</span></li><li><span class="edu-bullet"></span><span>04 Cleft care leadership In cleft care since 2005; Chief Plastic Surgeon &amp; Project Director, Smile Train – Central Hospital Cleft Project.</span></li><li><span class="edu-bullet"></span><span>05 International exposure Observed comprehensive cleft care at Great Ormond Street Hospital, London (2016).</span></li><li><span class="edu-bullet"></span><span>06 Patients who understand their care More than a hundred Bangla videos explaining burns, scars, cleft and plastic surgery.</span></li><li><span class="edu-bullet"></span><span>Fellow in Plastic &amp; Reconstructive Surgery of the Bangladesh College of Physicians and Surgeons (2015), with FACS (USA).</span></li><li><span class="edu-bullet"></span><span>Associate Professor of Plastic Surgery at the National Institute of Burn &amp; Plastic Surgery, Dhaka.</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
-    
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Md. Mahbubur Rahman.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Specialist training</h3>
-              <p>Fellow in Plastic &amp; Reconstructive Surgery of the Bangladesh College of Physicians and Surgeons (2015), with FACS (USA).</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>An academic surgeon</h3>
-              <p>Associate Professor of Plastic Surgery at the National Institute of Burn &amp; Plastic Surgery, Dhaka.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Deep burn experience</h3>
-              <p>Managed critically ill burn and plastic surgical patients at Dhaka Medical College Hospital (2015–2019).</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Cleft care leadership</h3>
-              <p>In cleft care since 2005; Chief Plastic Surgeon &amp; Project Director, Smile Train – Central Hospital Cleft Project.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>International exposure</h3>
-              <p>Observed comprehensive cleft care at Great Ormond Street Hospital, London (2016).</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Patients who understand their care</h3>
-              <p>More than a hundred Bangla videos explaining burns, scars, cleft and plastic surgery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Treatment of cleft lip and cleft palate</h3>
-              <p>06 Apr 2023 Cleft lip and palate is a birth condition. With timely, modern surgery children can eat, breathe, hear and speak normally — parents should not panic…</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>How to prevent burns at home and at work</h3>
-              <p>06 Apr 2023 Thirteen simple precautions — in the kitchen, with gas and electricity, hot water, candles and cigarettes — that prevent most burns.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Chimerism: two sets of DNA in one person</h3>
-              <p>06 Apr 2023 What if a DNA test showed that your body carries the DNA of two different people? Such cases are real — this is chimerism.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Consultation</h3>
-              <p>History, examination and — with your consent — clinical photographs. Bring earlier reports.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Your plan</h3>
-              <p>Options, recovery, possible risks and cost explained clearly, so you decide without pressure.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Surgery &amp; follow-up</h3>
-              <p>Surgery at Central Hospital, then dressings, scar care and review visits until you have healed.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Associate Professor of Plastic Surgery</h3>
-              <p>June 2019 – present National Institute of Burn &amp; Plastic Surgery</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Chief Plastic Surgeon &amp; Project Director</h3>
-              <p>January 2017 – present Smile Train – Central Hospital Cleft Project Plastic surgeon and project director of the Smile Train cleft project at Central Hospital.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Consultant Plastic Surgeon</h3>
-              <p>January 2015 – present Central Hospital Ltd.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>01 Burn management and related reconstruction</h3>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(245, 248, 254);--sec-fg:rgb(10, 22, 51);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">PLASTIC &amp; RECONSTRUCTIVE SURGEON · DHAKA</div><h1 class="zv-h1">Restoring form returning confidence</h1><div class="zv-degrees"><span class="zv-degree-pill">Plastic Surgeon in Dhaka, Bangladesh — Dr. Md. Mahbubur Rahman (Masum)</span><span class="zv-degree-pill">Dr. Md. Mahbubur Rahman (Masum) — MBBS, FCPS (Plastic Surgery), FACS (USA)</span><span class="zv-degree-pill">FCPS — Plastic Surgery</span><span class="zv-degree-pill">FACS (USA)</span></div><div class="zv-prose"><p>PLASTIC &amp; RECONSTRUCTIVE SURGEON · DHAKA</p><p>Dr. Md. Mahbubur Rahman (Masum) — MBBS, FCPS (Plastic Surgery), FACS (USA)</p><p>Associate Professor, National Institute of Burn &amp; Plastic Surgery. Chamber at Central Hospital, Dhanmondi.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801556304153">&#128222; +8801556304153</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801556304153" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
               
-            </article></div>
-          </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_23bd2cba49.webp" alt="Dr. Md. Mahbubur Rahman (Masum)" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-2"><article class="zv-card"><p>FCPS — Plastic Surgery</p></article><article class="zv-card"><p>Associate Professor, NIBPS</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(245, 248, 254);--sec-fg:rgb(14, 26, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PLASTIC SURGERY, IN ITS FULLEST SENSE</div><div class="zv-prose"><p>PLASTIC SURGERY, IN ITS FULLEST SENSE</p></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(250, 252, 255);--sec-fg:rgb(14, 26, 51);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">2015 FCPS — Plastic &amp; Reconstructive Surgery</div><h2 class="zv-h2">Dr. Md. Mahbubur Rahman (Masum)</h2><div class="zv-prose"><p>ABOUT THE SURGEON</p><p>MBBS, FCPS (Plastic Surgery), FACS (USA)</p><p>A passionate, hard-working plastic surgeon born in Bangladesh. MBBS (2003) from Rajshahi Medical College and Fellow in Plastic &amp; Reconstructive Surgery of the Bangladesh College of Physicians and Surgeons (2015). Associate Professor at the National Institute of Burn &amp; Plastic Surgery, consultant plastic surgeon at Central Hospital Ltd., and Chief Plastic Surgeon &amp; Project Director of the Smile Train – Central Hospital Cleft Project.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">READ MORE</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_42a56cd7ac.webp" alt="Dr. Md. Mahbubur Rahman (Masum)" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
             
-            <article class="chamber-card">
-              <h3>Call the hotline</h3>
-              <p>Call 01556-304153 for a serial at Central Hospital, Dhanmondi.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801556304153">&#128222; +8801556304153</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Visiting hours</h3>
-              <p>House 2, Road 5, Green Road, Dhanmondi, Dhaka With a central location in Dhanmondi, the chamber is within easy reach from anywhere in Dhaka. The hospital has its own car parking and is easily reached by bus.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801556304153">&#128222; +8801556304153</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Central Hospital Ltd. (Dhanmondi)</h3>
-              <p>House 2, Road 5, Green Road, Dhanmondi, Dhaka</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801556304153">&#128222; +8801556304153</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Central Hospital Ltd. (Dhanmondi)</h3>
-              <p>With a central location in Dhanmondi, the chamber is within easy reach from anywhere in Dhaka. The hospital has its own car parking and is easily reached by bus.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801556304153">&#128222; +8801556304153</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Contact &amp; appointment</h3>
-              <p>Hotline 01556-304153 · Central Hospital Ltd., Dhanmondi · Saturday to Thursday, 3–6 pm.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801556304153">&#128222; +8801556304153</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Contact &amp; appointment</h3>
-              <p>Call the hotline for a serial at Central Hospital, Dhanmondi — Saturday to Thursday, 3 pm to 6 pm.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801556304153">&#128222; +8801556304153</a></div>
-            </article>
+            </div></section><section id="sec-3" class="zv-sec  is-dark" style="--sec-bg:rgb(10, 22, 51);--sec-fg:rgb(234, 240, 255);"><div class="zv-wrap">
+            <div class="zv-eyebrow">TREATMENTS &amp; PROCEDURES</div><h2 class="zv-h2">From reconstruction to refinement</h2><div class="zv-prose"><p>TREATMENTS &amp; PROCEDURES</p></div><div class="zv-grid-3"><article class="zv-card"><p>ACUTE BURNS · CONTRACTURES · CHRONIC WOUNDS</p></article><article class="zv-card"><p>TRAUMA · HAND · CANCER RECONSTRUCTION</p></article><article class="zv-card"><p>SMILE TRAIN · FREE CLEFT SURGERY</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(245, 248, 254);--sec-fg:rgb(14, 26, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">SIGNATURE PROCEDURES</div><h2 class="zv-h2">Procedures patients ask for most</h2><div class="zv-prose"><p>SIGNATURE PROCEDURES</p></div><div class="zv-grid-3"><article class="zv-card"><p>Burn Treatment &amp; Burn Reconstruction</p></article><article class="zv-card"><p>Breast Cancer Surgery &amp; Breast Reconstruction</p></article><article class="zv-card"><p>Cleft Lip &amp; Cleft Palate Surgery</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(250, 252, 255);--sec-fg:rgb(14, 26, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">WHY CHOOSE DR. MASUM</div><h2 class="zv-h2">Training, experience and care, in one surgeon</h2><div class="zv-prose"><p>WHY CHOOSE DR. MASUM</p><p>Fellow in Plastic &amp; Reconstructive Surgery of the Bangladesh College of Physicians and Surgeons (2015), with FACS (USA).</p><p>Associate Professor of Plastic Surgery at the National Institute of Burn &amp; Plastic Surgery, Dhaka.</p><p>Managed critically ill burn and plastic surgical patients at Dhaka Medical College Hospital (2015–2019).</p><p>In cleft care since 2005; Chief Plastic Surgeon &amp; Project Director, Smile Train – Central Hospital Cleft Project.</p><p>Observed comprehensive cleft care at Great Ormond Street Hospital, London (2016).</p></div></div></section><section id="sec-6" class="zv-sec  is-dark" style="--sec-bg:rgb(10, 22, 51);--sec-fg:rgb(234, 240, 255);"><div class="zv-wrap">
+            <div class="zv-eyebrow">SURGICAL EXPERTISE</div><h2 class="zv-h2">Expertise built over two decades in medicine</h2><div class="zv-prose"><p>SURGICAL EXPERTISE</p></div></div></section><section id="sec-7" class="zv-sec  is-dark" style="--sec-bg:rgb(10, 22, 51);--sec-fg:rgb(234, 240, 255);"><div class="zv-wrap">
+            <div class="zv-eyebrow">FEATURED FILM</div><h2 class="zv-h2">8,000 free cleft surgeries — a milestone for children born with cleft lip and palate</h2><div class="zv-prose"><p>Dr. Masum leads the Smile Train – Central Hospital Cleft Project. In this film he talks about treating children born with cleft lip and palate — free of charge — and the milestone of 8,000 surgeries.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">2:07</a><a class="zv-btn zv-btn-outline" href="#chambers">7:10</a></div><div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_445c0ee855.jpg" alt="Rhinoplasty — the real facts about nose surgery" loading="lazy" onerror="this.remove()"><h3>Rhinoplasty — the real facts about nose surgery</h3><p>2:07</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_d53c2d79bf.jpg" alt="What to put on a burn — and what not to" loading="lazy" onerror="this.remove()"><h3>What to put on a burn — and what not to</h3><p>7:10</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_4608b61706.jpg" alt="Cleft lip &amp; palate: the right time for free surgery" loading="lazy" onerror="this.remove()"><h3>Cleft lip &amp; palate: the right time for free surgery</h3><p>5:32</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_0cb3772d43.jpg" alt="Why men develop enlarged breasts — and treatment" loading="lazy" onerror="this.remove()"><h3>Why men develop enlarged breasts — and treatment</h3><p>1:57</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_97625fb842.jpg" alt="Why scars stay and change colour after a wound heals" loading="lazy" onerror="this.remove()"><h3>Why scars stay and change colour after a wound heals</h3><p>3:59</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_08a3b7f8fb.jpg" alt="Plastic surgery vs. cosmetic surgery — the difference" loading="lazy" onerror="this.remove()"><h3>Plastic surgery vs. cosmetic surgery — the difference</h3><p>3:20</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_b08d1c7681.jpg" alt="Solutions for a loose, hanging abdomen" loading="lazy" onerror="this.remove()"><h3>Solutions for a loose, hanging abdomen</h3><p>1:21</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_8106994f7d.jpg" alt="Can burn scars be fully treated?" loading="lazy" onerror="this.remove()"><h3>Can burn scars be fully treated?</h3><p>2:28</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_1bc5bb285b.jpg" alt="Dr. Md. Mahbubur Rahman" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_445c0ee855.jpg" alt="Dr. Md. Mahbubur Rahman" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_d53c2d79bf.jpg" alt="Dr. Md. Mahbubur Rahman" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_4608b61706.jpg" alt="Dr. Md. Mahbubur Rahman" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(250, 252, 255);--sec-fg:rgb(14, 26, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PATIENT STORIES</div><h2 class="zv-h2">Families in their own words, after cleft surgery</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">1:00</a><a class="zv-btn zv-btn-outline" href="#chambers">1:11</a></div><div class="zv-grid-2"><article class="zv-card"><p>Patient Review: ঠোঁট ও তালু কাটা বিনামূল্যে অপারেশন - Dr. Md. Mahbubur Rahman - Smile Train</p></article><article class="zv-card"><p>Patient Review 3: ঠোঁট ও তালু কাটা বিনামূল্যে অপারেশন - Dr. Md. Mahbubur Rahman - Smile Train</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_08b785a1ca.jpg" alt="Dr. Md. Mahbubur Rahman" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_8c63c5f4a4.jpg" alt="Dr. Md. Mahbubur Rahman" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_d7562569ef.jpg" alt="Dr. Md. Mahbubur Rahman" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/108-plasticsurgeonbangladesh-com/m_7e3147271c.jpg" alt="Dr. Md. Mahbubur Rahman" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(245, 248, 254);--sec-fg:rgb(14, 26, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">ARTICLES</div><h2 class="zv-h2">Latest medical articles</h2><div class="zv-grid-3"><article class="zv-card"><h3>Treatment of cleft lip and cleft palate</h3><p>06 APR 2023</p></article><article class="zv-card"><h3>How to prevent burns at home and at work</h3><p>06 APR 2023</p></article><article class="zv-card"><h3>Chimerism: two sets of DNA in one person</h3><p>06 APR 2023</p></article></div></div></section><section id="sec-10" class="zv-sec  is-dark" style="--sec-bg:rgb(10, 22, 51);--sec-fg:rgb(234, 240, 255);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">CONSULTATION</div><h2 class="zv-h2">Your consultation, step by step</h2><div class="zv-prose"><p>Call 01556-304153 for a serial at Central Hospital, Dhanmondi.</p><p>History, examination and — with your consent — clinical photographs. Bring earlier reports.</p><p>Options, recovery, possible risks and cost explained clearly, so you decide without pressure.</p><p>Surgery at Central Hospital, then dressings, scar care and review visits until you have healed.</p></div>
+            </div>
+            
+            </div></section><section id="sec-11" class="zv-sec  " style="--sec-bg:rgb(245, 248, 254);--sec-fg:rgb(14, 26, 51);"><div class="zv-wrap">
+            <h2 class="zv-h2">Frequently asked questions</h2><div class="zv-prose"><p>Call the hotline 01556-304153. Dr. Masum sees patients at Central Hospital Ltd., Dhanmondi, Saturday to Thursday, 3 pm to 6 pm (Friday closed). You can also request a call-back from the website.</p><p>Central Hospital Ltd., House 2, Road 5, Green Road, Dhanmondi, Dhaka. The hospital has its own car parking and is easy to reach by bus.</p><p>Plastic surgery includes reconstructive surgery — restoring function and form after burns, injury, cancer or birth defects — and aesthetic (cosmetic) surgery, which reshapes normal features to change appearance. Cosmetic surgery is one part of plastic surgery.</p><p>No. The word comes from the Greek “plastikos”, meaning to shape or mould. Stitches are used, but plastic surgeons use fine techniques to make scars as inconspicuous as possible.</p><p>Through the Smile Train – Central Hospital Cleft Project, of which Dr. Masum is Project Director, cleft lip and palate surgery is provided free of charge for eligible children. Call the hotline for details.</p><p>Cool the burn under clean running tap water for about 20 minutes (not ice), remove rings and tight clothing, cover loosely with a clean cloth and seek medical care — urgently for large, deep, electrical or facial burns, and for children and older people. Do not apply toothpaste, oil or butter.</p></div></div></section><section id="sec-12" class="zv-sec  " style="--sec-bg:rgb(250, 252, 255);--sec-fg:rgb(14, 26, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CHAMBER</div><h2 class="zv-h2">Central Hospital Ltd. (Dhanmondi)</h2><div class="zv-prose"><p>House 2, Road 5, Green Road, Dhanmondi, Dhaka</p><p>With a central location in Dhanmondi, the chamber is within easy reach from anywhere in Dhaka. The hospital has its own car parking and is easily reached by bus.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">BOOK A CONSULTATION</a><a class="zv-btn zv-btn-outline" href="#chambers">SHOW MAP</a></div></div></section>
+    
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(245, 248, 254);--sec-fg:rgb(14, 26, 51);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Call the hotline</h3><p>Call 01556-304153 for a serial at Central Hospital, Dhanmondi.</p></div><div class="zv-chamber-box"><h3>Visiting hours</h3><p>House 2, Road 5, Green Road, Dhanmondi, Dhaka With a central location in Dhanmondi, the chamber is within easy reach from anywhere in Dhaka. The hospital has its own car parking and is easily reached by bus.</p></div><div class="zv-chamber-box"><h3>Central Hospital Ltd. (Dhanmondi)</h3><p>House 2, Road 5, Green Road, Dhanmondi, Dhaka</p></div><div class="zv-chamber-box"><h3>Central Hospital Ltd. (Dhanmondi)</h3><p>With a central location in Dhanmondi, the chamber is within easy reach from anywhere in Dhaka. The hospital has its own car parking and is easily reached by bus.</p></div><div class="zv-chamber-box"><h3>Contact &amp; appointment</h3><p>Hotline 01556-304153 · Central Hospital Ltd., Dhanmondi · Saturday to Thursday, 3–6 pm.</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801556304153">&#128222; +8801556304153</a></div>
           </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Md. Mahbubur Rahman&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Md. Mahbubur Rahman" data-wa="https://wa.me/8801556304153" data-phone="+8801556304153">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Call the hotline">Call the hotline</option><option value="Visiting hours">Visiting hours</option><option value="Central Hospital Ltd. (Dhanmondi)">Central Hospital Ltd. (Dhanmondi)</option><option value="Central Hospital Ltd. (Dhanmondi)">Central Hospital Ltd. (Dhanmondi)</option><option value="Contact &amp; appointment">Contact &amp; appointment</option><option value="Contact &amp; appointment">Contact &amp; appointment</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Call the hotline">Call the hotline</option><option value="Visiting hours">Visiting hours</option><option value="Central Hospital Ltd. (Dhanmondi)">Central Hospital Ltd. (Dhanmondi)</option><option value="Central Hospital Ltd. (Dhanmondi)">Central Hospital Ltd. (Dhanmondi)</option><option value="Contact &amp; appointment">Contact &amp; appointment</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801556304153">&#128222; +8801556304153</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>How do I book an appointment?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Call the hotline 01556-304153. Dr. Masum sees patients at Central Hospital Ltd., Dhanmondi, Saturday to Thursday, 3 pm to 6 pm (Friday closed). You can also request a call-back from the website.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Where is the chamber?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Central Hospital Ltd., House 2, Road 5, Green Road, Dhanmondi, Dhaka. The hospital has its own car parking and is easy to reach by bus.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>What is the difference between plastic surgery and cosmetic surgery?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Plastic surgery includes reconstructive surgery — restoring function and form after burns, injury, cancer or birth defects — and aesthetic (cosmetic) surgery, which reshapes normal features to change appearance. Cosmetic surgery is one part of plastic surgery.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Does “plastic surgery” mean surgery without stitches or with plastic?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">No. The word comes from the Greek “plastikos”, meaning to shape or mould. Stitches are used, but plastic surgeons use fine techniques to make scars as inconspicuous as possible.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Is cleft lip and palate surgery free?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Through the Smile Train – Central Hospital Cleft Project, of which Dr. Masum is Project Director, cleft lip and palate surgery is provided free of charge for eligible children. Call the hotline for details.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>What should I do immediately after a burn?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Cool the burn under clean running tap water for about 20 minutes (not ice), remove rings and tight clothing, cover loosely with a clean cloth and seek medical care — urgently for large, deep, electrical or facial burns, and for children and older people. Do not apply toothpaste, oil or butter.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Can burn scars be completely removed?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Scars cannot be erased completely, but treatment can make them flatter, softer and less noticeable, and contracture release can restore movement where scars have tightened.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Who is a good candidate for aesthetic surgery?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Adults in good general health, ideally non-smokers, with realistic expectations. The consultation is a chance to discuss what surgery can and cannot achieve for you.</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Restoring form returning confidence</h3><p>Dr. Md. Mahbubur Rahman (Masum) — MBBS, FCPS (Plastic Surgery), FACS (USA)</p><p>Associate Professor, National Institute of Burn &amp; Plastic Surgery. Chamber at Central Hospital, Dhanmondi.</p><p>FCPS — Plastic Surgery</p><p>Associate Professor, NIBPS</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Md. Mahbubur Rahman (Masum)</h3><p>MBBS, FCPS (Plastic Surgery), FACS (USA)</p><p>A passionate, hard-working plastic surgeon born in Bangladesh. MBBS (2003) from Rajshahi Medical College and Fellow in Plastic &amp; Reconstructive Surgery of the Bangladesh College of Physicians and Surgeons (2015). Associate Professor at the National Institute of Burn &amp; Plastic Surgery, consultant plastic surgeon at Central Hospital Ltd., and Chief Plastic Surgeon &amp; Project Director of the Smile Train – Central Hospital Cleft Project.</p><p>Treatments &amp; procedures</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">8,000 free cleft surgeries — a milestone for children born with cleft lip and palate</h3><p>Dr. Masum leads the Smile Train – Central Hospital Cleft Project. In this film he talks about treating children born with cleft lip and palate — free of charge — and the milestone of 8,000 surgeries.</p><p>Rhinoplasty — the real facts about nose surgery</p><p>What to put on a burn — and what not to</p><p>Cleft lip &amp; palate: the right time for free surgery</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Latest medical articles</h3><p>Treatment of cleft lip and cleft palate</p><p>Cleft lip and palate is a birth condition. With timely, modern surgery children can eat, breathe, hear and speak normally — parents should not panic…</p><p>How to prevent burns at home and at work</p><p>Thirteen simple precautions — in the kitchen, with gas and electricity, hot water, candles and cigarettes — that prevent most burns.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Md. Mahbubur Rahman</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Plastic, Reconstructive &amp; Cosmetic Surgery (প্লাস্টিক সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801556304153</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Md. Mahbubur Rahman</h3>
+          <div style="font-size:14px;color:#94a3b8;">Plastic, Reconstructive &amp; Cosmetic Surgery (প্লাস্টিক সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801556304153</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/plasticsurgeonbangladesh" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.youtube.com/playlist?list=PLejP7SQZjDip23b9Eef6xIsxP7gJ0G0bf" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://plasticsurgeonbangladesh.com" target="_blank" rel="noopener">Original Site (plasticsurgeonbangladesh.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://plasticsurgeonbangladesh.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (plasticsurgeonbangladesh.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Md. Mahbubur Rahman. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801556304153">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801556304153" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

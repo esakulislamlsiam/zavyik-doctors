@@ -7,334 +7,152 @@
   <meta name="description" content="Dr. Sanjoy Sinha is a leading Knee and Orthopaedic Surgeon in Dhaka, specializing in knee replacement, arthroscopy, sports injuries, arthritis treatment, fracture care, ligament injuries, and joint replacement surgery. Book an appointment at Japan Bangladesh Friendship Hospital, Dhanmondi.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Tiro+Bangla:ital@0;1&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0047e5;
-      --accent-dark: #0033ab;
-      --accent-soft: #eef4ff;
-      --accent-rgb: 0, 71, 229;
+      --site-bg: oklch(1 0 0);
+      --site-fg: oklch(0.2 0.02 250);
+      --site-hdr-bg: oklab(1 0 0 / 0.9);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(24, 119, 242);
+      --site-accent-fg: #ffffff;
+      --site-radius: 12px;
+      --site-card-radius: 16px;
+      --site-font-body: "Tiro Bangla", "Noto Serif Bengali", Georgia, serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Hind Siliguri", "Noto Sans Bengali", system-ui, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #013 &bull; Source: sinhakneecenter.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#013 &bull; Original Design Preserved &amp; Upgraded from sinhakneecenter.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://sinhakneecenter.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://sinhakneecenter.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.S</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Sanjoy Sinha</div>
-          <div class="brand-spec">Orthopaedic &amp; Trauma Surgery &bull; অর্থোপেডিক</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/013-sinhakneecenter-com/m_a4960baf0d.jpg" alt="Dr. Sanjoy Sinha" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.S</div>
+        <div>
+          <div class="zv-brand-name">Dr. Sanjoy Sinha</div>
+          <div class="zv-brand-spec">Orthopaedic &amp; Trauma Surgery &bull; অর্থোপেডিক</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#chambers">সিনহা নী সেন্টার ডাঃ সঞ্জয় সিনহা</a><a href="#top">হোম</a><a href="#chambers">ডাক্তার সম্পর্কে</a><a href="#sec-0">চিকিৎসা</a><a href="#chambers">অ্যাপয়েন্টমেন্ট</a><a href="#chambers">ভিডিও</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:01700868989">Call 01700-868989</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:01700868989">01700-868989</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">অর্থোপেডিক &bull; Orthopaedic &amp; Trauma Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Sanjoy Sinha</p>
-          <h1 class="hero-title">হাঁটুর ব্যথামুক্ত সুস্থ জীবনের পথে</h1>
-          <p class="hero-designation">Dr. Sanjoy Sinha | Best Knee &amp; Orthopaedic Surgeon in Dhaka | Knee Replacement Specialist</p>
-          
-          <p class="hero-sub">Dr. Sanjoy Sinha is a leading Knee and Orthopaedic Surgeon in Dhaka, specializing in knee replacement, arthroscopy, sports injuries, arthritis treatment, fracture care, ligament injuries, and joint replacement surgery. Book an appointment at Japan Bangladesh Friendship Hospital, Dhanmondi.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:01700868989">&#128222; Call Serial: 01700-868989</a><a class="btn btn-whatsapp" href="https://wa.me/8801700868989?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%A1%E0%A6%BE%E0%A6%83%20%E0%A6%B8%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%AF%E0%A6%BC%20%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%B9%E0%A6%BE%E0%A6%B0%20%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%20%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</span><span><strong>Primary Chamber:</strong> শিক্ষাগত যোগ্যতা ও প্রশিক্ষণ</span><span><strong>Email:</strong> sinhakneecenter@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/013-sinhakneecenter-com/portrait.jpg" alt="Dr. Sanjoy Sinha" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.S</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Sanjoy Sinha</div>
-              <div class="portrait-caption-sub">Orthopaedic &amp; Trauma Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:oklch(1 0 0);--sec-fg:oklch(0.2 0.02 250);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">বিশ্বমানের আধুনিক চিকিৎসা</div><h1 class="zv-h1">হাঁটুর ব্যথামুক্ত সুস্থ জীবনের পথে</h1><div class="zv-prose"><p>সিনহা নী সেন্টারে হাঁটুর ব্যথা, লিগামেন্ট ইনজুরি, অস্টিওআর্থ্রাইটিস, স্পোর্টস ইনজুরি, ট্রমা ও অন্যান্য অর্থোপেডিক সমস্যার আধুনিক ও বিশেষায়িত চিকিৎসা প্রদান করা হয়।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01700868989">&#128222; 01700-868989</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801700868989?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%A1%E0%A6%BE%E0%A6%83%20%E0%A6%B8%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%AF%E0%A6%BC%20%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%B9%E0%A6%BE%E0%A6%B0%20%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%20%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/013-sinhakneecenter-com/m_a4960baf0d.jpg" alt="সিনহা নী সেন্টার — ডাঃ সঞ্জয় সিনহা" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Sanjoy Sinha</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>সিনহা নী সেন্টারে হাঁটুর ব্যথা, লিগামেন্ট ইনজুরি, অস্টিওআর্থ্রাইটিস, স্পোর্টস ইনজুরি, ট্রমা ও অন্যান্য অর্থোপেডিক সমস্যার আধুনিক ও বিশেষায়িত চিকিৎসা প্রদান করা হয়।</p><p>ডাঃ সঞ্জয় সিনহা বাংলাদেশের অন্যতম প্রশিক্ষিত ও অভিজ্ঞ হাঁটু বিশেষজ্ঞ সার্জন। তিনি ঢাকা মেডিকেল কলেজ থেকে এমবিবিএস এবং নিটোর (পঙ্গু হাসপাতাল) থেকে এম এস ডিগ্রি অর্জন করেন। পরবর্তীতে তিনি আমেরিকার প্রেস্টিজিয়াস এফএসিএস (ফেলোশিপ অব আমেরিকান কলেজ অব সার্জন্স) ডিগ্রি অর্জন করেন, যা বিশ্বের স্বীকৃত একটি উচ্চতম সার্জিক্যাল কোয়ালিফিকেশন।</p><p>তার আন্তর্জাতিক প্রশিক্ষণের মধ্যে রয়েছে এও মাস্টার্স (মালয়েশিয়া ও থাইল্যান্ড) এবং হাঁটু সার্জারির উচ্চতর প্রশিক্ষণ ভারত, লন্ডন ও আমেরিকায়। তিনি সাবেক সহকারী অধ্যাপক হিসেবে নিটোর — পঙ্গু হাসপাতালে শিক্ষকতা ও চিকিৎসাসেবা প্রদান করেছেন।</p><p>আধুনিক প্রযুক্তি ও অভিজ্ঞ বিশেষজ্ঞ দলের সমন্বয়ে সম্পূর্ণ অর্থোপেডিক সমাধান।</p><p>যেকোনো ধরনের হাঁটুর ব্যথার আধুনিক চিকিৎসা ও সমাধান।</p><p>কিহোল সার্জারিতে আর্থ্রোস্কোপি ও ACL/PCL লিগামেন্ট পুনর্গঠন।</p><p>ফর্ম পূরণ করুন অথবা সরাসরি কল করুন — আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব।</p><p>বৃহস্পতি ও শুক্রবার বন্ধ · সরকারি ছুটির দিন বন্ধ</p></div>
-            
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Clinical Profile</h3>
-          <ul class="edu-list">
-            <li><span class="edu-bullet"></span><span><strong>Specialist:</strong> Orthopaedic &amp; Trauma Surgery</span></li>
-            <li><span class="edu-bullet"></span><span><strong>Bangla Specialty:</strong> অর্থোপেডিক</span></li>
-            <li><span class="edu-bullet"></span><span><strong>Digital Profile:</strong> Verified &amp; Redesigned with Zavyik Signature UI/UX</span></li>
-          </ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-2"><article class="zv-card"><p>Japan Bangladesh: শনি–বুধ, সন্ধ্যা ৬টা–রাত ৯টা</p></article><article class="zv-card"><p>অ্যাপয়েন্টমেন্ট বুক করুন চিকিৎসা সমূহ দেখুন অনলাইন অ্যাপয়েন্টমেন্ট</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:oklch(1 0 0);--sec-fg:oklch(0.2 0.02 250);"><div class="zv-wrap">
+            <div class="zv-eyebrow">ডাক্তার সম্পর্কে</div><h2 class="zv-h2">ডাঃ সঞ্জয় সিনহা</h2><div class="zv-prose"><p>হাঁটু ও অর্থোপেডিক বিশেষজ্ঞ সার্জন</p><p>ডাঃ সঞ্জয় সিনহা বাংলাদেশের অন্যতম প্রশিক্ষিত ও অভিজ্ঞ হাঁটু বিশেষজ্ঞ সার্জন। তিনি ঢাকা মেডিকেল কলেজ থেকে এমবিবিএস এবং নিটোর (পঙ্গু হাসপাতাল) থেকে এম এস ডিগ্রি অর্জন করেন। পরবর্তীতে তিনি আমেরিকার প্রেস্টিজিয়াস এফএসিএস (ফেলোশিপ অব আমেরিকান কলেজ অব সার্জন্স) ডিগ্রি অর্জন করেন, যা বিশ্বের স্বীকৃত একটি উচ্চতম সার্জিক্যাল কোয়ালিফিকেশন।</p><p>তার আন্তর্জাতিক প্রশিক্ষণের মধ্যে রয়েছে এও মাস্টার্স (মালয়েশিয়া ও থাইল্যান্ড) এবং হাঁটু সার্জারির উচ্চতর প্রশিক্ষণ ভারত, লন্ডন ও আমেরিকায়। তিনি সাবেক সহকারী অধ্যাপক হিসেবে নিটোর — পঙ্গু হাসপাতালে শিক্ষকতা ও চিকিৎসাসেবা প্রদান করেছেন।</p><p>বর্তমানে তিনি জাপান-বাংলাদেশ ফ্রেন্ডশিপ হাসপাতাল, জিগাতলা, ধানমন্ডি, ঢাকায় সিনহা নী সেন্টার পরিচালনা করছেন এবং Apollo Clinic Dhanmondi-তেও চিকিৎসা সেবা প্রদান করছেন। এছাড়াও অনলাইনে কনসালটেশনের মাধ্যমে চিকিৎসা সেবা প্রদান করে থাকেন। হাঁটুর ব্যথা, লিগামেন্ট ইনজুরি, অস্টিওআর্থ্রাইটিস, ট্রমা, ডিফরমিটি, প্যাটেলোফেমোরাল ডিসফাংশন, আর্থ্রোস্কোপি ও নী রিপ্লেসমেন্ট সার্জারিসহ সমগ্র অর্থোপেডিক চিকিৎসায় তার বিশেষ পারদর্শিতা রয়েছে। রোগীর সুস্থতাকে সর্বোচ্চ অগ্রাধিকার দিয়ে তিনি আধুনিক প্রযুক্তি ও ব্যক্তিগত যত্নের মাধ্যমে চিকিৎসা প্রদান করে থাকেন।</p><p>ডাঃ সঞ্জয় সিনহা</p><p>সিনহা নী সেন্টার, জেবিএফএইচ</p></div><div class="zv-grid-2"><article class="zv-card"><h3>শিক্ষাগত যোগ্যতা ও প্রশিক্ষণ</h3><p>এমবিবিএস (ডিএমসি — ঢাকা মেডিকেল কলেজ)</p></article><article class="zv-card"><p>২১+ বছরের অভিজ্ঞতায় হাঁটু চিকিৎসায় আস্থার নাম</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/013-sinhakneecenter-com/m_17d1bf7c71.jpg" alt="ডাঃ সঞ্জয় সিনহা" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:oklab(0.97 -0.0034202 -0.00939693 / 0.4);--sec-fg:oklch(0.2 0.02 250);"><div class="zv-wrap">
+            <div class="zv-eyebrow">আমাদের সেবা</div><h2 class="zv-h2">আমরা যেসব চিকিৎসা প্রদান করি</h2><div class="zv-prose"><p>আধুনিক প্রযুক্তি ও অভিজ্ঞ বিশেষজ্ঞ দলের সমন্বয়ে সম্পূর্ণ অর্থোপেডিক সমাধান।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">সব চিকিৎসা দেখুন →</a></div><div class="zv-grid-3"><article class="zv-card"><h3>হাঁটুর ব্যথা</h3><p>যেকোনো ধরনের হাঁটুর ব্যথার আধুনিক চিকিৎসা ও সমাধান।</p></article><article class="zv-card"><h3>আর্থ্রোস্কোপি ও লিগামেন্ট রিকন্সট্রাকশন</h3><p>কিহোল সার্জারিতে আর্থ্রোস্কোপি ও ACL/PCL লিগামেন্ট পুনর্গঠন।</p></article><article class="zv-card"><h3>নী রিপ্লেসমেন্ট</h3><p>টোটাল ও পার্শিয়াল নী রিপ্লেসমেন্ট সার্জারি।</p></article><article class="zv-card"><h3>স্পোর্টস ইনজুরি</h3><p>খেলাধুলায় আঘাত, লিগামেন্ট ইনজুরি ও মেনিস্কাস সমস্যার চিকিৎসা।</p></article><article class="zv-card"><h3>অস্টিওআর্থ্রাইটিস</h3><p>হাঁটুর ক্ষয়জনিত আর্থ্রাইটিস ও বাত ব্যথার বিশেষায়িত চিকিৎসা।</p></article><article class="zv-card"><h3>ডিফরমিটি</h3><p>হাঁটু ও পায়ের জন্মগত বা আঘাতজনিত বিকৃতির চিকিৎসা।</p></article><article class="zv-card"><h3>প্যাটেলোফেমোরাল ডিসফাংশন</h3><p>হাঁটুর সামনের অংশের ব্যথা ও মালাইচাকির সমস্যার চিকিৎসা।</p></article><article class="zv-card"><h3>ট্রমা ও আঘাত</h3><p>হাড় ভাঙা, দুর্ঘটনাজনিত আঘাত ও জটিল ট্রমার চিকিৎসা।</p></article><article class="zv-card"><p>সব চিকিৎসা দেখুন →</p></article></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:oklch(1 0 0);--sec-fg:oklch(0.2 0.02 250);"><div class="zv-wrap">
+            <div class="zv-eyebrow">অ্যাপয়েন্টমেন্ট</div><h2 class="zv-h2">আজই বুক করুন আপনার সাক্ষাৎ</h2><div class="zv-prose"><p>ফর্ম পূরণ করুন অথবা সরাসরি কল করুন — আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব।</p><p>নিচের তথ্যগুলো পূরণ করুন</p><p>বৃহস্পতি ও শুক্রবার বন্ধ · সরকারি ছুটির দিন বন্ধ</p><p>শনিবার – বুধবারের মধ্যে একটি তারিখ নির্বাচন করুন (বৃহস্পতি ও শুক্রবার বন্ধ · সরকারি ছুটির দিন বন্ধ)</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">অ্যাপয়েন্টমেন্ট পাঠান</a></div><div class="zv-grid-3"><article class="zv-card"><p>ফোন করুন +৮৮০ ০১৭০০-৮৬৮৯৮৯</p></article><article class="zv-card"><p>ইমেইল sinhakneecenter@gmail.com</p></article><article class="zv-card"><p>Japan Bangladesh Friendship Hospital শনি – বুধ, সন্ধ্যা ৬টা – রাত ৯টা</p></article><article class="zv-card"><p>Apollo Clinic, Dhanmondi রবি – বুধ, সকাল ১০টা – দুপুর ১টা</p></article><article class="zv-card"><p>অনলাইন সময় রবি ও মঙ্গল, রাত ১০টা – ১১টা</p></article><article class="zv-card"><p>বন্ধ থাকে বৃহস্পতি ও শুক্রবার · সরকারি ছুটির দিন</p></article><article class="zv-card"><h3>💻 অনলাইন কনসালটেশন নিতে চান?</h3><p>রবি ও মঙ্গল, রাত ১০টা – ১১টা · ১০ মিনিট করে ৬টি স্লট · ফি ৳১৫০০ (bKash)</p></article></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:oklch(1 0 0);--sec-fg:oklch(0.2 0.02 250);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">ভিডিও</div><h2 class="zv-h2">আমাদের চিকিৎসা দেখুন</h2><div class="zv-prose"><p>হাঁটুর যত্ন ও চিকিৎসা সম্পর্কে বিশেষজ্ঞের পরামর্শ পেতে আমাদের ইউটিউব চ্যানেল ভিজিট করুন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">ইউটিউব চ্যানেল দেখুন</a><a class="zv-btn zv-btn-outline" href="#chambers">ফেসবুক পেজ দেখুন</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>ইউটিউব চ্যানেল দেখুন ফেসবুক পেজ দেখুন</p></article></div>
+            </div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:oklab(0.97 -0.0034202 -0.00939693 / 0.4);--sec-fg:oklch(0.2 0.02 250);"><div class="zv-wrap">
+            <div class="zv-eyebrow">সাধারণ প্রশ্ন</div><h2 class="zv-h2">প্রায়শই জিজ্ঞাসিত প্রশ্ন</h2><div class="zv-prose"><p>রোগীদের সবচেয়ে বেশি জিজ্ঞাসিত প্রশ্নের উত্তর</p></div><div class="zv-grid-3"><article class="zv-card"><p>ডাঃ সঞ্জয় সিনহার চেম্বার কোথায়?</p></article><article class="zv-card"><p>অ্যাপয়েন্টমেন্ট নেওয়ার জন্য কোন নাম্বারে কল করব?</p></article><article class="zv-card"><p>চেম্বারের সময়সূচী কী?</p></article><article class="zv-card"><p>কোন কোন চিকিৎসা প্রদান করা হয়?</p></article><article class="zv-card"><p>ডাঃ সঞ্জয় সিনহার শিক্ষাগত যোগ্যতা কী?</p></article><article class="zv-card"><p>হাঁটুর ব্যথা হলে কখন ডাক্তার দেখানো উচিত?</p></article></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:oklch(1 0 0);--sec-fg:oklch(0.2 0.02 250);"><div class="zv-wrap">
+            <div class="zv-eyebrow">যোগাযোগ</div><h2 class="zv-h2">আমাদের ঠিকানা</h2><div class="zv-grid-2"><article class="zv-card"><h3>চেম্বার ১ — Japan Bangladesh Friendship Hospital</h3><p>সিনহা নী সেন্টার, জিগাতলা, ধানমন্ডি ঢাকা, বাংলাদেশ</p></article><article class="zv-card"><h3>চেম্বার ২ — Apollo Clinic, Dhanmondi</h3><p>ধানমন্ডি, ঢাকা, বাংলাদেশ</p></article><article class="zv-card"><h3>ফোন ও ইমেইল</h3><p>ফোন: 01700-868989 ইমেইল: sinhakneecenter@gmail.com</p></article><article class="zv-card"><h3>চেম্বারের সময়</h3><p>Japan Bangladesh: শনি – বুধ সন্ধ্যা ৬:০০টা – রাত ৯:০০টা</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Sanjoy Sinha.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>হাঁটুর ব্যথা</h3>
-              <p>যেকোনো ধরনের হাঁটুর ব্যথার চিকিৎসা</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>আর্থ্রোস্কোপি</h3>
-              <p>মিনিমাল ইনভেসিভ সার্জারি</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>নী রিপ্লেসমেন্ট</h3>
-              <p>টোটাল ও পার্শিয়াল</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>ফ্র্যাকচার ম্যানেজমেন্ট</h3>
-              <p>জটিল ট্রমা চিকিৎসা</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>অ্যাপয়েন্টমেন্ট ফর্ম</h3>
-              <p>ফর্ম পূরণ করুন অথবা সরাসরি কল করুন — আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব। নিচের তথ্যগুলো পূরণ করুন বৃহস্পতি ও শুক্রবার বন্ধ · সরকারি ছুটির দিন বন্ধ শনিবার – বুধবারের মধ্যে একটি তারিখ নির্বাচন করুন (বৃহস্পতি ও শুক্রবার বন্ধ · সরকারি ছুটির দিন বন্ধ)</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>ফোন ও ইমেইল</h3>
-              <p>ফোন: 01700-868989 ইমেইল: sinhakneecenter@gmail.com</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>যোগাযোগ</h3>
-              <p>হাঁটু ও অর্থোপেডিক চিকিৎসায় আধুনিক ও বিশ্বমানের সেবা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>আর্থ্রোস্কোপি ও লিগামেন্ট রিকন্সট্রাকশন</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>স্পোর্টস ইনজুরি</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>অস্টিওআর্থ্রাইটিস</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>ডিফরমিটি</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>প্যাটেলোফেমোরাল ডিসফাংশন</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>ট্রমা ও আঘাত</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:oklch(1 0 0);--sec-fg:oklch(0.2 0.02 250);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>শিক্ষাগত যোগ্যতা ও প্রশিক্ষণ</h3><p>এমবিবিএস (ডিএমসি — ঢাকা মেডিকেল কলেজ) এম এস (নিটোর — পঙ্গু হাসপাতাল) এফএসিএস (আমেরিকা — ফেলোশিপ অব আমেরিকান কলেজ অব সার্জন্স) এও মাস্টার্স (মালয়েশিয়া ও থাইল্যান্ড) হাঁটু সার্জারিতে উচ্চতর প্রশিক্ষণ (ভারত, লন্ডন ও আমেরিকা) সাবেক সহকারী অধ্যাপক (নিটোর — পঙ্গু হাসপাতাল)</p></div><div class="zv-chamber-box"><h3>চেম্বার ১ — Japan Bangladesh Friendship Hospital</h3><p>সিনহা নী সেন্টার, জিগাতলা, ধানমন্ডি ঢাকা, বাংলাদেশ শনি – বুধ · সন্ধ্যা ৬:০০টা – রাত ৯:০০টা</p></div><div class="zv-chamber-box"><h3>চেম্বার ২ — Apollo Clinic, Dhanmondi</h3><p>ধানমন্ডি, ঢাকা, বাংলাদেশ রবি – বুধ · সকাল ১০:০০টা – দুপুর ১:০০টা</p></div><div class="zv-chamber-box"><h3>চেম্বারের সময়</h3><p>Japan Bangladesh: শনি – বুধ সন্ধ্যা ৬:০০টা – রাত ৯:০০টা Apollo Clinic: রবি – বুধ সকাল ১০:০০টা – দুপুর ১:০০টা অনলাইন: রবি ও মঙ্গল · রাত ১০:০০টা – ১১:০০টা বৃহস্পতি ও শুক্রবার বন্ধ · সরকারি ছুটির দিন বন্ধ</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01700868989">&#128222; 01700-868989</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>শিক্ষাগত যোগ্যতা ও প্রশিক্ষণ</h3>
-              <p>এমবিবিএস (ডিএমসি — ঢাকা মেডিকেল কলেজ) এম এস (নিটোর — পঙ্গু হাসপাতাল) এফএসিএস (আমেরিকা — ফেলোশিপ অব আমেরিকান কলেজ অব সার্জন্স) এও মাস্টার্স (মালয়েশিয়া ও থাইল্যান্ড) হাঁটু সার্জারিতে উচ্চতর প্রশিক্ষণ (ভারত, লন্ডন ও আমেরিকা) সাবেক সহকারী অধ্যাপক (নিটোর — পঙ্গু হাসপাতাল)</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01700868989">&#128222; 01700-868989</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বার ১ — Japan Bangladesh Friendship Hospital</h3>
-              <p>সিনহা নী সেন্টার, জিগাতলা, ধানমন্ডি ঢাকা, বাংলাদেশ শনি – বুধ · সন্ধ্যা ৬:০০টা – রাত ৯:০০টা</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01700868989">&#128222; 01700-868989</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বার ২ — Apollo Clinic, Dhanmondi</h3>
-              <p>ধানমন্ডি, ঢাকা, বাংলাদেশ রবি – বুধ · সকাল ১০:০০টা – দুপুর ১:০০টা</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01700868989">&#128222; 01700-868989</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বারের সময়</h3>
-              <p>Japan Bangladesh: শনি – বুধ সন্ধ্যা ৬:০০টা – রাত ৯:০০টা Apollo Clinic: রবি – বুধ সকাল ১০:০০টা – দুপুর ১:০০টা অনলাইন: রবি ও মঙ্গল · রাত ১০:০০টা – ১১:০০টা বৃহস্পতি ও শুক্রবার বন্ধ · সরকারি ছুটির দিন বন্ধ</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01700868989">&#128222; 01700-868989</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Sanjoy Sinha&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Sanjoy Sinha" data-wa="https://wa.me/8801700868989?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%A1%E0%A6%BE%E0%A6%83%20%E0%A6%B8%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%AF%E0%A6%BC%20%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%B9%E0%A6%BE%E0%A6%B0%20%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%20%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" data-phone="01700-868989">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="শিক্ষাগত যোগ্যতা ও প্রশিক্ষণ">শিক্ষাগত যোগ্যতা ও প্রশিক্ষণ</option><option value="চেম্বার ১ — Japan Bangladesh Friendship Hospital">চেম্বার ১ — Japan Bangladesh Friendship Hospital</option><option value="চেম্বার ২ — Apollo Clinic, Dhanmondi">চেম্বার ২ — Apollo Clinic, Dhanmondi</option><option value="চেম্বারের সময়">চেম্বারের সময়</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="শিক্ষাগত যোগ্যতা ও প্রশিক্ষণ">শিক্ষাগত যোগ্যতা ও প্রশিক্ষণ</option><option value="চেম্বার ১ — Japan Bangladesh Friendship Hospital">চেম্বার ১ — Japan Bangladesh Friendship Hospital</option><option value="চেম্বার ২ — Apollo Clinic, Dhanmondi">চেম্বার ২ — Apollo Clinic, Dhanmondi</option><option value="চেম্বারের সময়">চেম্বারের সময়</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:01700868989">&#128222; 01700-868989</a><a class="phone-chip" href="mailto:sinhakneecenter@gmail.com">&#9993; sinhakneecenter@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>💻 অনলাইন কনসালটেশন নিতে চান?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">রবি ও মঙ্গল, রাত ১০টা – ১১টা · ১০ মিনিট করে ৬টি স্লট · ফি ৳১৫০০ (bKash)</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">হাঁটুর ব্যথামুক্ত সুস্থ জীবনের পথে</h3><p>সিনহা নী সেন্টারে হাঁটুর ব্যথা, লিগামেন্ট ইনজুরি, অস্টিওআর্থ্রাইটিস, স্পোর্টস ইনজুরি, ট্রমা ও অন্যান্য অর্থোপেডিক সমস্যার আধুনিক ও বিশেষায়িত চিকিৎসা প্রদান করা হয়।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">ডাঃ সঞ্জয় সিনহা</h3><p>হাঁটু ও অর্থোপেডিক বিশেষজ্ঞ সার্জন</p><p>শিক্ষাগত যোগ্যতা ও প্রশিক্ষণ</p><p>এমবিবিএস (ডিএমসি — ঢাকা মেডিকেল কলেজ)</p><p>এম এস (নিটোর — পঙ্গু হাসপাতাল)</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">আজই বুক করুন আপনার সাক্ষাৎ</h3><p>ফর্ম পূরণ করুন অথবা সরাসরি কল করুন — আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব।</p><p>অ্যাপয়েন্টমেন্ট ফর্ম</p><p>নিচের তথ্যগুলো পূরণ করুন</p><p>বৃহস্পতি ও শুক্রবার বন্ধ · সরকারি ছুটির দিন বন্ধ</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">আমাদের ঠিকানা</h3><p>Japan Bangladesh Friendship Hospital</p><p>Apollo Clinic, Dhanmondi</p><p>চেম্বার ১ — Japan Bangladesh Friendship Hospital</p><p>সিনহা নী সেন্টার, জিগাতলা, ধানমন্ডি ঢাকা, বাংলাদেশ</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Sanjoy Sinha</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 01700-868989</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Sanjoy Sinha</h3>
+          <div style="font-size:14px;color:#94a3b8;">Orthopaedic &amp; Trauma Surgery (অর্থোপেডিক)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 01700-868989</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.youtube.com/@SinhaKneeCenter" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://www.facebook.com/kneespecialistsurgeon" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://sinhakneecenter.com" target="_blank" rel="noopener">Original Site (sinhakneecenter.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://sinhakneecenter.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (sinhakneecenter.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Sanjoy Sinha. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:01700868989">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801700868989?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%A1%E0%A6%BE%E0%A6%83%20%E0%A6%B8%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%AF%E0%A6%BC%20%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%B9%E0%A6%BE%E0%A6%B0%20%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%20%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

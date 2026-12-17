@@ -7,396 +7,231 @@
   <meta name="description" content="ডাঃ শারমিন আফরোজ — প্রসূতি, স্ত্রীরোগ ও বন্ধ্যাত্ব বিশেষজ্ঞ এবং ল্যাপারোস্কোপিক সার্জন। চেম্বার: আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল, ধানমন্ডি এবং ল্যাবএইড ডায়াগনস্টিক সেন্টার, মিরপুর-১। সিরিয়াল: ০১৩৩৫৭৫৮২৬২">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&amp;family=Noto+Serif+Bengali:wght@600;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #be185d;
-      --accent-dark: #9d174d;
-      --accent-soft: #fdf2f8;
-      --accent-rgb: 190, 24, 93;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(0, 0, 0);
+      --site-hdr-bg: rgba(255, 255, 255, 0.92);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(74, 29, 63);
+      --site-accent-fg: #ffffff;
+      --site-radius: 12px;
+      --site-card-radius: 16px;
+      --site-font-body: "Times New Roman", 'Hind Siliguri', sans-serif;
+      --site-font-head: "Noto Serif Bengali", "Noto Sans Bengali", serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #054 &bull; Source: drsharminafroz.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#054 &bull; Original Design Preserved &amp; Upgraded from drsharminafroz.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drsharminafroz.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drsharminafroz.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.A</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Sharmin Afroz</div>
-          <div class="brand-spec">Gynaecology &amp; Infertility &bull; গাইনি ও ইনফার্টিলিটি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/054-drsharminafroz-com/m_22e27158f2.webp" alt="Dr. Sharmin Afroz" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.A</div>
+        <div>
+          <div class="zv-brand-name">Dr. Sharmin Afroz</div>
+          <div class="zv-brand-spec">Gynaecology &amp; Infertility &bull; গাইনি ও ইনফার্টিলিটি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">হোম</a><a href="#chambers">বায়ো</a><a href="#chambers">সার্ভিস</a><a href="#sec-6">গ্যালারি</a><a href="#chambers">ভিডিও</a><a href="#chambers">ব্লগ</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:01335758262">Call 01335758262</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:01335758262">01335758262</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">গাইনি ও ইনফার্টিলিটি &bull; Gynaecology &amp; Infertility</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Sharmin Afroz</p>
-          <h1 class="hero-title">নারীস্বাস্থ্য সুরক্ষায় অভিজ্ঞতা, যত্ন ও আস্থা</h1>
-          <p class="hero-designation">ডাঃ শারমিন আফরোজ | প্রসূতি, স্ত্রীরোগ ও বন্ধ্যাত্ব বিশেষজ্ঞ, ঢাকা</p>
-          
-          <p class="hero-sub">ডাঃ শারমিন আফরোজ — প্রসূতি, স্ত্রীরোগ ও বন্ধ্যাত্ব বিশেষজ্ঞ এবং ল্যাপারোস্কোপিক সার্জন। চেম্বার: আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল, ধানমন্ডি এবং ল্যাবএইড ডায়াগনস্টিক সেন্টার, মিরপুর-১। সিরিয়াল: ০১৩৩৫৭৫৮২৬২</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:01335758262">&#128222; Call Serial: 01335758262</a><a class="btn btn-whatsapp" href="https://wa.me/8801335758262" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Gynaecology &amp; Infertility (গাইনি ও ইনফার্টিলিটি)</span><span><strong>Primary Chamber:</strong> আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/054-drsharminafroz-com/portrait.webp" alt="Dr. Sharmin Afroz" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.A</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Sharmin Afroz</div>
-              <div class="portrait-caption-sub">Gynaecology &amp; Infertility</div>
+    <section id="sec-0" class="zv-sec is-hero is-dark" style="--sec-bg:rgb(46, 16, 39);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">নারীস্বাস্থ্যে বিশ্বস্ত সেবা</div><h1 class="zv-h1">নারীস্বাস্থ্য সুরক্ষায় অভিজ্ঞতা, যত্ন ও আস্থা</h1><div class="zv-prose"><p>নারীস্বাস্থ্যে বিশ্বস্ত সেবা</p><p>প্রসূতি, স্ত্রীরোগ, বন্ধ্যাত্ব ও ল্যাপারোস্কোপিক সার্জারিতে বিশেষজ্ঞ চিকিৎসা পরামর্শ ও সেবা।</p><p>ডাঃ শারমিন আফরোজ</p><p>প্রসূতি, স্ত্রীরোগ ও বন্ধ্যাত্ব বিশেষজ্ঞ | ল্যাপারোস্কোপিক ও হিস্টেরোস্কোপিক সার্জন</p><p>আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল, ধানমন্ডি</p><p>সকাল ১০:০০ – দুপুর ২:০০</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01335758262">&#128222; 01335758262</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801335758262" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/054-drsharminafroz-com/m_4b2be8bf0e.webp" alt="ডাঃ শারমিন আফরোজ — সাদা অ্যাপ্রন পরিহিত প্রতিকৃতি" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Sharmin Afroz</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>প্রসূতি, স্ত্রীরোগ ও বন্ধ্যাত্ব বিশেষজ্ঞ</p><p>ডা. শারমিন আফরোজ একজন অভিজ্ঞ স্ত্রীরোগ ও প্রসূতিবিদ্যা বিশেষজ্ঞ এবং ল্যাপারোস্কোপিক ও হিস্টেরোস্কোপিক সার্জন। দীর্ঘ ২০ বছরেরও বেশি সময় ধরে তিনি নারীদের স্বাস্থ্যসেবা, গর্ভকালীন চিকিৎসা, প্রসবকালীন ব্যবস্থাপনা, বন্ধ্যাত্ব চিকিৎসা এবং আধুনিক গাইনোকোলজিক্যাল সার্জারিতে নিষ্ঠা ও দক্ষতার সঙ্গে কাজ করে আসছেন।</p><p>বর্তমানে তিনি আনোয়ার খান মডার্ন মেডিকেল কলেজ ও হাসপাতালে গাইনি ও অবস বিভাগে সহকারী অধ্যাপক হিসেবে কর্মরত আছেন। পাশাপাশি ল্যাবএইড ডায়াগনস্টিক সেন্টার, মিরপুর-১-এ নিয়মিত সন্ধ্যাকালীন চিকিৎসাসেবা প্রদান করছেন।</p><p>একাডেমিক অভিজ্ঞতা, বিশেষায়িত প্রশিক্ষণ এবং নারীস্বাস্থ্যের প্রতি নিবেদন — সব মিলিয়ে নির্ভরযোগ্য পরামর্শ ও যত্ন।</p><p>মাতৃত্ব থেকে প্রজনন স্বাস্থ্য — নারীর জীবনের বিভিন্ন পর্যায়ে প্রয়োজনীয় বিশেষজ্ঞ পরামর্শ ও চিকিৎসা।</p><p>গর্ভধারণের পরিকল্পনা, গর্ভকালীন নিয়মিত চেকআপ ও প্রসব-পরবর্তী সময়ে মা ও শিশুর সুস্থতার জন্য বিশেষজ্ঞ পরামর্শ।</p><p>মাসিকের সমস্যা, তলপেটে ব্যথা ও নারীদের বিভিন্ন স্ত্রীরোগ বিষয়ক সমস্যার মূল্যায়ন এবং চিকিৎসা পরামর্শ।</p><p>নিচের বিষয়গুলোতে চিকিৎসকের সাথে সরাসরি পরামর্শ করতে পারেন। শারীরিক অবস্থা পরীক্ষা করে প্রত্যেক রোগীর জন্য আলাদাভাবে উপযুক্ত চিকিৎসা পরামর্শ দেওয়া হয়।</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/054-drsharminafroz-com/gallery_1.webp" alt="Dr. Sharmin Afroz clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/054-drsharminafroz-com/gallery_2.webp" alt="Dr. Sharmin Afroz clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/054-drsharminafroz-com/gallery_3.webp" alt="Dr. Sharmin Afroz clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>প্রসূতি, স্ত্রীরোগ, বন্ধ্যাত্ব ও ল্যাপারোস্কোপিক সার্জারিতে বিশেষজ্ঞ চিকিৎসা পরামর্শ ও সেবা।</span></li><li><span class="edu-bullet"></span><span>ডাঃ শারমিন আফরোজ</span></li><li><span class="edu-bullet"></span><span>প্রসূতি, স্ত্রীরোগ ও বন্ধ্যাত্ব বিশেষজ্ঞ | ল্যাপারোস্কোপিক ও হিস্টেরোস্কোপিক সার্জন</span></li><li><span class="edu-bullet"></span><span>আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল, ধানমন্ডি</span></li><li><span class="edu-bullet"></span><span>সকাল ১০:০০ – দুপুর ২:০০</span></li><li><span class="edu-bullet"></span><span>ল্যাবএইড ডায়াগনস্টিক সেন্টার, মিরপুর-১</span></li><li><span class="edu-bullet"></span><span>সন্ধ্যা ৭:০০ – রাত ১০:০০</span></li><li><span class="edu-bullet"></span><span>স্ত্রীরোগ বিশেষজ্ঞ</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(59, 42, 54);"><div class="zv-wrap">
+            <div class="zv-prose"><p>স্ত্রীরোগ বিশেষজ্ঞ</p><p>প্রসূতি ও স্ত্রীরোগ</p><p>বন্ধ্যাত্ব বিশেষজ্ঞ</p><p>বন্ধ্যাত্ব মূল্যায়ন ও চিকিৎসা</p><p>ল্যাপারোস্কোপিক সার্জন</p><p>ল্যাপারোস্কোপি ও হিস্টেরোস্কোপি</p></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(59, 42, 54);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">বায়ো</div><h2 class="zv-h2">ডাঃ শারমিন আফরোজ সম্পর্কে</h2><div class="zv-prose"><p>ডা. শারমিন আফরোজ একজন অভিজ্ঞ স্ত্রীরোগ ও প্রসূতিবিদ্যা বিশেষজ্ঞ এবং ল্যাপারোস্কোপিক ও হিস্টেরোস্কোপিক সার্জন। দীর্ঘ ২০ বছরেরও বেশি সময় ধরে তিনি নারীদের স্বাস্থ্যসেবা, গর্ভকালীন চিকিৎসা, প্রসবকালীন ব্যবস্থাপনা, বন্ধ্যাত্ব চিকিৎসা এবং আধুনিক গাইনোকোলজিক্যাল সার্জারিতে নিষ্ঠা ও দক্ষতার সঙ্গে কাজ করে আসছেন।</p><p>বর্তমানে তিনি আনোয়ার খান মডার্ন মেডিকেল কলেজ ও হাসপাতালে গাইনি ও অবস বিভাগে সহকারী অধ্যাপক হিসেবে কর্মরত আছেন। পাশাপাশি ল্যাবএইড ডায়াগনস্টিক সেন্টার, মিরপুর-১-এ নিয়মিত সন্ধ্যাকালীন চিকিৎসাসেবা প্রদান করছেন।</p><p>শিক্ষাগত যোগ্যতা</p><p>এমবিবিএস, এফসিপিএস (গাইনি ও অবস)</p><p>ল্যাপারোস্কোপি ও হিস্টেরোস্কোপি বিষয়ে প্রশিক্ষণ (দেশে ও বিদেশে)</p><p>সহকারী অধ্যাপক, গাইনি ও অবস বিভাগ</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">দুটি চেম্বারে রোগী দেখেন ধানমন্ডি · মিরপুর-১</a><a class="zv-btn zv-btn-outline" href="#chambers">বিস্তারিত বায়ো পড়ুন</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/054-drsharminafroz-com/m_e85b65dd8a.webp" alt="ডাঃ শারমিন আফরোজ — চেম্বারে সাদা অ্যাপ্রন পরিহিত প্রতিকৃতি" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-3" class="zv-sec  is-dark" style="--sec-bg:rgb(74, 29, 63);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            <div class="zv-eyebrow">কেন বেছে নেবেন</div><h2 class="zv-h2">কেন ডাঃ শারমিন আফরোজ?</h2><div class="zv-prose"><p>একাডেমিক অভিজ্ঞতা, বিশেষায়িত প্রশিক্ষণ এবং নারীস্বাস্থ্যের প্রতি নিবেদন — সব মিলিয়ে নির্ভরযোগ্য পরামর্শ ও যত্ন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">চেম্বারের সময় দেখুন</a></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(252, 239, 244);--sec-fg:rgb(59, 42, 54);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">সার্ভিস</div><h2 class="zv-h2">বিশেষায়িত চিকিৎসা সেবা</h2><div class="zv-prose"><p>মাতৃত্ব থেকে প্রজনন স্বাস্থ্য — নারীর জীবনের বিভিন্ন পর্যায়ে প্রয়োজনীয় বিশেষজ্ঞ পরামর্শ ও চিকিৎসা।</p><p>গর্ভধারণের পরিকল্পনা, গর্ভকালীন নিয়মিত চেকআপ ও প্রসব-পরবর্তী সময়ে মা ও শিশুর সুস্থতার জন্য বিশেষজ্ঞ পরামর্শ।</p><p>মাসিকের সমস্যা, তলপেটে ব্যথা ও নারীদের বিভিন্ন স্ত্রীরোগ বিষয়ক সমস্যার মূল্যায়ন এবং চিকিৎসা পরামর্শ।</p><p>সন্তান ধারণে বিলম্বের সম্ভাব্য কারণ নির্ণয়ে প্রয়োজনীয় পরীক্ষা এবং দম্পতির জন্য উপযুক্ত চিকিৎসা পরিকল্পনা।</p><p>ছোট ছিদ্রের মাধ্যমে করা আধুনিক অস্ত্রোপচার পদ্ধতি। প্রয়োজনীয় পরীক্ষা-নিরীক্ষার পর উপযুক্ত ক্ষেত্রে চিকিৎসক এ বিষয়ে পরামর্শ দেন।</p><p>জরায়ুর ভেতরের অবস্থা সরাসরি দেখে মূল্যায়নের একটি পদ্ধতি, যা প্রয়োজন অনুযায়ী রোগ নির্ণয় ও চিকিৎসায় ব্যবহৃত হয়।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">সব সার্ভিসের বিস্তারিত</a></div>
+            </div>
+            
+            </div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(59, 42, 54);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">পরামর্শের বিষয়</div><h2 class="zv-h2">নারীস্বাস্থ্য বিষয়ক বিশেষজ্ঞ পরামর্শ</h2><div class="zv-prose"><p>নিচের বিষয়গুলোতে চিকিৎসকের সাথে সরাসরি পরামর্শ করতে পারেন। শারীরিক অবস্থা পরীক্ষা করে প্রত্যেক রোগীর জন্য আলাদাভাবে উপযুক্ত চিকিৎসা পরামর্শ দেওয়া হয়।</p><p>অনিয়মিত মাসিক, অতিরিক্ত রক্তস্রাব বা মাসিকের সময় তীব্র ব্যথা নিয়ে পরামর্শ।</p><p>হরমোনের ভারসাম্যহীনতা ও এর সাথে সম্পর্কিত লক্ষণের মূল্যায়ন ও চিকিৎসা পরামর্শ।</p><p>সন্তান ধারণে বিলম্ব হলে কারণ নির্ণয়ের প্রয়োজনীয় পরীক্ষা ও পরবর্তী করণীয় বিষয়ে পরামর্শ।</p><p>গর্ভাবস্থায় নিয়মিত চেকআপ, প্রয়োজনীয় পরীক্ষা ও নিরাপদ মাতৃত্বের প্রস্তুতি।</p><p>জরায়ু সংক্রান্ত বিভিন্ন সমস্যার মূল্যায়ন এবং প্রয়োজন অনুযায়ী চিকিৎসা পরামর্শ।</p></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/054-drsharminafroz-com/m_b1fac6b515.webp" alt="অপারেশন থিয়েটারে ল্যাপারোস্কোপিক সার্জারি করছেন ডাঃ শারমিন আফরোজ" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(252, 239, 244);--sec-fg:rgb(59, 42, 54);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">গ্যালারি</div><h2 class="zv-h2">কর্মক্ষেত্রের কিছু মুহূর্ত</h2><div class="zv-prose"><p>অপারেশন থিয়েটার, প্রসূতি সেবা এবং নারীস্বাস্থ্য সচেতনতা কার্যক্রম থেকে।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">প্রসূতি সেবা প্রসূতি সেবায়</a><a class="zv-btn zv-btn-outline" href="#chambers">অপারেশন থিয়েটার অপারেশন থিয়েটারে</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/054-drsharminafroz-com/m_f19f6ab2be.webp" alt="জরায়ুমুখ ক্যান্সার প্রতিরোধ সচেতনতা অনুষ্ঠানে বক্তব্য রাখছেন ডাঃ শারমিন আফরোজ" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/054-drsharminafroz-com/m_c25ee38513.webp" alt="নবজাতককে কোলে নিয়ে ডাঃ শারমিন আফরোজ" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/054-drsharminafroz-com/m_99efde278e.webp" alt="অপারেশন থিয়েটারে অস্ত্রোপচারের একটি মুহূর্ত" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/054-drsharminafroz-com/m_b1fac6b515.webp" alt="অপারেশন থিয়েটারে ল্যাপারোস্কোপিক সার্জারি করছেন ডাঃ শারমিন আফরোজ" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(59, 42, 54);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">ভিডিও</div><h2 class="zv-h2">স্বাস্থ্য বিষয়ক ভিডিও</h2><div class="zv-prose"><p>ডাঃ শারমিন আফরোজের ইউটিউব চ্যানেল থেকে নারীস্বাস্থ্য বিষয়ক সচেতনতামূলক ভিডিও।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">দৈর্ঘ্য: ২:০৭</a><a class="zv-btn zv-btn-outline" href="#chambers">সাবস্ক্রাইব করুন</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/054-drsharminafroz-com/m_86f55d1c01.jpg" alt="Dr. Sharmin Afroz" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(253, 246, 249);--sec-fg:rgb(59, 42, 54);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">ব্লগ</div><h2 class="zv-h2">স্বাস্থ্য বিষয়ক লেখা</h2><div class="zv-prose"><p>নারীস্বাস্থ্য নিয়ে সহজ ভাষায় লেখা।</p><p>লাইগেশন অত্যন্ত কার্যকর ও স্থায়ী জন্মনিয়ন্ত্রণ পদ্ধতি, তবে এটি ফেরানো কঠিন এবং অপারেশনের কিছু ঝুঁকি আছে। সিদ্ধান্তের আগে সুবিধা ও ঝুঁকি দুটোই জানা জরুরি।</p><p>অতিরিক্ত ওজন নারীদের ডিম্বস্ফোটন ও পুরুষের শুক্রাণুর মানে প্রভাব ফেলতে পারে। অল্প পরিমাণ ওজন কমালেও অনেকের গর্ভধারণের সম্ভাবনা বাড়ে।</p><p>জরায়ুর বড় টিউমারের বেশিরভাগই ফাইব্রয়েড, এবং অভিজ্ঞ সার্জনের হাতে অনেক বড় টিউমারও ল্যাপারোস্কপিতে অপারেশন করা যায়। তবে সবার জন্য এটি উপযুক্ত নয়।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">ভিডিও · ১:৫৯</a><a class="zv-btn zv-btn-outline" href="#chambers">ভিডিও · ১:২৮</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/054-drsharminafroz-com/m_3148169e50.jpg" alt="Dr. Sharmin Afroz" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/054-drsharminafroz-com/m_6d269c2cf1.jpg" alt="Dr. Sharmin Afroz" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/054-drsharminafroz-com/m_b5f61ed8a7.jpg" alt="Dr. Sharmin Afroz" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(59, 42, 54);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">চেম্বার ০১</div><h2 class="zv-h2">চেম্বার ও সময়সূচি</h2><div class="zv-prose"><p>চেম্বার ও সময়সূচি</p><p>আপনার সুবিধামতো চেম্বার বেছে নিন। সিরিয়ালের জন্য নিচের নম্বরে কল করুন।</p><p>আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল, ধানমন্ডি</p><p>সকাল ১০:০০ – দুপুর ২:০০</p><p>সিরিয়াল / অ্যাপয়েন্টমেন্ট</p><p>ল্যাবএইড ডায়াগনস্টিক সেন্টার, মিরপুর-১</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01335758262">০১৩৩৫৭৫৮২৬২</a><a class="zv-btn zv-btn-primary" href="tel:01335758262">সিরিয়ালের জন্য কল করুন</a></div>
+            </div>
+            
+            </div></section><section id="sec-10" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(59, 42, 54);"><div class="zv-wrap">
+            <h2 class="zv-h2">আপনার সুস্বাস্থ্য ও যত্নে সঠিক পরামর্শ নিন</h2><div class="zv-prose"><p>নারীস্বাস্থ্য সংক্রান্ত যেকোনো পরামর্শের জন্য অ্যাপয়েন্টমেন্ট নিতে যোগাযোগ করুন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">এখনই সিরিয়াল নিন</a><a class="zv-btn zv-btn-primary" href="https://wa.me/8801335758262">হোয়াটসঅ্যাপ</a></div></div></section><section id="sec-11" class="zv-sec  " style="--sec-bg:rgb(253, 246, 249);--sec-fg:rgb(59, 42, 54);"><div class="zv-wrap">
+            <div class="zv-eyebrow">জিজ্ঞাসা</div><h2 class="zv-h2">সাধারণ জিজ্ঞাসা</h2><div class="zv-prose"><p>চিকিৎসক, চেম্বার ও সিরিয়াল সম্পর্কে প্রায়ই জানতে চাওয়া প্রশ্নের উত্তর।</p><p>আরও কিছু জানতে চান?</p><p>তিনি একজন প্রসূতি ও স্ত্রীরোগ বিশেষজ্ঞ, বন্ধ্যাত্ব বিশেষজ্ঞ এবং ল্যাপারোস্কোপিক সার্জন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01335758262">০১৩৩৫৭৫৮২৬২</a></div></div></section><section id="sec-12" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(59, 42, 54);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">যোগাযোগ</div><h2 class="zv-h2">যোগাযোগ করুন</h2><div class="zv-prose"><p>ডাঃ শারমিন আফরোজ</p><p>প্রসূতি, স্ত্রীরোগ ও বন্ধ্যাত্ব বিশেষজ্ঞ | ল্যাপারোস্কোপিক ও হিস্টেরোস্কোপিক সার্জন</p><p>সহকারী অধ্যাপক, গাইনি ও অবস বিভাগ, আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল</p><p>সিরিয়াল / অ্যাপয়েন্টমেন্ট</p><p>তারকা (*) চিহ্নিত ঘরগুলো অবশ্যই পূরণ করুন।</p><p>বোতামে চাপ দিলে আপনার তথ্যসহ হোয়াটসঅ্যাপ খুলবে — সেখানে &quot;Send&quot; চাপলেই অনুরোধ পৌঁছে যাবে। জরুরি প্রয়োজনে সরাসরি কল করুন।</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01335758262">০১৩৩৫৭৫৮২৬২</a><a class="zv-btn zv-btn-primary" href="tel:01335758262">কল করুন</a></div>
+            </div>
+            
+            </div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Sharmin Afroz.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>প্রসূতি ও মাতৃত্বকালীন সেবা</h3>
-              <p>গর্ভধারণের পরিকল্পনা, গর্ভকালীন নিয়মিত চেকআপ ও প্রসব-পরবর্তী সময়ে মা ও শিশুর সুস্থতার জন্য বিশেষজ্ঞ পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>স্ত্রীরোগ সংক্রান্ত চিকিৎসা</h3>
-              <p>মাসিকের সমস্যা, তলপেটে ব্যথা ও নারীদের বিভিন্ন স্ত্রীরোগ বিষয়ক সমস্যার মূল্যায়ন এবং চিকিৎসা পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>বন্ধ্যাত্ব মূল্যায়ন ও চিকিৎসা</h3>
-              <p>সন্তান ধারণে বিলম্বের সম্ভাব্য কারণ নির্ণয়ে প্রয়োজনীয় পরীক্ষা এবং দম্পতির জন্য উপযুক্ত চিকিৎসা পরিকল্পনা।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>ল্যাপারোস্কোপিক সার্জারি</h3>
-              <p>ছোট ছিদ্রের মাধ্যমে করা আধুনিক অস্ত্রোপচার পদ্ধতি। প্রয়োজনীয় পরীক্ষা-নিরীক্ষার পর উপযুক্ত ক্ষেত্রে চিকিৎসক এ বিষয়ে পরামর্শ দেন।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>হিস্টেরোস্কোপি</h3>
-              <p>জরায়ুর ভেতরের অবস্থা সরাসরি দেখে মূল্যায়নের একটি পদ্ধতি, যা প্রয়োজন অনুযায়ী রোগ নির্ণয় ও চিকিৎসায় ব্যবহৃত হয়।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>নারীর প্রজনন স্বাস্থ্য</h3>
-              <p>কৈশোর থেকে মেনোপজ পর্যন্ত জীবনের প্রতিটি পর্যায়ে প্রজনন স্বাস্থ্য বিষয়ক সচেতনতা ও বিশেষজ্ঞ পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>মাসিক সংক্রান্ত স্বাস্থ্য</h3>
-              <p>অনিয়মিত মাসিক, অতিরিক্ত রক্তস্রাব বা মাসিকের সময় তীব্র ব্যথা নিয়ে পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>পিসিওএস ও হরমোনজনিত সমস্যা</h3>
-              <p>হরমোনের ভারসাম্যহীনতা ও এর সাথে সম্পর্কিত লক্ষণের মূল্যায়ন ও চিকিৎসা পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>বন্ধ্যাত্ব মূল্যায়ন</h3>
-              <p>সন্তান ধারণে বিলম্ব হলে কারণ নির্ণয়ের প্রয়োজনীয় পরীক্ষা ও পরবর্তী করণীয় বিষয়ে পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>গর্ভকালীন যত্ন</h3>
-              <p>গর্ভাবস্থায় নিয়মিত চেকআপ, প্রয়োজনীয় পরীক্ষা ও নিরাপদ মাতৃত্বের প্রস্তুতি।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>জরায়ুর স্বাস্থ্য</h3>
-              <p>জরায়ু সংক্রান্ত বিভিন্ন সমস্যার মূল্যায়ন এবং প্রয়োজন অনুযায়ী চিকিৎসা পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>ল্যাপারোস্কোপিক প্রসিডিউর</h3>
-              <p>প্রয়োজন হলে ল্যাপারোস্কোপিক পদ্ধতিতে চিকিৎসার উপযোগিতা নিয়ে বিস্তারিত পরামর্শ।</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>লাইগেশন করার আগে এর সুবিধা ও ঝুঁকি জেনে নিন</h3>
-              <p>লাইগেশন অত্যন্ত কার্যকর ও স্থায়ী জন্মনিয়ন্ত্রণ পদ্ধতি, তবে এটি ফেরানো কঠিন এবং অপারেশনের কিছু ঝুঁকি আছে। সিদ্ধান্তের আগে সুবিধা ও ঝুঁকি দুটোই জানা জরুরি। বিস্তারিত পড়ুন</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল</h3>
-              <p>ধানমন্ডি</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>ল্যাবএইড ডায়াগনস্টিক সেন্টার</h3>
-              <p>মিরপুর-১</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>অ্যাপয়েন্টমেন্টের অনুরোধ</h3>
-              <p>তারকা (*) চিহ্নিত ঘরগুলো অবশ্যই পূরণ করুন।</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল</h3><p>ধানমন্ডি আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল, ধানমন্ডি রোগী দেখার সময় সকাল ১০:০০ – দুপুর ২:০০ সিরিয়াল / অ্যাপয়েন্টমেন্ট</p></div><div class="zv-chamber-box"><h3>ল্যাবএইড ডায়াগনস্টিক সেন্টার</h3><p>মিরপুর-১ ল্যাবএইড ডায়াগনস্টিক সেন্টার, মিরপুর-১ রোগী দেখার সময় সন্ধ্যা ৭:০০ – রাত ১০:০০ সিরিয়াল / অ্যাপয়েন্টমেন্ট</p></div><div class="zv-chamber-box"><h3>সিরিয়াল নিন</h3><p>নম্বরে কল করে পছন্দের চেম্বারে সিরিয়াল নিন।</p></div><div class="zv-chamber-box"><h3>চেম্বারে আসুন</h3><p>নির্ধারিত সময়ে পূর্বের প্রেসক্রিপশন ও রিপোর্ট সাথে নিয়ে চেম্বারে আসুন।</p></div><div class="zv-chamber-box"><h3>চেম্বার ও সময়সূচি</h3><p>আপনার সুবিধামতো চেম্বার বেছে নিন। সিরিয়ালের জন্য নিচের নম্বরে কল করুন।</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01335758262">&#128222; 01335758262</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল</h3>
-              <p>ধানমন্ডি আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল, ধানমন্ডি রোগী দেখার সময় সকাল ১০:০০ – দুপুর ২:০০ সিরিয়াল / অ্যাপয়েন্টমেন্ট</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01335758262">&#128222; 01335758262</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>ল্যাবএইড ডায়াগনস্টিক সেন্টার</h3>
-              <p>মিরপুর-১ ল্যাবএইড ডায়াগনস্টিক সেন্টার, মিরপুর-১ রোগী দেখার সময় সন্ধ্যা ৭:০০ – রাত ১০:০০ সিরিয়াল / অ্যাপয়েন্টমেন্ট</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01335758262">&#128222; 01335758262</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>সিরিয়াল নিন</h3>
-              <p>নম্বরে কল করে পছন্দের চেম্বারে সিরিয়াল নিন।</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01335758262">&#128222; 01335758262</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বারে আসুন</h3>
-              <p>নির্ধারিত সময়ে পূর্বের প্রেসক্রিপশন ও রিপোর্ট সাথে নিয়ে চেম্বারে আসুন।</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01335758262">&#128222; 01335758262</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বার ও সময়সূচি</h3>
-              <p>আপনার সুবিধামতো চেম্বার বেছে নিন। সিরিয়ালের জন্য নিচের নম্বরে কল করুন।</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01335758262">&#128222; 01335758262</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>চেম্বার ও সময়সূচি</h3>
-              <p>আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল, ধানমন্ডি</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01335758262">&#128222; 01335758262</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Sharmin Afroz&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Sharmin Afroz" data-wa="https://wa.me/8801335758262" data-phone="01335758262">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল">আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল</option><option value="ল্যাবএইড ডায়াগনস্টিক সেন্টার">ল্যাবএইড ডায়াগনস্টিক সেন্টার</option><option value="সিরিয়াল নিন">সিরিয়াল নিন</option><option value="চেম্বারে আসুন">চেম্বারে আসুন</option><option value="চেম্বার ও সময়সূচি">চেম্বার ও সময়সূচি</option><option value="চেম্বার ও সময়সূচি">চেম্বার ও সময়সূচি</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল">আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল</option><option value="ল্যাবএইড ডায়াগনস্টিক সেন্টার">ল্যাবএইড ডায়াগনস্টিক সেন্টার</option><option value="সিরিয়াল নিন">সিরিয়াল নিন</option><option value="চেম্বারে আসুন">চেম্বারে আসুন</option><option value="চেম্বার ও সময়সূচি">চেম্বার ও সময়সূচি</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:01335758262">&#128222; 01335758262</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-        <section class="section" id="reviews">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Patient Feedback</span>
-              <h2 class="section-title">What Patients Say</h2>
-            </div>
-            <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;হোয়াটসঅ্যাপে আপনার বার্তা তৈরি আছে — &quot;Send&quot; চাপলেই সিরিয়ালের অনুরোধ পৌঁছে যাবে। হোয়াটসঅ্যাপ না খুললে নিচের বোতামে চাপ দিন অথবা সরাসরি কল করুন।&rdquo;</p>
-          <div class="testimonial-author">&mdash; ধন্যবাদ, ! হোয়াটসঅ্যাপ খোলা হয়েছে।</div>
-        </article></div>
-          </div>
-        </section>
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>গর্ভাবস্থায় থাইরয়েডের সমস্যা হলে করণীয় কী? মা ও শিশুর ঝুঁকি এবং চিকিৎসা | ডাঃ শারমিন আফরোজ</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">ডাঃ শারমিন আফরোজের ইউটিউব চ্যানেল থেকে নারীস্বাস্থ্য বিষয়ক সচেতনতামূলক ভিডিও।</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>অতিরিক্ত ওজন কি বন্ধ্যাত্বের কারণ হতে পারে?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">অতিরিক্ত ওজন নারীদের ডিম্বস্ফোটন ও পুরুষের শুক্রাণুর মানে প্রভাব ফেলতে পারে। অল্প পরিমাণ ওজন কমালেও অনেকের গর্ভধারণের সম্ভাবনা বাড়ে। বিস্তারিত পড়ুন</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>জরায়ুতে বড় টিউমার: ল্যাপারোস্কপিতে কি অপারেশন সম্ভব?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">জরায়ুর বড় টিউমারের বেশিরভাগই ফাইব্রয়েড, এবং অভিজ্ঞ সার্জনের হাতে অনেক বড় টিউমারও ল্যাপারোস্কপিতে অপারেশন করা যায়। তবে সবার জন্য এটি উপযুক্ত নয়। বিস্তারিত পড়ুন</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>ডাঃ শারমিন আফরোজ কোন কোন বিষয়ে বিশেষজ্ঞ?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">তিনি একজন প্রসূতি ও স্ত্রীরোগ বিশেষজ্ঞ, বন্ধ্যাত্ব বিশেষজ্ঞ এবং ল্যাপারোস্কোপিক সার্জন।</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>কোথায় চিকিৎসকের চেম্বার রয়েছে?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">চিকিৎসকের দুটি চেম্বার রয়েছে: (১) আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল, ধানমন্ডি এবং (২) ল্যাবএইড ডায়াগনস্টিক সেন্টার, মিরপুর-১।</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>সিরিয়ালের জন্য কীভাবে যোগাযোগ করব?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">উভয় চেম্বারের সিরিয়ালের জন্য ০১৩৩৫৭৫৮২৬২ নম্বরে কল করুন। একই নম্বরে হোয়াটসঅ্যাপেও যোগাযোগ করতে পারেন।</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>চেম্বারের সময়সূচি কী?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটাল, ধানমন্ডি: সকাল ১০:০০ – দুপুর ২:০০। ল্যাবএইড ডায়াগনস্টিক সেন্টার, মিরপুর-১: সন্ধ্যা ৭:০০ – রাত ১০:০০।</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>চিকিৎসকের শিক্ষাগত যোগ্যতা কী?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">এমবিবিএস এবং এফসিপিএস (গাইনি ও অবস)। এছাড়া তিনি দেশে ও বিদেশে ল্যাপারোস্কোপি ও হিস্টেরোস্কোপি বিষয়ে প্রশিক্ষণ গ্রহণ করেছেন।</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">ডাঃ শারমিন আফরোজ সম্পর্কে</h3><p>ডা. শারমিন আফরোজ একজন অভিজ্ঞ স্ত্রীরোগ ও প্রসূতিবিদ্যা বিশেষজ্ঞ এবং ল্যাপারোস্কোপিক ও হিস্টেরোস্কোপিক সার্জন। দীর্ঘ ২০ বছরেরও বেশি সময় ধরে তিনি নারীদের স্বাস্থ্যসেবা, গর্ভকালীন চিকিৎসা, প্রসবকালীন ব্যবস্থাপনা, বন্ধ্যাত্ব চিকিৎসা এবং আধুনিক গাইনোকোলজিক্যাল সার্জারিতে নিষ্ঠা ও দক্ষতার সঙ্গে কাজ করে আসছেন।</p><p>বর্তমানে তিনি আনোয়ার খান মডার্ন মেডিকেল কলেজ ও হাসপাতালে গাইনি ও অবস বিভাগে সহকারী অধ্যাপক হিসেবে কর্মরত আছেন। পাশাপাশি ল্যাবএইড ডায়াগনস্টিক সেন্টার, মিরপুর-১-এ নিয়মিত সন্ধ্যাকালীন চিকিৎসাসেবা প্রদান করছেন।</p><p>এমবিবিএস, এফসিপিএস (গাইনি ও অবস)</p><p>ল্যাপারোস্কোপি ও হিস্টেরোস্কোপি বিষয়ে প্রশিক্ষণ (দেশে ও বিদেশে)</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">কেন ডাঃ শারমিন আফরোজ?</h3><p>একাডেমিক অভিজ্ঞতা, বিশেষায়িত প্রশিক্ষণ এবং নারীস্বাস্থ্যের প্রতি নিবেদন — সব মিলিয়ে নির্ভরযোগ্য পরামর্শ ও যত্ন।</p><p>এফসিপিএস ডিগ্রিধারী বিশেষজ্ঞ গাইনি ও অবস বিষয়ে এফসিপিএস ডিগ্রিধারী বিশেষজ্ঞ চিকিৎসক।</p><p>সহকারী অধ্যাপক আনোয়ার খান মডার্ন মেডিকেল কলেজ এন্ড হসপিটালের গাইনি ও অবস বিভাগে কর্মরত।</p><p>দেশে ও বিদেশে বিশেষায়িত প্রশিক্ষণ ল্যাপারোস্কোপি ও হিস্টেরোস্কোপি বিষয়ে প্রশিক্ষণপ্রাপ্ত।</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">নারীস্বাস্থ্য বিষয়ক বিশেষজ্ঞ পরামর্শ</h3><p>নিচের বিষয়গুলোতে চিকিৎসকের সাথে সরাসরি পরামর্শ করতে পারেন। শারীরিক অবস্থা পরীক্ষা করে প্রত্যেক রোগীর জন্য আলাদাভাবে উপযুক্ত চিকিৎসা পরামর্শ দেওয়া হয়।</p><p>মাসিক সংক্রান্ত স্বাস্থ্য</p><p>অনিয়মিত মাসিক, অতিরিক্ত রক্তস্রাব বা মাসিকের সময় তীব্র ব্যথা নিয়ে পরামর্শ।</p><p>পিসিওএস ও হরমোনজনিত সমস্যা</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">কর্মক্ষেত্রের কিছু মুহূর্ত</h3><p>অপারেশন থিয়েটার, প্রসূতি সেবা এবং নারীস্বাস্থ্য সচেতনতা কার্যক্রম থেকে।</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Sharmin Afroz</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Gynaecology &amp; Infertility (গাইনি ও ইনফার্টিলিটি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 01335758262</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Sharmin Afroz</h3>
+          <div style="font-size:14px;color:#94a3b8;">Gynaecology &amp; Infertility (গাইনি ও ইনফার্টিলিটি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 01335758262</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/drsharmingynae" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.youtube.com/@Drsharmingynae" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://drsharminafroz.com" target="_blank" rel="noopener">Original Site (drsharminafroz.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drsharminafroz.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drsharminafroz.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Sharmin Afroz. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:01335758262">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801335758262" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

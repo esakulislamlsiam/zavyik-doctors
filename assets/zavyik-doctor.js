@@ -1,5 +1,5 @@
 (function () {
-  // Mobile nav toggle
+  // Mobile nav toggle (supports both .nav-links and .zv-nav)
   const toggle = document.querySelector('[data-mobile-toggle]');
   const nav = document.querySelector('[data-nav-links]');
   if (toggle && nav) {
@@ -7,10 +7,10 @@
     nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
   }
 
-  // FAQ accordion
-  document.querySelectorAll('.faq-q').forEach(btn => {
+  // FAQ accordion (supports both .faq-q and .zv-faq-q)
+  document.querySelectorAll('.faq-q, .zv-faq-q').forEach(btn => {
     btn.addEventListener('click', () => {
-      const item = btn.closest('.faq-item');
+      const item = btn.closest('.faq-item, .zv-faq-item');
       if (item) item.classList.toggle('open');
     });
   });
@@ -45,13 +45,9 @@
         window.open(`https://wa.me/${cleanNum}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
         if (statusEl) {
           statusEl.textContent = 'WhatsApp appointment message opened! You can also call the chamber directly.';
-          statusEl.style.color = '#86efac';
         }
-      } else {
-        if (statusEl) {
-          statusEl.textContent = 'Appointment request noted. Please call the chamber hotline shown below to confirm your serial.';
-          statusEl.style.color = '#fde68a';
-        }
+      } else if (statusEl) {
+        statusEl.textContent = 'Appointment request noted. Please call the chamber hotline shown below to confirm your serial.';
       }
     });
   }

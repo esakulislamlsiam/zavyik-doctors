@@ -7,307 +7,155 @@
   <meta name="description" content="Plastic surgeon with special interest in Head Neck reconstruction, Microsurgery, Craniofacial Surgery &amp; Advanced Aesthectic Surgey">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0047e5;
-      --accent-dark: #0033ab;
-      --accent-soft: #eef4ff;
-      --accent-rgb: 0, 71, 229;
+      --site-bg: rgb(18, 18, 18);
+      --site-fg: rgb(250, 250, 250);
+      --site-hdr-bg: rgb(18, 18, 18);
+      --site-hdr-fg: #f8fafc;
+      --site-accent: rgba(0, 0, 0, 0.33);
+      --site-accent-fg: #ffffff;
+      --site-radius: 999px;
+      --site-card-radius: 20px;
+      --site-font-body: "Sofia Sans", "Sofia Sans Fallback", "Sofia Sans", system-ui, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: quichesans, Marcellus, "Marcellus Fallback", Georgia, serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #110 &bull; Source: drenoranilomi.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#110 &bull; Original Design Preserved &amp; Upgraded from drenoranilomi.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drenoranilomi.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drenoranilomi.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.N</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Enora Nilomi</div>
-          <div class="brand-spec">Plastic, Reconstructive &amp; Cosmetic Surgery &bull; প্লাস্টিক সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/110-drenoranilomi-com/m_2a678528e5.webp" alt="Dr. Enora Nilomi" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.N</div>
+        <div>
+          <div class="zv-brand-name">Dr. Enora Nilomi</div>
+          <div class="zv-brand-spec">Plastic, Reconstructive &amp; Cosmetic Surgery &bull; প্লাস্টিক সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#sec-1">About Dr. Enora Nilomi</a><a href="#chambers">Before &amp; After</a><a href="#chambers">Considering Facelift?</a><a href="#chambers">Enora NilomiFacial Plastic Surgeon</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801704405338">Call +8801704405338</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801704405338">+8801704405338</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">প্লাস্টিক সার্জারি &bull; Plastic, Reconstructive &amp; Cosmetic Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Enora Nilomi</p>
-          <h1 class="hero-title">Trusted With Thousands Of Faces</h1>
-          <p class="hero-designation">Plastic, Reconstructive &amp; Aesthetic Surgeon Dhaka, Bangladesh | Dr Enora Nilomi</p>
-          <div class="degree-tags"><span class="degree-tag">I&#x27;m impressed by your professionalism in giving that amazing results. I know you don&#x27;t like public speaking, but I was really inspired by the final results and amount of effort you put into everything you do</span><span class="degree-tag">fellowship program</span><span class="degree-tag">An exclusive fellowship for selected plastic surgeons focused on advanced techniques, complex cases, and surgical refinement.</span><span class="degree-tag">“Dr Enora Nilomi teaches you how to think as a surgeon, not just how to operate. That mindset stays with you long after the fellowship ends.”</span></div>
-          <p class="hero-sub">Plastic surgeon with special interest in Head Neck reconstruction, Microsurgery, Craniofacial Surgery &amp; Advanced Aesthectic Surgey</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801704405338">&#128222; Call Serial: +8801704405338</a><a class="btn btn-whatsapp" href="https://wa.me/8801704405338" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Plastic, Reconstructive &amp; Cosmetic Surgery (প্লাস্টিক সার্জারি)</span><span><strong>Primary Chamber:</strong> Dubai</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/110-drenoranilomi-com/portrait.jpg" alt="Dr. Enora Nilomi" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.N</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Enora Nilomi</div>
-              <div class="portrait-caption-sub">Plastic, Reconstructive &amp; Cosmetic Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero is-dark" style="--sec-bg:rgb(18, 18, 18);--sec-fg:rgb(250, 250, 250);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">প্লাস্টিক সার্জারি • Plastic, Reconstructive &amp; Cosmetic Surgery</div><h1 class="zv-h1">TRUSTED WITH THOUSANDS OF FACES</h1><div class="zv-degrees"><span class="zv-degree-pill">I&#x27;m impressed by your professionalism in giving that amazing results. I know you don&#x27;t like public speaking, but I was really inspired by the final results and amount of effort you put into everything you do</span><span class="zv-degree-pill">fellowship program</span><span class="zv-degree-pill">An exclusive fellowship for selected plastic surgeons focused on advanced techniques, complex cases, and surgical refinement.</span><span class="zv-degree-pill">“Dr Enora Nilomi teaches you how to think as a surgeon, not just how to operate. That mindset stays with you long after the fellowship ends.”</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801704405338">&#128222; +8801704405338</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801704405338" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Enora Nilomi</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Plastic surgeon with special interest in Head Neck reconstruction, Microsurgery, Craniofacial Surgery &amp; Advanced Aesthectic Surgey.</p><p>Naglaa Badr is an esteemed Egyptian actress and former TV presenter celebrated for her powerful dramatic performances. With a long-standing presence across television and film, she has earned widespread recognition throughout the Middle East.</p><p>Precision, innovation, and artistry combined to deliver natural, refined, and long-lasting results tailored to every individual face.</p><p>An advanced surgical procedure that lifts and repositions the deeper facial tissues while tightening the neck, restoring natural facial contours, and creating a smoother, more youthful jawline and neckline.</p><p>A surgical procedure that lifts the forehead and brows to reduce wrinkles and correct sagging, creating a smoother forehead and a refreshed, naturally youthful upper face.</p><p>I really had a great experience with the amazing beauty touch of Dr. Enora Nilomi and his professional team . They keep following up me and submit their advice inorder to achieve best result</p><p>My face was full of acne and I had multiple sessions with doctor Marwa Magdi, my face now changed 180 degrees elhamdoullah. It’s a nice and hygienic pleace to visit and have your sessions at ♥️</p><p>I had an amazing experience with Doctor Enora Nilomi . He is a brilliant doctor and I&#x27;m very happy with the way my nose looks now and it&#x27;s only been</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/110-drenoranilomi-com/gallery_1.jpg" alt="Dr. Enora Nilomi clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/110-drenoranilomi-com/gallery_2.jpg" alt="Dr. Enora Nilomi clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/110-drenoranilomi-com/gallery_3.png" alt="Dr. Enora Nilomi clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>I&#x27;m impressed by your professionalism in giving that amazing results. I know you don&#x27;t like public speaking, but I was really inspired by the final results and amount of effort you put into everything you do</span></li><li><span class="edu-bullet"></span><span>fellowship program</span></li><li><span class="edu-bullet"></span><span>An exclusive fellowship for selected plastic surgeons focused on advanced techniques, complex cases, and surgical refinement.</span></li><li><span class="edu-bullet"></span><span>“Dr Enora Nilomi teaches you how to think as a surgeon, not just how to operate. That mindset stays with you long after the fellowship ends.”</span></li><li><span class="edu-bullet"></span><span>International Fellow</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            <div class="zv-grid-3"><article class="zv-card"><p>TRUSTED WITH THOUSANDS OF FACES</p></article></div>
+            <div class="zv-multi-imgs" style="max-width:760px;margin:26px auto 0;"><img src="../../assets/doctors/110-drenoranilomi-com/portrait.jpg" alt="Dr. Enora Nilomi" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  is-dark" style="--sec-bg:rgb(18, 18, 18);--sec-fg:rgb(250, 250, 250);"><div class="zv-wrap">
+            <div class="zv-eyebrow">FOUNDER OF</div><h2 class="zv-h2">RECOGNIZED BY</h2><div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/110-drenoranilomi-com/m_b808409cad.webp" alt="" loading="lazy" onerror="this.remove()"><p>RECOGNIZED BY</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/110-drenoranilomi-com/m_b808409cad.webp" alt="London Health Administrators" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/110-drenoranilomi-com/m_fc0e372723.webp" alt="American Board of Facial Plastic and Reconstructive Surgery — Board Certified" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/110-drenoranilomi-com/m_2890bbb405.webp" alt="Facial Plastic Surgery" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-2" class="zv-sec  is-dark" style="--sec-bg:rgb(18, 18, 18);--sec-fg:rgb(250, 250, 250);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <h2 class="zv-h2">THE BEST FACELIFT RESULTS</h2><div class="zv-prose"><p>DUBAI|LONDON|CAIRO</p><p>Naglaa Badr is an esteemed Egyptian actress and former TV presenter celebrated for her powerful dramatic performances. With a long-standing presence across television and film, she has earned widespread recognition throughout the Middle East.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">TRUSTED BY CELEBRITIES</a><a class="zv-btn zv-btn-outline" href="#chambers">ALL GALLERY</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/110-drenoranilomi-com/m_1ae5da3892.webp" alt="Dr. Enora Nilomi" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>TRUSTED BY CELEBRITIES</p></article></div>
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/110-drenoranilomi-com/m_794e36b348.webp" alt="Dr. Enora Nilomi" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/110-drenoranilomi-com/m_1ae5da3892.webp" alt="Dr. Enora Nilomi" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-3" class="zv-sec  is-dark" style="--sec-bg:rgb(18, 18, 18);--sec-fg:rgb(250, 250, 250);"><div class="zv-wrap">
+            <div class="zv-eyebrow">WHAT PATIENTS ARE SAYING</div><h2 class="zv-h2">STATE OF ART SURGERY</h2><div class="zv-prose"><p>Precision, innovation, and artistry combined to deliver natural, refined, and long-lasting results tailored to every individual face.</p><p>An advanced surgical procedure that lifts and repositions the deeper facial tissues while tightening the neck, restoring natural facial contours, and creating a smoother, more youthful jawline and neckline.</p><p>A surgical procedure that lifts the forehead and brows to reduce wrinkles and correct sagging, creating a smoother forehead and a refreshed, naturally youthful upper face.</p><p>Eyes reflect how we feel. Eyelid surgery that refreshes the eyes by removing excess skin and fat for a more alert, rested, and youthful appearance.</p><p>Every face is unique. Rhinoplasty is thoughtfully designed to enhance facial balance while preserving your identity and natural beauty.</p><p>A subtle enhancement that elevates the upper lip, improves lip proportions, and reveals a naturally youthful smile.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">KNOW MORE ABOUT PROVIDED SERVICES FOR PATIENTS</a><a class="zv-btn zv-btn-outline" href="#chambers">GET IN TOUCH</a></div><div class="zv-grid-3"><article class="zv-card"><h3>DEEP PLANE FACELIFT AND NECK LIFT</h3><p>DEEP PLANE FACELIFT</p></article><article class="zv-card"><h3>FOREHEAD</h3></article><article class="zv-card"><h3>REGENERATIVE MEDICINE</h3></article><article class="zv-card"><h3>LONGEVITY</h3></article><article class="zv-card"><p>RIYADH, SAUDI ARABIA</p></article><article class="zv-card"><p>LONDON, UNITED KINGDOM</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/110-drenoranilomi-com/m_bbd4f3b792.webp" alt="Dr. Enora Nilomi" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-4" class="zv-sec  is-dark" style="--sec-bg:rgb(18, 18, 18);--sec-fg:rgb(250, 250, 250);"><div class="zv-wrap">
+            <div class="zv-eyebrow">WHAT SURGEONS ARE SAYING</div><h2 class="zv-h2">STRIVE FOR SURGICAL SUPREMACY</h2><div class="zv-prose"><p>True mastery is not achieved by chance. It is earned through precision, discipline, and relentless pursuit of excellence. This is a platform for surgeons who refuse to stand still.</p><p>An exclusive fellowship for selected plastic surgeons focused on advanced techniques, complex cases, and surgical refinement.</p><p>Curated education for surgeons seeking precision, depth, and excellence beyond standard training, with exclusive hands on training opportunities.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">KNOW MORE ABOUT PROVIDED SERVICES FOR SURGEONS</a><a class="zv-btn zv-btn-outline" href="#chambers">GET IN TOUCH</a></div><div class="zv-grid-3"><article class="zv-card"><h3>FELLOWSHIP PROGRAM</h3></article><article class="zv-card"><h3>COURSES</h3></article><article class="zv-card"><p>“The hands on exposure and close mentorship during my training with Dr Enora Nilomi elevated my surgical standards permanently.” Facial Plastic Surgeon</p></article><article class="zv-card"><p>“Dr Enora Nilomi teaches you how to think as a surgeon, not just how to operate. That mindset stays with you long after the fellowship ends.” International Fellow</p></article><article class="zv-card"><p>“What sets Dr Enora Nilomi apart as a mentor is not only technique, but judgment. Every case is a lesson in precision, restraint, and respect for anatomy.” Facial Plastic Surgeon</p></article><article class="zv-card"><p>“Observing Dr Enora Nilomi in complex cases gave me clarity and confidence that no textbook or course could offer.” International Fellow</p></article><article class="zv-card"><p>“Training under Dr Enora Nilomi reshaped how I approach facial surgery. His attention to detail and decision making inside the operating room is unmatched.” International Fellow</p></article><article class="zv-card"><p>KNOW MORE ABOUT PROVIDED SERVICES FOR SURGEONS</p></article></div></div></section><section id="sec-5" class="zv-sec  is-dark" style="--sec-bg:rgb(18, 18, 18);--sec-fg:rgb(250, 250, 250);"><div class="zv-wrap">
+            <h2 class="zv-h2">LATEST BLOGS</h2><div class="zv-prose"><p>SEPTEMBER 27, 2026</p><p>Each September, the American Academy of Facial Plastic and Reconstructive Surgery gathers the specialty in one place. It…</p><p>From Cairo to the world stage — how a Consultant Plastic and Reconstructive Surgeon built an international reputation…</p><p>On the 4th of July 2026, one of the region’s most respected plastic and reconstructive surgeons was appointed…</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">VIEW ALL ARTICLES</a></div><div class="zv-grid-3"><article class="zv-card"><p>VIEW ALL ARTICLES</p></article></div></div></section><section id="sec-6" class="zv-sec  is-dark" style="--sec-bg:rgb(18, 18, 18);--sec-fg:rgb(250, 250, 250);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Canada</div><h2 class="zv-h2">INTERNATIONAL REACH</h2><div class="zv-prose"><p>An international clientele flying in from the world’s most discerning destinations.</p></div></div></section><section id="sec-7" class="zv-sec  is-dark" style="--sec-bg:rgb(18, 18, 18);--sec-fg:rgb(250, 250, 250);"><div class="zv-wrap">
+            <div class="zv-prose"><p>Patients looking for a facial plastic surgeon in Egypt or a plastic surgeon in Cairo can explore Dr Enora Nilomi’s personalised approach. His practice includes deep plane facelift in Egypt, while anyone comparing the best plastic surgeon in Egypt should consider qualifications, facial expertise, safety standards and natural-looking results.</p></div></div></section><section id="sec-8" class="zv-sec  is-dark" style="--sec-bg:rgb(26, 26, 26);--sec-fg:rgb(250, 250, 250);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Can I arrange a consultation before traveling?</div><h2 class="zv-h2">FREQUENTLY ASKED QUESTIONS</h2><div class="zv-prose"><p>Quick answers for patients planning a consultation or visit.</p></div><div class="zv-grid-2"><article class="zv-card"><p>Can I arrange a consultation before traveling?</p></article><article class="zv-card"><p>Where are consultations available?</p></article><article class="zv-card"><p>What should I include in my enquiry?</p></article><article class="zv-card"><p>How long should I plan to stay after a procedure?</p></article></div></div></section><section id="sec-9" class="zv-sec  is-dark" style="--sec-bg:rgb(18, 18, 18);--sec-fg:rgb(250, 250, 250);"><div class="zv-wrap">
+            <div class="zv-eyebrow">London, United Kingdom</div><h2 class="zv-h2">BEGIN YOUR JOURNEY</h2><div class="zv-prose"><p>Consultations available in London, Dubai, and Cairo — or virtually for international patients.</p><p>UNITED ARAB EMIRATES</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">SEND INQUIRY</a><a class="zv-btn zv-btn-primary" href="tel:+971545554841">+971 54555 4841</a></div><div class="zv-grid-2"><article class="zv-card"><p>PREFERRED CONTACT METHOD Call Email WhatsApp</p></article><article class="zv-card"><p>AREA OF INTEREST Deep Plane Facelift Blepharoplasty Forehead Rhinoplasty Lip Lift Regenerative Medicine</p></article><article class="zv-card"><p>HOW DID YOU HEAR ABOUT US?* Please choose Instagram TikTok YouTube Google Search Friend or Family Doctor Referral Press or Media Other</p></article><article class="zv-card"><p>PRIMARY CONCERNS*</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Enora Nilomi.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Brief</h3>
-              <p>Naglaa Badr is an esteemed Egyptian actress and former TV presenter celebrated for her powerful dramatic performances. With a long-standing presence across television and film, she has earned widespread recognition throughout the Middle East.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Deep Plane Facelift and Neck Lift</h3>
-              <p>An advanced surgical procedure that lifts and repositions the deeper facial tissues while tightening the neck, restoring natural facial contours, and creating a smoother, more youthful jawline and neckline.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Forehead</h3>
-              <p>A surgical procedure that lifts the forehead and brows to reduce wrinkles and correct sagging, creating a smoother forehead and a refreshed, naturally youthful upper face.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Blepharoplasty</h3>
-              <p>Eyes reflect how we feel. Eyelid surgery that refreshes the eyes by removing excess skin and fat for a more alert, rested, and youthful appearance.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>rhinoplasty</h3>
-              <p>Every face is unique. Rhinoplasty is thoughtfully designed to enhance facial balance while preserving your identity and natural beauty.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>liplift</h3>
-              <p>A subtle enhancement that elevates the upper lip, improves lip proportions, and reveals a naturally youthful smile.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Regenerative Medicine</h3>
-              <p>Cell-based therapies that support natural healing, tissue repair, and long-term vitality.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Longevity</h3>
-              <p>Personalized strategies to optimize health, slow aging, and enhance life quality.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>fellowship program</h3>
-              <p>An exclusive fellowship for selected plastic surgeons focused on advanced techniques, complex cases, and surgical refinement.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>courses</h3>
-              <p>Curated education for surgeons seeking precision, depth, and excellence beyond standard training, with exclusive hands on training opportunities.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>A Stage in Las Vegas: Presenting a Facelift Technique at the AAFPRS Annual Meeting</h3>
-              <p>September 27, 2026 Each September, the American Academy of Facial Plastic and Reconstructive Surgery gathers the specialty in one place. It…</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Dr. Enora Nilomi and the Making of the Undetectable Facelift</h3>
-              <p>August 17, 2026 From Cairo to the world stage — how a Consultant Plastic and Reconstructive Surgeon built an international reputation…</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Dr. Enora Nilomi and the Academic Title a Decade in the Making</h3>
-              <p>July 12, 2026 On the 4th of July 2026, one of the region’s most respected plastic and reconstructive surgeons was appointed…</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>London</h3>
-              <p>united kingdom</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(18, 18, 18);--sec-fg:rgb(250, 250, 250);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Dubai</h3><p>United Arab Emirates</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801704405338">&#128222; +8801704405338</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+971545554841">&#128222; +971545554841</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+971543643667">&#128222; +971543643667</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+201553102121">&#128222; +201553102121</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Dubai</h3>
-              <p>United Arab Emirates</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801704405338">&#128222; +8801704405338</a><a class="btn btn-outline btn-sm" href="tel:+971545554841">&#128222; +971545554841</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Enora Nilomi&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Enora Nilomi" data-wa="https://wa.me/8801704405338" data-phone="+8801704405338">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Dubai">Dubai</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Dubai">Dubai</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801704405338">&#128222; +8801704405338</a><a class="phone-chip" href="tel:+971545554841">&#128222; +971545554841</a><a class="phone-chip" href="tel:+971543643667">&#128222; +971543643667</a><a class="phone-chip" href="tel:+201553102121">&#128222; +201553102121</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Trusted With Thousands Of Faces</h3><p>Plastic surgeon with special interest in Head Neck reconstruction, Microsurgery, Craniofacial Surgery &amp; Advanced Aesthectic Surgey.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">The Best Facelift Results</h3><p>Dubai | London | Cairo</p><p>Naglaa Badr is an esteemed Egyptian actress and former TV presenter celebrated for her powerful dramatic performances. With a long-standing presence across television and film, she has earned widespread recognition throughout the Middle East.</p><p>Naglaa Badr is an esteemed Egyptian actress and former TV presenter celebrated for her powerful dramatic performances. With a long-standing presence across television and film, she has earned widespread recognition throughout the Middle East.</p><p>Naglaa Badr is an esteemed Egyptian actress and former TV presenter celebrated for her powerful dramatic performances. With a long-standing presence across television and film, she has earned widespread recognition throughout the Middle East.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">what patients are saying</h3><p>I really had a great experience with the amazing beauty touch of Dr. Enora Nilomi and his professional team . They keep following up me and submit their advice inorder to achieve best result</p><p>My face was full of acne and I had multiple sessions with doctor Marwa Magdi, my face now changed 180 degrees elhamdoullah. It’s a nice and hygienic pleace to visit and have your sessions at ♥️</p><p>I had an amazing experience with Doctor Enora Nilomi . He is a brilliant doctor and I&#x27;m very happy with the way my nose looks now and it&#x27;s only been</p><p>His care and expertise are truly appreciated, and i am really grateful for what he did for me. He is simply a worthy trusted doctor, and special thanks to his team</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">strive for surgical supremacy</h3><p>True mastery is not achieved by chance. It is earned through precision, discipline, and relentless pursuit of excellence. This is a platform for surgeons who refuse to stand still.</p><p>An exclusive fellowship for selected plastic surgeons focused on advanced techniques, complex cases, and surgical refinement.</p><p>Curated education for surgeons seeking precision, depth, and excellence beyond standard training, with exclusive hands on training opportunities.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Enora Nilomi</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Plastic, Reconstructive &amp; Cosmetic Surgery (প্লাস্টিক সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801704405338 / +971545554841</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Enora Nilomi</h3>
+          <div style="font-size:14px;color:#94a3b8;">Plastic, Reconstructive &amp; Cosmetic Surgery (প্লাস্টিক সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801704405338 / +971545554841</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.instagram.com/dr_enora_nilomi?fbclid=IwY2xjawU7GVBleHRuA2FlbQIxMABwZG9mAWJyaWQRMVFuclNHUVRDRGVPQTlXRW9zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEewh1WQJCHc34EJwHMQDlqX2OISD-kh4OWar8LJyT7YeYX23crwwQTP4Y5mxE_aem_UZ6jlibhLobb8yxStxqhCA" target="_blank" rel="noopener">Instagram Profile &#8599;</a></li><li><a href="https://www.facebook.com/profile.php?id=61562100922452" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://drenoranilomi.com" target="_blank" rel="noopener">Original Site (drenoranilomi.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drenoranilomi.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drenoranilomi.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Enora Nilomi. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801704405338">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801704405338" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

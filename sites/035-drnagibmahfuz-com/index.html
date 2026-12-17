@@ -7,355 +7,202 @@
   <meta name="description" content="Vascular Surgeon in Dhaka, Bangladesh | Dr. Nagib Mahfuz Khan consults at Alliance Hospital for varicose veins, DVT and vascular care.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #be123c;
-      --accent-dark: #9f1239;
-      --accent-soft: #fff1f2;
-      --accent-rgb: 190, 18, 60;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(32, 43, 46);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(201, 147, 43);
+      --site-accent-fg: #ffffff;
+      --site-radius: 30px;
+      --site-card-radius: 16px;
+      --site-font-body: Manrope, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Manrope, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #035 &bull; Source: drnagibmahfuz.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#035 &bull; Original Design Preserved &amp; Upgraded from drnagibmahfuz.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drnagibmahfuz.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drnagibmahfuz.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.K</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Nagib Mahfuz Khan</div>
-          <div class="brand-spec">Vascular &amp; Endovascular Surgery &bull; ভাস্কুলার সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/035-drnagibmahfuz-com/m_33e7d7b798.webp" alt="Dr. Nagib Mahfuz Khan" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.K</div>
+        <div>
+          <div class="zv-brand-name">Dr. Nagib Mahfuz Khan</div>
+          <div class="zv-brand-spec">Vascular &amp; Endovascular Surgery &bull; ভাস্কুলার সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">HOME</a><a href="#sec-1">ABOUT</a><a href="#sec-4">SERVICES</a><a href="#sec-4">Varicose Vein Treatment (EVLA)</a><a href="#sec-7">VIDEOS</a><a href="#chambers">BLOG</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801715663280">Call +8801715663280</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801715663280">+8801715663280</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">ভাস্কুলার সার্জারি &bull; Vascular &amp; Endovascular Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Nagib Mahfuz Khan</p>
-          <h1 class="hero-title">Dr. Md. Nagib Mahfuz Khan</h1>
-          <p class="hero-designation">Vascular Surgeon in Dhaka, Bangladesh | Dr. Nagib Mahfuz Khan</p>
-          <div class="degree-tags"><span class="degree-tag">Dr. Md. Nagib</span><span class="degree-tag">MBBS, BCS (Health)</span><span class="degree-tag">MS (Cardiovascular &amp; Thoracic Surgery)</span><span class="degree-tag">Dr. Md. Nagib Mahfuz Khan provides comprehensive, evidence-based care in vascular, endovascular, and laser surgery, combining precise diagnostics with a patient-centred approach to help every patient achieve lasting vascular health.</span></div>
-          <p class="hero-sub">Vascular Surgeon in Dhaka, Bangladesh | Dr. Nagib Mahfuz Khan consults at Alliance Hospital for varicose veins, DVT and vascular care.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801715663280">&#128222; Call Serial: +8801715663280</a><a class="btn btn-whatsapp" href="https://wa.me/8801715663280" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Vascular &amp; Endovascular Surgery (ভাস্কুলার সার্জারি)</span><span><strong>Primary Chamber:</strong> Peripheral Angiography &amp; Angioplasty</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/035-drnagibmahfuz-com/portrait.webp" alt="Dr. Nagib Mahfuz Khan" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.K</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Nagib Mahfuz Khan</div>
-              <div class="portrait-caption-sub">Vascular &amp; Endovascular Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 43, 46);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">ASSISTANT PROFESSOR, CARDIOVASCULAR &amp; THORACIC SURGERY</div><h1 class="zv-h1">Dr. Md. Nagib Mahfuz Khan</h1><div class="zv-degrees"><span class="zv-degree-pill">Dr. Md. Nagib</span><span class="zv-degree-pill">MBBS, BCS (Health)</span><span class="zv-degree-pill">MS (Cardiovascular &amp; Thoracic Surgery)</span><span class="zv-degree-pill">Dr. Md. Nagib Mahfuz Khan provides comprehensive, evidence-based care in vascular, endovascular, and laser surgery, combining precise diagnostics with a patient-centred approach to help every patient achieve lasting vascular health.</span></div><div class="zv-prose"><p>Advanced consultation and minimally invasive treatment for varicose veins, blocked leg arteries, DVT, diabetic foot and dialysis access.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801715663280">&#128222; +8801715663280</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801715663280" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/035-drnagibmahfuz-com/m_48f29d2b4e.webp" alt="Dr. Md. Nagib Mahfuz Khan, Vascular, Endovascular &amp; Laser Specialist Surgeon in Dhaka" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Nagib Mahfuz Khan</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Advanced consultation and minimally invasive treatment for varicose veins, blocked leg arteries, DVT, diabetic foot and dialysis access.</p><p>Dr. Md. Nagib Mahfuz Khan brings extensive experience in vascular, endovascular, and laser surgery. Early diagnosis makes all the difference — explore the services below to find the right treatment plan for your vascular health.</p><p>Endovenous laser ablation (EVLA) to close faulty veins and relieve leg heaviness and swelling.</p><p>Diagnostic angiography and angioplasty to restore blood flow in narrowed leg arteries.</p><p>Dr. Md. Nagib Mahfuz Khan at work and in consultation</p><p>24/3 Khilji Road (Ring Road) Shyamoli, Dhaka-1207, Bangladesh</p><p>Vascular, Endovascular &amp; Laser Specialist Surgeon · National Institute of Cardiovascular Diseases</p><p>Vascular, Endovascular &amp; Laser Specialist Surgeon</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/035-drnagibmahfuz-com/gallery_1.webp" alt="Dr. Nagib Mahfuz Khan clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/035-drnagibmahfuz-com/gallery_2.webp" alt="Dr. Nagib Mahfuz Khan clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/035-drnagibmahfuz-com/gallery_3.webp" alt="Dr. Nagib Mahfuz Khan clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>MBBS, BCS (Health)</span></li><li><span class="edu-bullet"></span><span>MS (Cardiovascular &amp; Thoracic Surgery)</span></li><li><span class="edu-bullet"></span><span>Assistant Professor, Cardiovascular &amp; Thoracic Surgery</span></li><li><span class="edu-bullet"></span><span>National Institute of Cardiovascular Diseases</span></li><li><span class="edu-bullet"></span><span>BMDC Registration No. A-61144</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 43, 46);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">QUALIFICATIONS &amp; CLINICAL FOCUS</div><h2 class="zv-h2">Experienced Specialist Care</h2><div class="zv-prose"><p>MBBS, BCS (Health)</p><p>MS (Cardiovascular &amp; Thoracic Surgery)</p><p>Assistant Professor, Cardiovascular &amp; Thoracic Surgery</p><p>National Institute of Cardiovascular Diseases</p><p>BMDC Reg No. A-61144</p><p>Vascular, Endovascular &amp; Laser Specialist Surgeon</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read more</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/035-drnagibmahfuz-com/m_af98e57bc5.webp" alt="Dr. Md. Nagib Mahfuz Khan consulting a patient" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-2" class="zv-sec  is-dark" style="--sec-bg:rgb(14, 90, 107);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 43, 46);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <h2 class="zv-h2">Comprehensive Vascular &amp; Endovascular Care</h2><div class="zv-prose"><p>Dr. Md. Nagib Mahfuz Khan has extensive experience treating the following vascular conditions:</p></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/035-drnagibmahfuz-com/m_a09996a6b7.webp" alt="Vascular consultation session" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(238, 246, 247);--sec-fg:rgb(32, 43, 46);"><div class="zv-wrap">
+            <h2 class="zv-h2">Treatment Services</h2><div class="zv-prose"><p>Dr. Md. Nagib Mahfuz Khan brings extensive experience in vascular, endovascular, and laser surgery. Early diagnosis makes all the difference — explore the services below to find the right treatment plan for your vascular health.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Learn More</a><a class="zv-btn zv-btn-outline" href="#chambers">Learn More</a></div><div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/035-drnagibmahfuz-com/m_113aa7c77b.webp" alt="Varicose Vein Treatment (EVLA)" loading="lazy" onerror="this.remove()"><h3>Varicose Vein Treatment (EVLA)</h3><p>Endovenous laser ablation (EVLA) to close faulty veins and relieve leg heaviness and swelling.</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/035-drnagibmahfuz-com/m_b556e5615b.webp" alt="Peripheral Angiography &amp; Angioplasty" loading="lazy" onerror="this.remove()"><h3>Peripheral Angiography &amp; Angioplasty</h3><p>Diagnostic angiography and angioplasty to restore blood flow in narrowed leg arteries.</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/035-drnagibmahfuz-com/m_0bd918ec49.webp" alt="Deep Vein Thrombosis (DVT) Management" loading="lazy" onerror="this.remove()"><h3>Deep Vein Thrombosis (DVT) Management</h3><p>Prompt diagnosis and treatment of deep leg vein clots to prevent serious complications.</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/035-drnagibmahfuz-com/m_f5ac917463.webp" alt="Diabetic Foot &amp; Vascular Ulcer Care" loading="lazy" onerror="this.remove()"><h3>Diabetic Foot &amp; Vascular Ulcer Care</h3><p>Wound care and circulation restoration for non-healing diabetic and vascular leg ulcers.</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/035-drnagibmahfuz-com/m_9a46836e52.webp" alt="AV Fistula Creation (Dialysis Access)" loading="lazy" onerror="this.remove()"><h3>AV Fistula Creation (Dialysis Access)</h3><p>Arteriovenous fistula and graft surgery to create safe, long-term dialysis access.</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/035-drnagibmahfuz-com/m_fb082fc411.webp" alt="Vascular Doppler &amp; Duplex Ultrasound" loading="lazy" onerror="this.remove()"><h3>Vascular Doppler &amp; Duplex Ultrasound</h3><p>Painless Doppler and duplex scans to assess vein and artery blood flow.</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/035-drnagibmahfuz-com/m_113aa7c77b.webp" alt="Varicose Vein Treatment (EVLA)" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/035-drnagibmahfuz-com/m_b556e5615b.webp" alt="Peripheral Angiography &amp; Angioplasty" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/035-drnagibmahfuz-com/m_0bd918ec49.webp" alt="Deep Vein Thrombosis (DVT) Management" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/035-drnagibmahfuz-com/m_f5ac917463.webp" alt="Diabetic Foot &amp; Vascular Ulcer Care" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-5" class="zv-sec  is-dark" style="--sec-bg:rgb(14, 90, 107);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            <h2 class="zv-h2">Get Expert Vascular Care</h2><div class="zv-prose"><p>We will make it easier for you to take care of your vascular health.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Get Started</a></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 43, 46);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <h2 class="zv-h2">Why Choose Dr. Md. Nagib Mahfuz Khan, Vascular Surgeon in Dhaka</h2><div class="zv-prose"><p>Choose our clinic for a compassionate, evidence-based approach to vascular care, tailored to your unique needs.</p></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/035-drnagibmahfuz-com/m_67a9ff288e.webp" alt="Portrait of Dr. Md. Nagib Mahfuz Khan" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 43, 46);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">1 / 3</div><h2 class="zv-h2">Videos</h2><div class="zv-prose"><p>Dr. Md. Nagib Mahfuz Khan at work and in consultation</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View More</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/035-drnagibmahfuz-com/m_534d9fdc2e.webp" alt="Dr. Nagib Mahfuz Khan gallery image" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 43, 46);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CHAMBER</div><h2 class="zv-h2">Chamber</h2><div class="zv-prose"><p>Alliance Hospital Limited</p><p>24/3 Khilji Road (Ring Road)Shyamoli, Dhaka-1207, Bangladesh</p><p>+88 09666726272, +8801715663280</p><p>3:00pm – 5:00pm (Saturday, Monday &amp; Wednesday)</p></div><div class="zv-grid-3"><article class="zv-card"><h3>Chamber</h3><p>CHAMBER</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Nagib Mahfuz Khan.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Experienced Specialist Care</h3>
-              <p>MBBS, BCS (Health) MS (Cardiovascular &amp; Thoracic Surgery) Assistant Professor, Cardiovascular &amp; Thoracic Surgery National Institute of Cardiovascular Diseases BMDC Reg No. A-61144 Vascular, Endovascular &amp; Laser Specialist Surgeon Dr. Md. Nagib Mahfuz Khan provides comprehensive, evidence-based care in vascular, endovascular, and laser surgery, combining precise diagnostics with a patient-centred approach to help every patient achieve lasting vascular health.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Comprehensive Vascular &amp; Endovascular Care</h3>
-              <p>Dr. Md. Nagib Mahfuz Khan has extensive experience treating the following vascular conditions: Varicose Vein Treatment (EVLA) Peripheral Angiography &amp; Angioplasty Deep Vein Thrombosis (DVT) Management Diabetic Foot &amp; Vascular Ulcer Care AV Fistula Creation (Dialysis Access) Vascular Doppler &amp; Duplex Ultrasound</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Varicose Vein Treatment (EVLA)</h3>
-              <p>Endovenous laser ablation (EVLA) to close faulty veins and relieve leg heaviness and swelling.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Deep Vein Thrombosis (DVT) Management</h3>
-              <p>Prompt diagnosis and treatment of deep leg vein clots to prevent serious complications.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Diabetic Foot &amp; Vascular Ulcer Care</h3>
-              <p>Wound care and circulation restoration for non-healing diabetic and vascular leg ulcers.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>AV Fistula Creation (Dialysis Access)</h3>
-              <p>Arteriovenous fistula and graft surgery to create safe, long-term dialysis access.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Vascular Doppler &amp; Duplex Ultrasound</h3>
-              <p>Painless Doppler and duplex scans to assess vein and artery blood flow.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Get Expert Vascular Care</h3>
-              <p>We will make it easier for you to take care of your vascular health.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Peripheral Angiography &amp; Angioplasty</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Why Choose Dr. Md. Nagib Mahfuz Khan, Vascular Surgeon in Dhaka</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Taking Care of Your Vascular Health</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Vascular Wellbeing for All</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Accessible, Affordable Treatment</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Minimally Invasive Surgical Options</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Evidence-Based Vascular Care</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Patient-Centered Treatment</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(32, 43, 46);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Peripheral Angiography &amp; Angioplasty</h3><p>Diagnostic angiography and angioplasty to restore blood flow in narrowed leg arteries.</p></div><div class="zv-chamber-box"><h3>Chamber</h3><p>Alliance Hospital Limited 24/3 Khilji Road (Ring Road) Shyamoli, Dhaka-1207, Bangladesh +88 09666726272, +8801715663280 3:00pm – 5:00pm (Saturday, Monday &amp; Wednesday)</p></div><div class="zv-chamber-box"><h3>Alliance Hospital Limited</h3><p>Chamber Location</p></div><div class="zv-chamber-box"><h3>Alliance Hospital Limited</h3><p>24/3 Khilji Road (Ring Road), Shyamoli, Dhaka-1207</p></div><div class="zv-chamber-box"><h3>Alliance Hospital Limited</h3><p>Vascular, Endovascular &amp; Laser Specialist Surgeon</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801715663280">&#128222; +8801715663280</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8809666726272">&#128222; +88 09666726272</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09666726272">&#128222; 09666726272</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:10606">&#128222; 10606</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Peripheral Angiography &amp; Angioplasty</h3>
-              <p>Diagnostic angiography and angioplasty to restore blood flow in narrowed leg arteries.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801715663280">&#128222; +8801715663280</a><a class="btn btn-outline btn-sm" href="tel:+8809666726272">&#128222; +88 09666726272</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber</h3>
-              <p>Alliance Hospital Limited 24/3 Khilji Road (Ring Road) Shyamoli, Dhaka-1207, Bangladesh +88 09666726272, +8801715663280 3:00pm – 5:00pm (Saturday, Monday &amp; Wednesday)</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801715663280">&#128222; +8801715663280</a><a class="btn btn-outline btn-sm" href="tel:+8809666726272">&#128222; +88 09666726272</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Alliance Hospital Limited</h3>
-              <p>Chamber Location</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801715663280">&#128222; +8801715663280</a><a class="btn btn-outline btn-sm" href="tel:+8809666726272">&#128222; +88 09666726272</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Alliance Hospital Limited</h3>
-              <p>24/3 Khilji Road (Ring Road), Shyamoli, Dhaka-1207</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801715663280">&#128222; +8801715663280</a><a class="btn btn-outline btn-sm" href="tel:+8809666726272">&#128222; +88 09666726272</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Alliance Hospital Limited</h3>
-              <p>Vascular, Endovascular &amp; Laser Specialist Surgeon</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801715663280">&#128222; +8801715663280</a><a class="btn btn-outline btn-sm" href="tel:+8809666726272">&#128222; +88 09666726272</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber Location</h3>
-              <p>Visit Dr. Md. Nagib Mahfuz Khan at his chambers for an in-person consultation.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801715663280">&#128222; +8801715663280</a><a class="btn btn-outline btn-sm" href="tel:+8809666726272">&#128222; +88 09666726272</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Nagib Mahfuz Khan&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Nagib Mahfuz Khan" data-wa="https://wa.me/8801715663280" data-phone="+8801715663280">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Peripheral Angiography &amp; Angioplasty">Peripheral Angiography &amp; Angioplasty</option><option value="Chamber">Chamber</option><option value="Alliance Hospital Limited">Alliance Hospital Limited</option><option value="Alliance Hospital Limited">Alliance Hospital Limited</option><option value="Alliance Hospital Limited">Alliance Hospital Limited</option><option value="Chamber Location">Chamber Location</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Peripheral Angiography &amp; Angioplasty">Peripheral Angiography &amp; Angioplasty</option><option value="Chamber">Chamber</option><option value="Alliance Hospital Limited">Alliance Hospital Limited</option><option value="Alliance Hospital Limited">Alliance Hospital Limited</option><option value="Alliance Hospital Limited">Alliance Hospital Limited</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801715663280">&#128222; +8801715663280</a><a class="phone-chip" href="tel:+8809666726272">&#128222; +88 09666726272</a><a class="phone-chip" href="tel:09666726272">&#128222; 09666726272</a><a class="phone-chip" href="tel:10606">&#128222; 10606</a><a class="phone-chip" href="tel:+8801720422448">&#128222; +8801720422448</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Not Sure Which Service You Need?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Book a consultation and we will guide you to the right treatment.</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Best Vascular Surgeon in Dhaka</h3><p>Advanced consultation and minimally invasive treatment for varicose veins, blocked leg arteries, DVT, diabetic foot and dialysis access.</p><p>Experienced Specialist Care</p><p>MS (Cardiovascular &amp; Thoracic Surgery)</p><p>Assistant Professor, Cardiovascular &amp; Thoracic Surgery</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Gallery</h3><p>Dr. Md. Nagib Mahfuz Khan at work and in consultation</p><p>Alliance Hospital Limited</p><p>24/3 Khilji Road (Ring Road) Shyamoli, Dhaka-1207, Bangladesh</p><p>+88 09666726272, +8801715663280</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Md. Nagib Mahfuz Khan</h3><p>Vascular, Endovascular &amp; Laser Specialist Surgeon</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Our Vision</h3><p>To make safe, modern and patient-centred vascular care more accessible in Dhaka.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Nagib Mahfuz Khan</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Vascular &amp; Endovascular Surgery (ভাস্কুলার সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801715663280 / +88 09666726272</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Nagib Mahfuz Khan</h3>
+          <div style="font-size:14px;color:#94a3b8;">Vascular &amp; Endovascular Surgery (ভাস্কুলার সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801715663280 / +88 09666726272</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.youtube.com/watch?v=6eCauFM5XIo" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://drnagibmahfuz.com" target="_blank" rel="noopener">Original Site (drnagibmahfuz.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drnagibmahfuz.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drnagibmahfuz.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Nagib Mahfuz Khan. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801715663280">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801715663280" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

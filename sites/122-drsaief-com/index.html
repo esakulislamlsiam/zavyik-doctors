@@ -7,334 +7,159 @@
   <meta name="description" content="Associate Professor of HBP &amp; Liver Transplant Surgery, Bangladesh Medical University. Gallbladder, bile duct, pancreas, liver and laparoscopic surgery. Chamber: Al-Manar Hospital, Mohammadpur. Hotline 01818-311575.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #047857;
-      --accent-dark: #065f46;
-      --accent-soft: #ecfdf5;
-      --accent-rgb: 4, 120, 87;
+      --site-bg: rgb(251, 248, 242);
+      --site-fg: rgb(26, 34, 51);
+      --site-hdr-bg: rgba(251, 248, 242, 0.96);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(27, 58, 107);
+      --site-accent-fg: #ffffff;
+      --site-radius: 8px;
+      --site-card-radius: 16px;
+      --site-font-body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Fraunces, Georgia, "Times New Roman", serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #122 &bull; Source: drsaief.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#122 &bull; Original Design Preserved &amp; Upgraded from drsaief.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drsaief.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drsaief.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.U</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Mohammad Saief Uddin</div>
-          <div class="brand-spec">Hepatobiliary &amp; Pancreatic Surgery &bull; লিভার ও প্যানক্রিয়াস সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.U</div>
+        <div>
+          <div class="zv-brand-name">Dr. Mohammad Saief Uddin</div>
+          <div class="zv-brand-spec">Hepatobiliary &amp; Pancreatic Surgery &bull; লিভার ও প্যানক্রিয়াস সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        <a href="#faq">FAQ</a>
+      <nav class="zv-nav" data-nav-links>
+        <a href="#chambers">Liver Transplant</a><a href="#chambers">Publications</a><a href="#chambers">Contact</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801818311575">Call +8801818311575</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801818311575">+8801818311575</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">লিভার ও প্যানক্রিয়াস সার্জারি &bull; Hepatobiliary &amp; Pancreatic Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Mohammad Saief Uddin</p>
-          <h1 class="hero-title">Specialist surgeon of liver, Gallbladder, bile ducts &amp; pancreas</h1>
-          <p class="hero-designation">Dr. Mohammad Saief Uddin — HPB, Pancreatic &amp; Liver Transplant Surgeon in Dhaka</p>
-          <div class="degree-tags"><span class="degree-tag">FRCS, FCPS, MRCS, MRCPS, fellowship</span><span class="degree-tag">MBBS, FCPS (Surgery), FRCS (Glasgow), MRCS (Edin), MRCPS (Glasgow)</span><span class="degree-tag">Fellowship-trained at Medanta – The Medicity, with 10 liver transplants supervised in Bangladesh.</span><span class="degree-tag">FRCS</span></div>
-          <p class="hero-sub">Associate Professor of HBP &amp; Liver Transplant Surgery, Bangladesh Medical University. Gallbladder, bile duct, pancreas, liver and laparoscopic surgery. Chamber: Al-Manar Hospital, Mohammadpur. Hotline 01818-311575.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801818311575">&#128222; Call Serial: +8801818311575</a><a class="btn btn-whatsapp" href="https://wa.me/8801818311575?text=Assalamu%20alaikum%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Mohammad%20Saief%20Uddin." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Hepatobiliary &amp; Pancreatic Surgery (লিভার ও প্যানক্রিয়াস সার্জারি)</span><span><strong>Primary Chamber:</strong> Recovery &amp; follow-up</span><span><strong>Email:</strong> drsaifuddin@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/122-drsaief-com/portrait.webp" alt="Dr. Mohammad Saief Uddin" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.U</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Mohammad Saief Uddin</div>
-              <div class="portrait-caption-sub">Hepatobiliary &amp; Pancreatic Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">ASSOCIATE PROFESSOR · BANGLADESH MEDICAL UNIVERSITY</div><h1 class="zv-h1">Specialist surgeon of liver, Gallbladder, bile ducts &amp; pancreas</h1><div class="zv-degrees"><span class="zv-degree-pill">FRCS, FCPS, MRCS, MRCPS, fellowship</span><span class="zv-degree-pill">MBBS, FCPS (Surgery), FRCS (Glasgow), MRCS (Edin), MRCPS (Glasgow)</span><span class="zv-degree-pill">Fellowship-trained at Medanta – The Medicity, with 10 liver transplants supervised in Bangladesh.</span><span class="zv-degree-pill">FRCS</span></div><div class="zv-prose"><p>ASSOCIATE PROFESSOR · BANGLADESH MEDICAL UNIVERSITY</p><p>Surgery for diseases of the liver, gallbladder, bile ducts and pancreas in Dhaka — from keyhole gallbladder surgery to Whipple’s procedure and liver transplantation.</p><p>Dr. Mohammad Saief Uddin MBBS, FCPS (Surgery), FRCS (Glasgow), MRCS (Edin), MRCPS (Glasgow)</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801818311575">&#128222; +8801818311575</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801818311575?text=Assalamu%20alaikum%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Mohammad%20Saief%20Uddin." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/122-drsaief-com/m_acc3bc2ff9.webp" alt="Dr. Mohammad Saief Uddin — Associate Professor, HBP &amp; Liver Transplant Surgery" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Mohammad Saief Uddin</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Saturday – Wednesday · 7:00 pm – 9:00 pm</p><p>Associate Professor · Bangladesh Medical University</p><p>Surgery for diseases of the liver, gallbladder, bile ducts and pancreas in Dhaka — from keyhole gallbladder surgery to Whipple’s procedure and liver transplantation.</p><p>Dr. Mohammad Saief Uddin MBBS, FCPS (Surgery), FRCS (Glasgow), MRCS (Edin), MRCPS (Glasgow)</p><p>Dr. Mohammad Saief Uddin has spent more than two decades on some of the most demanding operations in abdominal surgery — Whipple’s procedure, liver resection, complex bile duct repair and liver transplantation.</p><p>He teaches at Bangladesh Medical University and sees patients every Saturday to Wednesday evening at Al-Manar Hospital, Mohammadpur.</p><p>At a press conference at the Super Specialised Hospital of Bangladesh Medical University, the university presented its liver transplant surgery programme to the media. Dr. Mohammad Saief Uddin spoke for the HPB and liver transplant surgical team.</p><p>From keyhole gallbladder surgery to Whipple’s procedure and liver transplantation — planned carefully, explained clearly and followed through after surgery.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/122-drsaief-com/gallery_1.webp" alt="Dr. Mohammad Saief Uddin clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/122-drsaief-com/gallery_2.webp" alt="Dr. Mohammad Saief Uddin clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/122-drsaief-com/gallery_3.webp" alt="Dr. Mohammad Saief Uddin clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Hotline 01818-311575</span></li><li><span class="edu-bullet"></span><span>Emergency 01300-665630</span></li><li><span class="edu-bullet"></span><span>He earned his FCPS in Surgery from the Bangladesh College of Physicians &amp; Surgeons, followed by FRCS (Glasgow), MRCS (Edinburgh) and MRCPS (Glasgow) from the Royal Colleges in the United Kingdom. He then completed a Fellowship in Liver Transplantation at Medanta – The Medicity, Delhi NCR, India, under Dr. Arvinder Singh Soin. Since returning, he has supervised 10 liver transplants in Bangladesh.</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Glasgow, UK</div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">MEET THE SURGEON</div><h2 class="zv-h2">A surgeon for the liver, gallbladder, bile ducts &amp; pancreas</h2><div class="zv-prose"><p>MEET THE SURGEON</p><p>Dr. Mohammad Saief Uddin has spent more than two decades on some of the most demanding operations in abdominal surgery — Whipple’s procedure, liver resection, complex bile duct repair and liver transplantation.</p><p>He teaches at Bangladesh Medical University and sees patients every Saturday to Wednesday evening at Al-Manar Hospital, Mohammadpur.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read biography</a><a class="zv-btn zv-btn-outline" href="#chambers">Qualifications</a></div><div class="zv-grid-2"><article class="zv-card"><p>IN HBP SURGERY SINCE</p></article><article class="zv-card"><h3>Associate Professor, HBP &amp; Liver Transplant Surgery</h3><p>Associate Professor, HBP &amp; Liver Transplant Surgery Bangladesh Medical University (BMU)</p></article><article class="zv-card"><h3>Fellowship in Liver Transplantation</h3><p>Fellowship in Liver Transplantation Medanta – The Medicity, India</p></article><article class="zv-card"><h3>Chief Consultant, Hepatobiliary-Pancreatic Division</h3><p>Chief Consultant, Hepatobiliary-Pancreatic Division Al-Manar Hospital Ltd.</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/122-drsaief-com/m_c054e2de88.webp" alt="Dr. Mohammad Saief Uddin" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">2001</div><div class="zv-prose"><p>Year he began HBP surgery</p><p>Liver transplants supervised</p><p>Laparoscopic operations a year</p><p>Peer-reviewed publications</p><p>Years in HBP surgery</p></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">IN THE NEWS</div><h2 class="zv-h2">Liver transplant surgery programme at Bangladesh Medical University</h2><div class="zv-prose"><p>Press conference · September 2026</p><p>At a press conference at the Super Specialised Hospital of Bangladesh Medical University, the university presented its liver transplant surgery programme to the media. Dr. Mohammad Saief Uddin spoke for the HPB and liver transplant surgical team.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">About the transplant programme</a></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(243, 237, 226);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">SURGICAL EXPERTISE</div><h2 class="zv-h2">Complex surgery of the liver, gallbladder, bile ducts &amp; pancreas</h2><div class="zv-prose"><p>SURGICAL EXPERTISE</p><p>From keyhole gallbladder surgery to Whipple’s procedure and liver transplantation — planned carefully, explained clearly and followed through after surgery.</p><p>Consultation, evaluation and surgical planning for patients whose liver is failing — by a surgeon trained in l…</p><p>Removal of the diseased part of the liver for tumours, cysts and some infections, while preserving enough heal…</p><p>Pancreaticoduodenectomy for cancer of the head of the pancreas, the lower bile duct, the ampulla and the duode…</p><p>Surgery for pancreatic stones and chronic calcific pancreatitis, pancreatic cancer, cysts and complications of…</p></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">FLAGSHIP PROGRAM</div><h2 class="zv-h2">Building liver transplantation in Bangladesh</h2><div class="zv-prose"><p>FLAGSHIP PROGRAM</p><p>Trained at Medanta – The Medicity under Dr. Arvinder Singh Soin, Dr. Mohammad Saief Uddin has supervised 10 liver transplants in Bangladesh and offers transplant consultation and evaluation in Dhaka.</p><p>No patient in Bangladesh should have to go abroad for a liver transplant.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Explore the program</a></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">INSIDE THE PROGRAMME</div><h2 class="zv-h2">One team, from theatre to recovery</h2><div class="zv-prose"><p>INSIDE THE PROGRAMME</p><p>Liver, pancreas and transplant operations are carried out at BMU’s Super Specialised Hospital by a full team — HPB surgeons, anaesthetists, theatre nurses and intensive-care staff — working together for every patient.</p></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CONDITION FINDER</div><h2 class="zv-h2">What would you like to understand?</h2><div class="zv-prose"><p>CONDITION FINDER</p><p>No match found. Ask on WhatsApp</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">All</a><a class="zv-btn zv-btn-outline" href="#chambers">Liver</a></div><div class="zv-grid-3"><article class="zv-card"><p>Choledochal Cyst</p></article><article class="zv-card"><p>Liver Cirrhosis</p></article><article class="zv-card"><p>Acute Liver Failure</p></article><article class="zv-card"><p>Viral Hepatitis</p></article><article class="zv-card"><p>Alcoholic Liver Disease</p></article><article class="zv-card"><p>Enlarged Liver (Hepatomegaly)</p></article><article class="zv-card"><p>Pancreatic Stones</p></article></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(243, 237, 226);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">YOUR SURGICAL JOURNEY</div><h2 class="zv-h2">Four clear steps, one surgeon throughout</h2><div class="zv-prose"><p>YOUR SURGICAL JOURNEY</p><p>Bring your reports. The surgeon listens, examines and explains what the findings mean.</p><p>Further tests if needed — ultrasound, CT, MRCP or blood work — then a clear plan and its options.</p><p>Keyhole or open surgery, planned with the anaesthesia and hospital team.</p><p>Ward visits, discharge advice and review at the chamber until you are back to normal.</p></div>
+            </div>
+            
+            </div></section><section id="sec-10" class="zv-sec  " style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PATIENT STORIES</div><h2 class="zv-h2">Back on their feet, back with their families</h2><div class="zv-prose"><p>Moments from the ward and follow-up visits after liver, pancreas and transplant surgery — shared with the permission of the patients and their families.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read Google reviews</a><a class="zv-btn zv-btn-outline" href="#chambers">More photos</a></div></div></section><section id="sec-11" class="zv-sec  " style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">RESEARCH &amp; ACADEMIA</div><h2 class="zv-h2">Evidence from our own operating theatres</h2><div class="zv-prose"><p>RESEARCH &amp; ACADEMIA</p><p>35 peer-reviewed papers on pancreatic, biliary and liver surgery from Bangladesh.</p><p>Mean Platelet Volume-to-Platelet Ratio as a Preoperative Marker for Distinguishing Pancreatic Cancer and Chronic Pancreatitis</p><p>Cureus Journal of Medical Science</p><p>Association Between Combined Preoperative Alkaline Phosphatase-Lactate Dehydrogenase Status and Postoperative Outcomes After Pancreaticoduodenectomy for Periampullary Carcinoma</p><p>Double loop reconstruction with isolated gastric limb after pancreaticoduodenectomy</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">All publications</a></div></div></section><section id="sec-12" class="zv-sec  " style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">WATCH &amp; LEARN</div><h2 class="zv-h2">Talks and interviews</h2><div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/122-drsaief-com/m_68abb5efaf.jpg" alt="" loading="lazy" onerror="this.remove()"><p>Health talk with Dr. Mohammad Saief Uddin</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/122-drsaief-com/m_fe3b4fb82f.jpg" alt="" loading="lazy" onerror="this.remove()"><p>Liver, pancreas and gallbladder — patient questions</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/122-drsaief-com/m_8cb8f57cd8.jpg" alt="" loading="lazy" onerror="this.remove()"><p>Talk on hepatobiliary surgery</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/122-drsaief-com/m_68abb5efaf.jpg" alt="Dr. Mohammad Saief Uddin" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/122-drsaief-com/m_fe3b4fb82f.jpg" alt="Dr. Mohammad Saief Uddin" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/122-drsaief-com/m_8cb8f57cd8.jpg" alt="Dr. Mohammad Saief Uddin" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-13" class="zv-sec  " style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PATIENT EDUCATION</div><h2 class="zv-h2">Latest articles</h2><div class="zv-prose"><p>PATIENT EDUCATION</p></div><div class="zv-faq-list"><div class="zv-faq-item"><button class="zv-faq-q" type="button"><span>8 symptoms of gallstones and their treatment</span><span class="zv-faq-icon">+</span></button><div class="zv-faq-a">Gallbladder &amp; bile ducts 23 May 2023 বাংলা</div></div><div class="zv-faq-item"><button class="zv-faq-q" type="button"><span>Gallstones: why do they form?</span><span class="zv-faq-icon">+</span></button><div class="zv-faq-a">Gallbladder &amp; bile ducts 29 March 2023 বাংলা</div></div><div class="zv-faq-item"><button class="zv-faq-q" type="button"><span>What is a choledochal cyst?</span><span class="zv-faq-icon">+</span></button><div class="zv-faq-a">Gallbladder &amp; bile ducts 28 February 2023 বাংলা</div></div></div><div class="zv-multi-imgs"><img src="../../assets/doctors/122-drsaief-com/m_ae7e90b896.webp" alt="8 symptoms of gallstones and their treatment" loading="lazy" onerror="this.remove()"></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Mohammad Saief Uddin.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Consultation</h3>
-              <p>Bring your reports. The surgeon listens, examines and explains what the findings mean.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Diagnosis &amp; planning</h3>
-              <p>Further tests if needed — ultrasound, CT, MRCP or blood work — then a clear plan and its options.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Surgery</h3>
-              <p>Keyhole or open surgery, planned with the anaesthesia and hospital team.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>8 symptoms of gallstones and their treatment</h3>
-              <p>Gallbladder &amp; bile ducts 23 May 2023 বাংলা Why gallstones form, the eight symptoms that should prompt a check-up, and why surgery is the main treatment.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Liver Transplantation</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Liver Resection</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Whipple’s Procedure</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Pancreatic Surgery</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Gallbladder &amp; Bile Duct Surgery</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Bile Duct Injury Repair</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Laparoscopic Surgery</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Upper GI Surgery</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Splenic Surgery</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>General Surgery</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(251, 248, 242);--sec-fg:rgb(26, 34, 51);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Recovery &amp; follow-up</h3><p>Ward visits, discharge advice and review at the chamber until you are back to normal.</p></div><div class="zv-chamber-box"><h3>Chamber &amp; appointment</h3><p>Al-Manar Hospital, Mohammadpur — Saturday to Wednesday, 7 to 9 pm. Book by phone, WhatsApp or the request form.</p></div><div class="zv-chamber-box"><h3>Chamber &amp; appointment</h3><p>Three ways to book</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801818311575">&#128222; +8801818311575</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801300665630">&#128222; +8801300665630</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Recovery &amp; follow-up</h3>
-              <p>Ward visits, discharge advice and review at the chamber until you are back to normal.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801818311575">&#128222; +8801818311575</a><a class="btn btn-outline btn-sm" href="tel:+8801300665630">&#128222; +8801300665630</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber &amp; appointment</h3>
-              <p>Al-Manar Hospital, Mohammadpur — Saturday to Wednesday, 7 to 9 pm. Book by phone, WhatsApp or the request form.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801818311575">&#128222; +8801818311575</a><a class="btn btn-outline btn-sm" href="tel:+8801300665630">&#128222; +8801300665630</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber &amp; appointment</h3>
-              <p>Three ways to book</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801818311575">&#128222; +8801818311575</a><a class="btn btn-outline btn-sm" href="tel:+8801300665630">&#128222; +8801300665630</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Mohammad Saief Uddin&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Mohammad Saief Uddin" data-wa="https://wa.me/8801818311575?text=Assalamu%20alaikum%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Mohammad%20Saief%20Uddin." data-phone="+8801818311575">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Recovery &amp; follow-up">Recovery &amp; follow-up</option><option value="Chamber &amp; appointment">Chamber &amp; appointment</option><option value="Chamber &amp; appointment">Chamber &amp; appointment</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Recovery &amp; follow-up">Recovery &amp; follow-up</option><option value="Chamber &amp; appointment">Chamber &amp; appointment</option><option value="Chamber &amp; appointment">Chamber &amp; appointment</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801818311575">&#128222; +8801818311575</a><a class="phone-chip" href="tel:+8801300665630">&#128222; +8801300665630</a><a class="phone-chip" href="mailto:drsaifuddin@gmail.com">&#9993; drsaifuddin@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-        <section class="section section-white" id="faq">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Common Questions</span>
-              <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>Gallstones: why do they form?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Gallbladder &amp; bile ducts 29 March 2023 বাংলা What gallstones and gallbladder sludge are, and the main reasons bile thickens into stones.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button"><span>What is a choledochal cyst?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a">Gallbladder &amp; bile ducts 28 February 2023 বাংলা A congenital bile duct defect: symptoms, tests and treatment.</div>
-        </div></div>
-          </div>
-        </section>
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Specialist surgeon of liver, Gallbladder, bile ducts &amp; pancreas</h3><p>Surgery for diseases of the liver, gallbladder, bile ducts and pancreas in Dhaka — from keyhole gallbladder surgery to Whipple’s procedure and liver transplantation.</p><p>Dr. Mohammad Saief Uddin MBBS, FCPS (Surgery), FRCS (Glasgow), MRCS (Edin), MRCPS (Glasgow)</p><p>Liver Transplant Program</p><p>Liver transplant care, close to home</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">A surgeon for the liver, gallbladder, bile ducts &amp; pancreas</h3><p>Dr. Mohammad Saief Uddin has spent more than two decades on some of the most demanding operations in abdominal surgery — Whipple’s procedure, liver resection, complex bile duct repair and liver transplantation.</p><p>He teaches at Bangladesh Medical University and sees patients every Saturday to Wednesday evening at Al-Manar Hospital, Mohammadpur.</p><p>Associate Professor, HBP &amp; Liver Transplant Surgery Bangladesh Medical University (BMU)</p><p>Fellowship in Liver Transplantation Medanta – The Medicity, India</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Building liver transplantation in Bangladesh</h3><p>Trained at Medanta – The Medicity under Dr. Arvinder Singh Soin, Dr. Mohammad Saief Uddin has supervised 10 liver transplants in Bangladesh and offers transplant consultation and evaluation in Dhaka.</p><p>No patient in Bangladesh should have to go abroad for a liver transplant.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">One team, from theatre to recovery</h3><p>Liver, pancreas and transplant operations are carried out at BMU’s Super Specialised Hospital by a full team — HPB surgeons, anaesthetists, theatre nurses and intensive-care staff — working together for every patient.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Mohammad Saief Uddin</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Hepatobiliary &amp; Pancreatic Surgery (লিভার ও প্যানক্রিয়াস সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801818311575 / +8801300665630</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Mohammad Saief Uddin</h3>
+          <div style="font-size:14px;color:#94a3b8;">Hepatobiliary &amp; Pancreatic Surgery (লিভার ও প্যানক্রিয়াস সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801818311575 / +8801300665630</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/drsaifbd/" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://bd.linkedin.com/in/saif-uddin-71b3a532" target="_blank" rel="noopener">Linkedin Profile &#8599;</a></li><li><a href="https://drsaief.com" target="_blank" rel="noopener">Original Site (drsaief.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drsaief.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drsaief.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Mohammad Saief Uddin. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801818311575">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801818311575?text=Assalamu%20alaikum%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Mohammad%20Saief%20Uddin." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

@@ -7,355 +7,164 @@
   <meta name="description" content="Dr. Muhammad Nazrul Islam, FACS (USA), is a colorectal surgeon in Dhaka with 20+ years of experience treating piles, fissure, fistula, hernia and gallstones.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&amp;family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700&amp;family=Outfit:wght@500;700&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0f766e;
-      --accent-dark: #115e59;
-      --accent-soft: #f0fdfa;
-      --accent-rgb: 15, 118, 110;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(0, 0, 0);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(3, 105, 161);
+      --site-accent-fg: #ffffff;
+      --site-radius: 5px;
+      --site-card-radius: 16px;
+      --site-font-body: Lato, 'Hind Siliguri', sans-serif;
+      --site-font-head: Fraunces, Georgia, serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #066 &bull; Source: nazrulislamcolorectal.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#066 &bull; Original Design Preserved &amp; Upgraded from nazrulislamcolorectal.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://nazrulislamcolorectal.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://nazrulislamcolorectal.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.I</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Muhammad Nazrul Islam</div>
-          <div class="brand-spec">Colorectal Surgery &bull; কোলোরেক্টাল সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/066-nazrulislamcolorectal-com/m_a91d1e5344.webp" alt="Dr. Muhammad Nazrul Islam" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.I</div>
+        <div>
+          <div class="zv-brand-name">Dr. Muhammad Nazrul Islam</div>
+          <div class="zv-brand-spec">Colorectal Surgery &bull; কোলোরেক্টাল সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        <a href="#reviews">Reviews</a>
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-3">About</a><a href="#sec-6">Patient Stories</a><a href="#sec-2">Conditions &amp; Treatments</a><a href="#chambers">Blog</a><a href="#chambers">Contact</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801976842234">Call +8801976842234</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801976842234">+8801976842234</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">কোলোরেক্টাল সার্জারি &bull; Colorectal Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Muhammad Nazrul Islam</p>
-          <h1 class="hero-title">Colorectal Surgeon in Dhaka Dr. Muhammad Nazrul Islam</h1>
-          <p class="hero-designation">Colorectal Surgeon in Dhaka | Dr. Muhammad Nazrul Islam</p>
-          <div class="degree-tags"><span class="degree-tag">MBBS, BCS (Health), FCPS (Surgery), MS (Colorectal Surgery), FACS (USA)</span><span class="degree-tag">FACS</span><span class="degree-tag">FACS (USA) · MS Colorectal Surgery</span><span class="degree-tag">MS in Colorectal Surgery; FCPS (Surgery)</span></div>
-          <p class="hero-sub">Dr. Muhammad Nazrul Islam, FACS (USA), is a colorectal surgeon in Dhaka with 20+ years of experience treating piles, fissure, fistula, hernia and gallstones.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801976842234">&#128222; Call Serial: +8801976842234</a><a class="btn btn-whatsapp" href="https://wa.me/8801976842234" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Colorectal Surgery (কোলোরেক্টাল সার্জারি)</span><span><strong>Primary Chamber:</strong> Module General Hospital</span><span><strong>Email:</strong> nazrul.cmc@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/066-nazrulislamcolorectal-com/portrait.webp" alt="Dr. Muhammad Nazrul Islam" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.I</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Muhammad Nazrul Islam</div>
-              <div class="portrait-caption-sub">Colorectal Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero is-dark" style="--sec-bg:rgb(11, 37, 69);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">COLORECTAL · GENERAL · LAPAROSCOPIC SURGERY</div><h1 class="zv-h1">Colorectal Surgeon in Dhaka Dr. Muhammad Nazrul Islam</h1><div class="zv-degrees"><span class="zv-degree-pill">MBBS, BCS (Health), FCPS (Surgery), MS (Colorectal Surgery), FACS (USA)</span><span class="zv-degree-pill">FACS</span><span class="zv-degree-pill">FACS (USA) · MS Colorectal Surgery</span><span class="zv-degree-pill">MS in Colorectal Surgery; FCPS (Surgery)</span></div><div class="zv-prose"><p>COLORECTAL · GENERAL · LAPAROSCOPIC SURGERY</p><p>MBBS, BCS (Health), FCPS (Surgery), MS (Colorectal Surgery), FACS (USA)</p><p>Assistant Professor, Colorectal Surgery, Shaheed Suhrawardy Medical College &amp; Hospital</p><p>Dr. Muhammad Nazrul Islam is a colorectal surgeon in Dhaka with more than 20 years of surgical experience. He treats problems of the anus, rectum and colon, such as piles, fissure and fistula, along with common general surgery conditions.</p><p>Treats piles, fissure, fistula, other anal and bowel problems, hernia and gallstones.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801976842234">&#128222; +8801976842234</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801976842234" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/066-nazrulislamcolorectal-com/m_b89b4ead68.webp" alt="Dr. Muhammad Nazrul Islam, colorectal surgeon in Dhaka" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Muhammad Nazrul Islam</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Colorectal · General · Laparoscopic surgery</p><p>MBBS, BCS (Health), FCPS (Surgery), MS (Colorectal Surgery), FACS (USA)</p><p>Assistant Professor, Colorectal Surgery, Shaheed Suhrawardy Medical College &amp; Hospital</p><p>Dr. Muhammad Nazrul Islam is a colorectal surgeon in Dhaka with more than 20 years of surgical experience. He treats problems of the anus, rectum and colon, such as piles, fissure and fistula, along with common general surgery conditions.</p><p>“Most people feel too embarrassed to talk about it. You don&#x27;t need to know the name of your problem. Just tell me what you feel.”</p><p>Already know your diagnosis? Find it here. Open and laparoscopic (keyhole) surgery, whichever is safer for you.</p><p>A colorectal, general and laparoscopic surgeon in Dhaka, trained in Bangladesh and the USA. Every patient gets a clear explanation, and every treatment decision is based on evidence and on what is best for that person.</p><p>A colorectal surgeon is a surgeon who specialises in the lower part of the digestive system: the colon, rectum and anus . Common problems include piles , anal fissure , fistula, abscess, rectal prolapse, polyps and bowel cancer .</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/066-nazrulislamcolorectal-com/gallery_1.webp" alt="Dr. Muhammad Nazrul Islam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/066-nazrulislamcolorectal-com/gallery_2.webp" alt="Dr. Muhammad Nazrul Islam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/066-nazrulislamcolorectal-com/gallery_3.webp" alt="Dr. Muhammad Nazrul Islam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>20+ years of surgical experience</span></li><li><span class="edu-bullet"></span><span>MS in Colorectal Surgery; FCPS (Surgery)</span></li><li><span class="edu-bullet"></span><span>Fellow, American College of Surgeons (FACS)</span></li><li><span class="edu-bullet"></span><span>Assistant Professor, Colorectal Surgery, Shaheed Suhrawardy Medical College &amp; Hospital</span></li><li><span class="edu-bullet"></span><span>Registered with BMDC (No. A-42965)</span></li><li><span class="edu-bullet"></span><span>Open and laparoscopic (keyhole) surgery</span></li><li><span class="edu-bullet"></span><span>MBBS Bachelor of Medicine and Bachelor of Surgery (medical degree)</span></li><li><span class="edu-bullet"></span><span>BCS (Health) Bangladesh Civil Service, health cadre (government doctor)</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>years in surgery</p></article><article class="zv-card"><p>61 Google reviews</p></article><article class="zv-card"><p>American College of Surgeons</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(240, 253, 250);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-eyebrow">START HERE</div><h2 class="zv-h2">Just tell me what you feel</h2><div class="zv-prose"><p>“Most people feel too embarrassed to talk about it. You don&#x27;t need to know the name of your problem. Just tell me what you feel.”</p><p>— Dr. Muhammad Nazrul Islam</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801976842234">Not sure? Call and describe it</a></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(240, 247, 251);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-eyebrow">WHAT I TREAT</div><h2 class="zv-h2">Conditions &amp; treatments</h2><div class="zv-prose"><p>Already know your diagnosis? Find it here. Open and laparoscopic (keyhole) surgery, whichever is safer for you.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Colorectal conditions All 12 conditions →</a><a class="zv-btn zv-btn-outline" href="#chambers">General surgery All 9 conditions →</a></div><div class="zv-grid-3"><article class="zv-card"><p>Piles পাইলস / গেজ রোগ</p></article><article class="zv-card"><p>Anal fissure পায়ুপথে ঘা</p></article><article class="zv-card"><p>Fistula &amp; abscess ভগন্দর</p></article><article class="zv-card"><p>Rectal bleeding পায়খানায় রক্ত</p></article><article class="zv-card"><p>Colorectal cancer surgery কোলন ক্যান্সার</p></article><article class="zv-card"><p>Constipation কোষ্ঠকাঠিন্য</p></article><article class="zv-card"><p>Anal itching মলদ্বারে চুলকানি</p></article><article class="zv-card"><p>Rectal prolapse মলদ্বার বের হয়ে আসা</p></article><article class="zv-card"><p>Proctitis &amp; rectal pain মলদ্বারে ব্যথা</p></article><article class="zv-card"><p>Ulcerative colitis আলসারেটিভ কোলাইটিস</p></article><article class="zv-card"><p>Crohn&#x27;s disease ক্রোনস ডিজিজ</p></article><article class="zv-card"><p>Pilonidal sinus নিতম্বের ঘা</p></article></div></div></section><section id="sec-3" class="zv-sec  is-dark" style="--sec-bg:rgb(11, 37, 69);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            <div class="zv-eyebrow">ABOUT THE SURGEON</div><h2 class="zv-h2">About Dr. Muhammad Nazrul Islam</h2><div class="zv-prose"><p>ABOUT THE SURGEON</p><p>A colorectal, general and laparoscopic surgeon in Dhaka, trained in Bangladesh and the USA. Every patient gets a clear explanation, and every treatment decision is based on evidence and on what is best for that person.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read the full profile</a></div><div class="zv-grid-3"><article class="zv-card"><p>20+ years of surgical experience</p></article><article class="zv-card"><p>MS in Colorectal Surgery; FCPS (Surgery)</p></article><article class="zv-card"><p>Fellow, American College of Surgeons (FACS)</p></article><article class="zv-card"><p>Assistant Professor, Colorectal Surgery, Shaheed Suhrawardy Medical College &amp; Hospital</p></article><article class="zv-card"><p>Registered with BMDC (No. A-42965)</p></article><article class="zv-card"><p>Open and laparoscopic (keyhole) surgery</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/066-nazrulislamcolorectal-com/m_2eed43362e.webp" alt="Dr. Muhammad Nazrul Islam (left) operating with his team" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/066-nazrulislamcolorectal-com/m_a624659daa.webp" alt="Portrait of Dr. Muhammad Nazrul Islam in surgical scrubs" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-eyebrow">THE SPECIALTY</div><h2 class="zv-h2">What does a colorectal surgeon do?</h2><div class="zv-prose"><p>Sources: Cleveland Clinic, NHS – bowel cancer symptoms.</p></div><div class="zv-grid-2"><article class="zv-card"><h3>colon, rectum and anus</h3><p>A colorectal surgeon is a surgeon who specialises in the lower part of the digestive system: the colon, rectum and anus. Common problems include piles, anal fissure, fistula, abscess, rectal prolapse, polyps and bowel cancer.</p></article><article class="zv-card"><h3>When to see a colorectal surgeon</h3><p>Bleeding is often from piles or a fissure, but it should always be checked.</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-eyebrow">APPOINTMENTS</div><h2 class="zv-h2">How to consult</h2><div class="zv-prose"><p>Appointment calls: every day, 10 AM–10 PM</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801976842234">01976-842234</a></div><div class="zv-grid-2"><article class="zv-card"><h3>Contact me or my assistant.</h3><p>Call or send a WhatsApp message to 01976-842234.</p></article><article class="zv-card"><h3>Schedule your appointment.</h3><p>My assistant will help you choose a suitable day, time and chamber.</p></article><article class="zv-card"><h3>Visit Dr. Muhammad Nazrul Islam.</h3><p>We will talk openly about your symptoms, and I will examine you with care and privacy.</p></article><article class="zv-card"><h3>Get your treatment plan and follow-up.</h3><p>You will get a clear explanation of your options and support during recovery.</p></article></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 251, 235);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PATIENT REVIEWS</div><h2 class="zv-h2">What patients say</h2><div class="zv-prose"><p>“Nice doctor. He treated my anal fissure conservatively. I am fine now.”</p><p>“Very good doctor and surgeon. Very patient friendly and cooperative.”</p></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-eyebrow">PATIENT GUIDES</div><h2 class="zv-h2">Learn about your condition</h2><div class="zv-prose"><p>Plain-language articles for patients and families.</p></div><div class="zv-grid-3"><article class="zv-card"><h3>মলদ্বারে ব্যথা: কারণ, ঘরোয়া উপশম ও কখন ডাক্তার দেখাবেন</h3><p>November 25, 2026</p></article></div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(248, 250, 252);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <h2 class="zv-h2">Common questions</h2><div class="zv-prose"><p>Answers from Dr. Muhammad Nazrul Islam to what patients ask most.</p><p>Still have a question?</p><p>Call or WhatsApp. You can describe it in Bangla or English.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801976842234">Call</a><a class="zv-btn zv-btn-primary" href="https://wa.me/8801976842234">WhatsApp</a></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(15, 23, 42);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <h2 class="zv-h2">Don&#x27;t wait with pain or bleeding</h2><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801976842234">Call 01976-842234</a><a class="zv-btn zv-btn-primary" href="https://wa.me/8801976842234">WhatsApp</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/066-nazrulislamcolorectal-com/m_4fea97ae0a.webp" alt="Dr. Muhammad Nazrul Islam" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/066-nazrulislamcolorectal-com/m_4fea97ae0a.webp" alt="" loading="lazy" onerror="this.remove()"><p>Call or WhatsApp and describe your problem. The assistant will help you book a time.</p></article></div>
+            </div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Muhammad Nazrul Islam.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>When to see a colorectal surgeon</h3>
-              <p>Blood from the back passage or in your stool Pain, a lump or swelling around the anus A change in bowel habit that lasts more than 3 weeks Constipation that keeps coming back Pus or discharge near the anus Bleeding is often from piles or a fissure, but it should always be checked.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Anus, rectum and colon</h3>
-              <p>Piles পাইলস Anal fissure এনাল ফিশার Fistula ভগন্দর Pilonidal sinus Rectal prolapse Rectal bleeding পায়খানায় রক্ত Constipation কোষ্ঠকাঠিন্য Anal itching Proctitis Ulcerative colitis Crohn’s disease Colon and rectal cancer কোলন ক্যান্সার</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>General surgery</h3>
-              <p>Gallbladder stones পিত্তথলির পাথর Bile duct (CBD) stones Hernia হার্নিয়া Incisional hernia Hydrocele হাইড্রোসিল Appendix pain Stomach cancer পাকস্থলীর ক্যান্সার Lumps and tumours</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Published research</h3>
-              <p>Evaluation of Anastomotic Leakage Using Hematological Inflammatory Markers and Contrast CT Scan: A Prospective Analytical Study Neutrophil-to-Lymphocyte Ratio Versus C-Reactive Protein as Early Predictors of Anastomotic Leakage After Colorectal Surgery Prevalence and Predictors of Surgical Site Infections in a Tertiary Care Setting: Analysis of 120 Cases Outcomes of Laparoscopic vs Open Liver Resection for Hepatocellular Carcinoma: 60 Cases Links open the journal pages in a new tab.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Do not wait for an appointment</h3>
-              <p>Go to the nearest hospital emergency department now if: you are bleeding non-stop from your bottom there is a lot of blood, for example the toilet water turns red or you see large blood clots you are in severe pain Do not drive yourself. Ask someone to take you. Medically reviewed by Dr. Muhammad Nazrul Islam , FCPS (Surgery), MS (Colorectal Surgery), FACS · 24 November 2026 Source: NHS (UK), Bleeding from the bottom and Piles .</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Rectal prolapse মলদ্বার বের হয়ে আসা The rectum slides down and may come out through the anus.</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Hernia হার্নিয়া A bulge through a weak spot in the belly wall, often in the groin or navel.</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>CBD stone পিত্তনালীতে পাথর A stone in the main bile duct, which can cause pain and jaundice.</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Incisional hernia অপারেশনের জায়গায় হার্নিয়া A hernia at the site of an old operation scar.</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Hydrocele অণ্ডকোষে পানি A fluid-filled swelling around a testicle.</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Varicocele ভেরিকোসিল Enlarged veins in the scrotum.</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>মলদ্বারে ব্যথা: কারণ, ঘরোয়া উপশম ও কখন ডাক্তার দেখাবেন</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Varicocele and Male Fertility: What the Relationship Means</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Burning After Passing Stool: Could It Be Piles?</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Outpatient, emergency and ward care at Shaheed Suhrawardy Medical College &amp; Hospital</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Teaches and supervises junior surgeons and medical students</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(0, 0, 0);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Module General Hospital</h3><p>Address: 1/G/3, Paribag, Hatirpool, Shahabagh, Dhaka, Bangladesh, 1000 Visiting Days: Saturday, Sunday, Monday, Tuesday and Wednesday Visiting Hours: 3:00pm – 4:00 pm</p></div><div class="zv-chamber-box"><h3>Farazy Hospital Limited</h3><p>Address: Plot # 15-19, Block-E, Main Road, Banasree, Rampura, Dhaka-1219 Visiting Days: Saturday, Sunday, Monday and Wednesday Visiting Hours: 5:30pm – 8:00 pm</p></div><div class="zv-chamber-box"><h3>Farazy Hospital Ltd</h3><p>Plot 15-19, Block E, Main Road, Banasree, Rampura, Dhaka 1219 5:30 PM – 8:00 PM Closed Tuesday, Thursday and Friday.</p></div><div class="zv-chamber-box"><h3>Call or WhatsApp</h3><p>01976-842234, any day from 10 AM to 10 PM. Say which chamber and day suit you.</p></div><div class="zv-chamber-box"><h3>Get your serial</h3><p>You get a serial for that chamber day.</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801976842234">&#128222; +8801976842234</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Module General Hospital</h3>
-              <p>Address: 1/G/3, Paribag, Hatirpool, Shahabagh, Dhaka, Bangladesh, 1000 Visiting Days: Saturday, Sunday, Monday, Tuesday and Wednesday Visiting Hours: 3:00pm – 4:00 pm</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801976842234">&#128222; +8801976842234</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Farazy Hospital Limited</h3>
-              <p>Address: Plot # 15-19, Block-E, Main Road, Banasree, Rampura, Dhaka-1219 Visiting Days: Saturday, Sunday, Monday and Wednesday Visiting Hours: 5:30pm – 8:00 pm</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801976842234">&#128222; +8801976842234</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Farazy Hospital Ltd</h3>
-              <p>Plot 15-19, Block E, Main Road, Banasree, Rampura, Dhaka 1219 5:30 PM – 8:00 PM Closed Tuesday, Thursday and Friday.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801976842234">&#128222; +8801976842234</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Call or WhatsApp</h3>
-              <p>01976-842234, any day from 10 AM to 10 PM. Say which chamber and day suit you.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801976842234">&#128222; +8801976842234</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Get your serial</h3>
-              <p>You get a serial for that chamber day.</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801976842234">&#128222; +8801976842234</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Come to the chamber</h3>
-              <p>Arrive on the day with your reports and medicines (see the list below).</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801976842234">&#128222; +8801976842234</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Muhammad Nazrul Islam&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Muhammad Nazrul Islam" data-wa="https://wa.me/8801976842234" data-phone="+8801976842234">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Module General Hospital">Module General Hospital</option><option value="Farazy Hospital Limited">Farazy Hospital Limited</option><option value="Farazy Hospital Ltd">Farazy Hospital Ltd</option><option value="Call or WhatsApp">Call or WhatsApp</option><option value="Get your serial">Get your serial</option><option value="Come to the chamber">Come to the chamber</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Module General Hospital">Module General Hospital</option><option value="Farazy Hospital Limited">Farazy Hospital Limited</option><option value="Farazy Hospital Ltd">Farazy Hospital Ltd</option><option value="Call or WhatsApp">Call or WhatsApp</option><option value="Get your serial">Get your serial</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801976842234">&#128222; +8801976842234</a><a class="phone-chip" href="mailto:nazrul.cmc@gmail.com">&#9993; nazrul.cmc@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-        <section class="section" id="reviews">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Patient Feedback</span>
-              <h2 class="section-title">What Patients Say</h2>
-            </div>
-            <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Health articles on this website are discussed with and approved by Dr. Muhammad Nazrul Islam before they are published. The articles are written by Md. Salauddin Biswas , a healthcare website and SEO consultant. Each article shows his name and the date. Read the articles ›&rdquo;</p>
-          <div class="testimonial-author">&mdash; Verified Patient</div>
-        </article></div>
-          </div>
-        </section>
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Colorectal Surgeon in Dhaka Dr. Muhammad Nazrul Islam</h3><p>MBBS, BCS (Health), FCPS (Surgery), MS (Colorectal Surgery), FACS (USA)</p><p>Assistant Professor, Colorectal Surgery, Shaheed Suhrawardy Medical College &amp; Hospital</p><p>Dr. Muhammad Nazrul Islam is a colorectal surgeon in Dhaka with more than 20 years of surgical experience. He treats problems of the anus, rectum and colon, such as piles, fissure and fistula, along with common general surgery conditions.</p><p>Treats piles , fissure , fistula , other anal and bowel problems, hernia and gallstones .</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Just tell me what you feel</h3><p>“Most people feel too embarrassed to talk about it. You don&#x27;t need to know the name of your problem. Just tell me what you feel.”</p><p>— Dr. Muhammad Nazrul Islam</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">What does a colorectal surgeon do?</h3><p>A colorectal surgeon is a surgeon who specialises in the lower part of the digestive system: the colon, rectum and anus . Common problems include piles , anal fissure , fistula, abscess, rectal prolapse, polyps and bowel cancer .</p><p>Not every problem needs an operation. Many are treated with medicine, diet and simple procedures; surgery is advised only when it is needed. In Dhaka, Dr. Muhammad Nazrul Islam also treats general surgery problems such as hernia and gallstones.</p><p>When to see a colorectal surgeon</p><p>Blood from the back passage or in your stool</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">How to consult</h3><p>Appointment calls: every day, 10 AM–10 PM</p><p>01 Contact me or my assistant. Call or send a WhatsApp message to 01976-842234 .</p><p>02 Schedule your appointment. My assistant will help you choose a suitable day, time and chamber.</p><p>03 Visit Dr. Muhammad Nazrul Islam. We will talk openly about your symptoms, and I will examine you with care and privacy.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Muhammad Nazrul Islam</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Colorectal Surgery (কোলোরেক্টাল সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801976842234</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Muhammad Nazrul Islam</h3>
+          <div style="font-size:14px;color:#94a3b8;">Colorectal Surgery (কোলোরেক্টাল সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801976842234</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/drmuhammadnazrulislam.colorectal" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.linkedin.com/in/dr-muhammad-nazrul-islam-b9b08934b?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=ios_app" target="_blank" rel="noopener">Linkedin Profile &#8599;</a></li><li><a href="https://www.youtube.com/@drmuhammadnazrulislam" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://nazrulislamcolorectal.com" target="_blank" rel="noopener">Original Site (nazrulislamcolorectal.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://nazrulislamcolorectal.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (nazrulislamcolorectal.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Muhammad Nazrul Islam. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801976842234">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801976842234" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

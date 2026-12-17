@@ -7,335 +7,131 @@
   <meta name="description" content="MBBS, MCPS (Medicine), MD (Cardiology), FACC (USA), FIC (India), FSCAI (USA), FESC (Europe), FAPSIC (Asian Pacific) Professor &amp; Head of Department of Cardi">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #b91c1c;
-      --accent-dark: #991b1b;
-      --accent-soft: #fef2f2;
-      --accent-rgb: 185, 28, 28;
+      --site-bg: #ffffff;
+      --site-fg: #0f172a;
+      --site-hdr-bg: #ffffff;
+      --site-hdr-fg: #0f172a;
+      --site-accent: #b91c1c;
+      --site-accent-fg: #ffffff;
+      --site-radius: 12px;
+      --site-card-radius: 16px;
+      --site-font-body: Inter, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Inter, sans-serif, 'Hind Siliguri', sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #024 &bull; Source: drmohsinahmed.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#024 &bull; Original Design Preserved &amp; Upgraded from drmohsinahmed.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drmohsinahmed.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drmohsinahmed.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.A</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. Mohsin Ahmed</div>
-          <div class="brand-spec">Cardiology &bull; কার্ডিওলজি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.A</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. Mohsin Ahmed</div>
+          <div class="zv-brand-spec">Cardiology &bull; কার্ডিওলজি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        <a href="#reviews">Reviews</a>
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#sec-0">Home</a><a href="#sec-1">About</a><a href="#chambers">Chambers</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:10688">Call 10688</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:10688">10688</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">কার্ডিওলজি &bull; Cardiology</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. Mohsin Ahmed</p>
-          <h1 class="hero-title">Prof. Dr. Mohsin Ahmed</h1>
-          <p class="hero-designation">Professor &amp; Head of Department of Cardiology,</p>
-          <div class="degree-tags"><span class="degree-tag">Prof. Dr. Mohsin Ahmed – MD, MCPS, FIC, FACC, FESC, FSCAI, FAPSIC</span><span class="degree-tag">MBBS, MCPS (Medicine), MD (Cardiology), FACC (USA), FIC (India), FSCAI (USA), FESC (Europe), FAPSIC (Asian Pacific)</span><span class="degree-tag">Fellowship</span><span class="degree-tag">Fellowship in Escorts Heart Institute and Research Center</span></div>
-          <p class="hero-sub">MBBS, MCPS (Medicine), MD (Cardiology), FACC (USA), FIC (India), FSCAI (USA), FESC (Europe), FAPSIC (Asian Pacific) Professor &amp; Head of Department of Cardiology, Kurmitola General Hospital, Dhaka, BangladeshChief Patron </p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:10688">&#128222; Call Serial: 10688</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Cardiology (কার্ডিওলজি)</span><span><strong>Primary Chamber:</strong> Chamber-01: United Medical College Hospital</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="https://drmohsinahmed.com/wp-content/uploads/2025/04/Dr.png" alt="Prof. Dr. Mohsin Ahmed" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.A</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. Mohsin Ahmed</div>
-              <div class="portrait-caption-sub">Cardiology</div>
-            </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. Mohsin Ahmed</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>MBBS, MCPS (Medicine), MD (Cardiology), FACC (USA), FIC (India), FSCAI (USA), FESC (Europe), FAPSIC (Asian Pacific) Professor &amp; Head of Department of Cardiology, Kurmitola General Hospital, Dhaka, BangladeshChief Patron &amp; Founder, Healthy Heart Happy Life Organization (HeLO), BangladeshSecretary General &amp; CEO, Interactive Profession Development Initiatives (IPDI) Foundation, BangladeshBoard Member, Asia Pacific Society of Intervention Cardiology (APSIC)</p><p>Prof. Dr. Mohsin Ahmed - Distinguished Clinical &amp; Interventional Cardiologist | Professor &amp; Head of Department of Cardiology - United Medical College Hospital, Dhaka, Bangladesh</p><p>Prof. Dr. Mohsin Ahmad is a renowned Bangladeshi interventional cardiologist, academic leader, and researcher with over 30 years of experience in cardiovascular medicine. He currently serves as Professor and Head of Cardiology at United Medical College Hospital and Chief Consultant &amp; Director of the Cath Lab at United Healthcare Services. An expert in complex coronary and peripheral interventions, he has performed more than 20,000 invasive cardiovascular procedures. He received advanced training from leading international cardiac centers and holds prestigious fellowships from major global cardiology organizations. Prof. Ahmad is actively involved in research, medical education, international clinical trials, and healthcare-focused humanitarian initiatives through organizations he founded.</p><p>Room No: 209, Madani Avenue, United City, Satarkul, Dhaka. Visiting Hour: 9am to 3pm(Except Friday) Hotline: 10688</p><p>Room No: 601, Road No: 9/A, Dhanmondi, Dhaka-1209 Visiting Hour: 7pm to 11pm(Thrusday &amp; Friday closed ) Hotline: 09610-010615</p><p>Specialized in Left Main, Bifurcation, and Calcified lesion angioplasty.</p><p>Expert in high-risk and complex CTO angioplasty techniques.</p><p>Pioneering safe interventions for patients with renal risk.</p></div>
-            
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Research &amp; Publications</span></li><li><span class="edu-bullet"></span><span>Courses &amp; Trainer</span></li><li><span class="edu-bullet"></span><span>Honor &amp; Awards</span></li><li><span class="edu-bullet"></span><span>News &amp; Media Clippings Gallery</span></li><li><span class="edu-bullet"></span><span>Consulting Chambers</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:#ffffff;--sec-fg:#0f172a;"><div class="zv-wrap">
+            <div class="zv-eyebrow">কার্ডিওলজি • Cardiology</div><h1 class="zv-h1">Prof. Dr. Mohsin Ahmed</h1><div class="zv-degrees"><span class="zv-degree-pill">Prof. Dr. Mohsin Ahmed – MD, MCPS, FIC, FACC, FESC, FSCAI, FAPSIC</span><span class="zv-degree-pill">MBBS, MCPS (Medicine), MD (Cardiology), FACC (USA), FIC (India), FSCAI (USA), FESC (Europe), FAPSIC (Asian Pacific)</span><span class="zv-degree-pill">Fellowship</span><span class="zv-degree-pill">Fellowship in Escorts Heart Institute and Research Center</span></div><div class="zv-prose"><p>MBBS, MCPS (Medicine), MD (Cardiology), FACC (USA), FIC (India), FSCAI (USA), FESC (Europe), FAPSIC (Asian Pacific) Professor &amp; Head of Department of Cardiology, Kurmitola General Hospital, Dhaka, BangladeshChief Patron </p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:10688">&#128222; 10688</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:#ffffff;--sec-fg:#0f172a;"><div class="zv-wrap">
+            <div class="zv-eyebrow">Biography</div><h2 class="zv-h2">About Prof. Dr. Mohsin Ahmed</h2><div class="zv-prose"><p>MBBS, MCPS (Medicine), MD (Cardiology), FACC (USA), FIC (India), FSCAI (USA), FESC (Europe), FAPSIC (Asian Pacific) Professor &amp; Head of Department of Cardiology, Kurmitola General Hospital, Dhaka, BangladeshChief Patron &amp; Founder, Healthy Heart Happy Life Organization (HeLO), BangladeshSecretary General &amp; CEO, Interactive Profession Development Initiatives (IPDI) Foundation, BangladeshBoard Member, Asia Pacific Society of Intervention Cardiology (APSIC)</p><p>Prof. Dr. Mohsin Ahmed - Distinguished Clinical &amp; Interventional Cardiologist | Professor &amp; Head of Department of Cardiology - United Medical College Hospital, Dhaka, Bangladesh</p><p>Prof. Dr. Mohsin Ahmad is a renowned Bangladeshi interventional cardiologist, academic leader, and researcher with over 30 years of experience in cardiovascular medicine. He currently serves as Professor and Head of Cardiology at United Medical College Hospital and Chief Consultant &amp; Director of the Cath Lab at United Healthcare Services. An expert in complex coronary and peripheral interventions, he has performed more than 20,000 invasive cardiovascular procedures. He received advanced training from leading international cardiac centers and holds prestigious fellowships from major global cardiology organizations. Prof. Ahmad is actively involved in research, medical education, international clinical trials, and healthcare-focused humanitarian initiatives through organizations he founded.</p><p>Room No: 209, Madani Avenue, United City, Satarkul, Dhaka. Visiting Hour: 9am to 3pm(Except Friday) Hotline: 10688</p><p>Room No: 601, Road No: 9/A, Dhanmondi, Dhaka-1209 Visiting Hour: 7pm to 11pm(Thrusday &amp; Friday closed ) Hotline: 09610-010615</p></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:#ffffff;--sec-fg:#0f172a;"><div class="zv-wrap">
+            <div class="zv-eyebrow">Clinical Services</div><h2 class="zv-h2">Treatments &amp; Specialized Care</h2><div class="zv-grid-3"><article class="zv-card"><h3>Complex Coronary Interventions</h3><p>Specialized in Left Main, Bifurcation, and Calcified lesion angioplasty.</p></article><article class="zv-card"><h3>Chronic Total Occlusion (CTO)</h3><p>Expert in high-risk and complex CTO angioplasty techniques.</p></article><article class="zv-card"><h3>Ultra-Low Contrast PCI</h3><p>Pioneering safe interventions for patients with renal risk.</p></article><article class="zv-card"><h3>Peripheral Vascular Interventions</h3><p>Proficient in treating peripheral artery and carotid disease.</p></article><article class="zv-card"><h3>Cardiac Teaching &amp; Mentoring</h3><p>Professor &amp; Trainer for postgraduate cardiology courses.</p></article><article class="zv-card"><h3>Research &amp; Publications</h3><p>Authored 60+ peer-reviewed papers and clinical studies.</p></article><article class="zv-card"><h3>International Faculty Speaker</h3><p>Speaker at EuroPCR, TCT, AICT AsiaPCR, India Live, and more.</p></article><article class="zv-card"><h3>Leadership &amp; Administration</h3><p>Head of Cardiology, Kurmitola General Hospital.</p></article><article class="zv-card"><h3>Lynn Boyd</h3><p>Pellentesque sodales convallis dui, in faucibus mauris accumsan Phasellus diam imperdiet fermentum.</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. Mohsin Ahmed.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Complex Coronary Interventions</h3>
-              <p>Specialized in Left Main, Bifurcation, and Calcified lesion angioplasty.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Chronic Total Occlusion (CTO)</h3>
-              <p>Expert in high-risk and complex CTO angioplasty techniques.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Ultra-Low Contrast PCI</h3>
-              <p>Pioneering safe interventions for patients with renal risk.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Peripheral Vascular Interventions</h3>
-              <p>Proficient in treating peripheral artery and carotid disease.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Cardiac Teaching &amp; Mentoring</h3>
-              <p>Professor &amp; Trainer for postgraduate cardiology courses.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Research &amp; Publications</h3>
-              <p>Authored 60+ peer-reviewed papers and clinical studies.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>International Faculty Speaker</h3>
-              <p>Speaker at EuroPCR, TCT, AICT AsiaPCR, India Live, and more.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Leadership &amp; Administration</h3>
-              <p>Head of Cardiology, Kurmitola General Hospital.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Lynn Boyd</h3>
-              <p>Pellentesque sodales convallis dui, in faucibus mauris accumsan Phasellus diam imperdiet fermentum.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>David Gerdes</h3>
-              <p>Pellentesque sodales convallis dui, in faucibus mauris accumsan Phasellus diam imperdiet fermentum.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Ricky Lopez</h3>
-              <p>Pellentesque sodales convallis dui, in faucibus mauris accumsan Phasellus diam imperdiet fermentum.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>John Smith</h3>
-              <p>Pellentesque sodales convallis dui, in faucibus mauris accumsan Phasellus diam imperdiet fermentum.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>About</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Privacy</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Terms</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Service</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:#ffffff;--sec-fg:#0f172a;">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Chamber-01: United Medical College Hospital</h3><p>Room No: 209, Madani Avenue, United City, Satarkul, Dhaka. Visiting Hour: 9am to 3pm(Except Friday) Hotline: 10688</p></div><div class="zv-chamber-box"><h3>Chamber-02: Ibn Sina</h3><p>Room No: 601, Road No: 9/A, Dhanmondi, Dhaka-1209 Visiting Hour: 7pm to 11pm(Thrusday &amp; Friday closed ) Hotline: 09610-010615</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:10688">&#128222; 10688</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09610010615">&#128222; 09610-010615</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Chamber-01: United Medical College Hospital</h3>
-              <p>Room No: 209, Madani Avenue, United City, Satarkul, Dhaka. Visiting Hour: 9am to 3pm(Except Friday) Hotline: 10688</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:10688">&#128222; 10688</a><a class="btn btn-outline btn-sm" href="tel:09610010615">&#128222; 09610-010615</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber-02: Ibn Sina</h3>
-              <p>Room No: 601, Road No: 9/A, Dhanmondi, Dhaka-1209 Visiting Hour: 7pm to 11pm(Thrusday &amp; Friday closed ) Hotline: 09610-010615</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:10688">&#128222; 10688</a><a class="btn btn-outline btn-sm" href="tel:09610010615">&#128222; 09610-010615</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. Mohsin Ahmed&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. Mohsin Ahmed" data-wa="" data-phone="10688">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Chamber-01: United Medical College Hospital">Chamber-01: United Medical College Hospital</option><option value="Chamber-02: Ibn Sina">Chamber-02: Ibn Sina</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Chamber-01: United Medical College Hospital">Chamber-01: United Medical College Hospital</option><option value="Chamber-02: Ibn Sina">Chamber-02: Ibn Sina</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:10688">&#128222; 10688</a><a class="phone-chip" href="tel:09610010615">&#128222; 09610-010615</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-        <section class="section" id="reviews">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Patient Feedback</span>
-              <h2 class="section-title">What Patients Say</h2>
-            </div>
-            <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Pellentesque sodales convallis dui, in faucibus mauris accumsan Phasellus diam imperdiet fermentum.&rdquo;</p>
-          <div class="testimonial-author">&mdash; Verified Patient</div>
-        </article></div>
-          </div>
-        </section>
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Hello I&#x27;m Prof. Dr. Mohsin Ahmed</h3><p>MBBS, MCPS (Medicine), MD (Cardiology), FACC (USA), FIC (India), FSCAI (USA), FESC (Europe), FAPSIC (Asian Pacific) Professor &amp; Head of Department of Cardiology, Kurmitola General Hospital, Dhaka, BangladeshChief Patron &amp; Founder, Healthy Heart Happy Life Organization (HeLO), BangladeshSecretary General &amp; CEO, Interactive Profession Development Initiatives (IPDI) Foundation, BangladeshBoard Member, Asia Pacific Society of Intervention Cardiology (APSIC)</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Interventional cardiologist specializing in complex (Left main, Bifurcation, Calcified) ,Ultra Low Contrast PCI, DCB PCI, high-risk and chronic total occlusion angioplasty, Peripheral Vascular &amp; Carotid Intervention.</h3><p>Prof. Dr. Mohsin Ahmed - Distinguished Clinical &amp; Interventional Cardiologist | Professor &amp; Head of Department of Cardiology - United Medical College Hospital, Dhaka, Bangladesh</p><p>Prof. Dr. Mohsin Ahmad is a renowned Bangladeshi interventional cardiologist, academic leader, and researcher with over 30 years of experience in cardiovascular medicine. He currently serves as Professor and Head of Cardiology at United Medical College Hospital and Chief Consultant &amp; Director of the Cath Lab at United Healthcare Services. An expert in complex coronary and peripheral interventions, he has performed more than 20,000 invasive cardiovascular procedures. He received advanced training from leading international cardiac centers and holds prestigious fellowships from major global cardiology organizations. Prof. Ahmad is actively involved in research, medical education, international clinical trials, and healthcare-focused humanitarian initiatives through organizations he founded.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Your Health, My Priority — Always Here for You at</h3><p>Chamber-01: United Medical College Hospital</p><p>Room No: 209, Madani Avenue, United City, Satarkul, Dhaka. Visiting Hour: 9am to 3pm(Except Friday) Hotline: 10688</p><p>Room No: 601, Road No: 9/A, Dhanmondi, Dhaka-1209 Visiting Hour: 7pm to 11pm(Thrusday &amp; Friday closed ) Hotline: 09610-010615</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Delivering Advanced Cardiovascular Solutions with Compassion and Precision</h3><p>Complex Coronary Interventions</p><p>Specialized in Left Main, Bifurcation, and Calcified lesion angioplasty.</p><p>Chronic Total Occlusion (CTO)</p><p>Expert in high-risk and complex CTO angioplasty techniques.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. Mohsin Ahmed</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Cardiology (কার্ডিওলজি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 10688 / 09610-010615</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. Mohsin Ahmed</h3>
+          <div style="font-size:14px;color:#94a3b8;">Cardiology (কার্ডিওলজি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 10688 / 09610-010615</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://drmohsinahmed.com" target="_blank" rel="noopener">Original Site (drmohsinahmed.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drmohsinahmed.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drmohsinahmed.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. Mohsin Ahmed. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:10688">&#128222; Call Serial</a>
+    
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

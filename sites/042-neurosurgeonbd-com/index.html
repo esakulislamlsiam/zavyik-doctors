@@ -7,302 +7,213 @@
   <meta name="description" content="Neuro Surgeon in Uttara, Dhaka, Bangladesh – Dr. Md. Humayun Rashid">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Jost%3A400%2C&amp;display=swap&amp;ver=4.14.5"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #3730a3;
-      --accent-dark: #312e81;
-      --accent-soft: #eef2ff;
-      --accent-rgb: 55, 48, 163;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(91, 11, 131);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(91, 11, 131);
+      --site-accent-fg: #ffffff;
+      --site-radius: 3px;
+      --site-card-radius: 16px;
+      --site-font-body: Jost, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: Jost, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #042 &bull; Source: neurosurgeonbd.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#042 &bull; Original Design Preserved &amp; Upgraded from neurosurgeonbd.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://neurosurgeonbd.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://neurosurgeonbd.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.R</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Md. Humayun Rashid</div>
-          <div class="brand-spec">Neurosurgery &bull; নিউরোসার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/042-neurosurgeonbd-com/m_78e9d14c55.png" alt="Dr. Md. Humayun Rashid" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.R</div>
+        <div>
+          <div class="zv-brand-name">Dr. Md. Humayun Rashid</div>
+          <div class="zv-brand-spec">Neurosurgery &bull; নিউরোসার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#chambers">Book Appointment</a><a href="#top">Home</a><a href="#sec-1">About Me</a><a href="#sec-3">Services</a><a href="#chambers">Media</a><a href="#chambers">Publication</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:+8801717015031">Call +8801717-015031</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:+8801717015031">+8801717-015031</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">নিউরোসার্জারি &bull; Neurosurgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Md. Humayun Rashid</p>
-          <h1 class="hero-title">Home</h1>
-          <p class="hero-designation">Neuro Surgeon in Uttara, Dhaka, Bangladesh – Dr. Md. Humayun Rashid – Dr. Md. Humayun Rashid</p>
-          <div class="degree-tags"><span class="degree-tag">Neuro Surgeon in Uttara, Dhaka, Bangladesh – Dr. Md. Humayun Rashid – Dr. Md. Humayun Rashid</span><span class="degree-tag">Dr. Md. Humayun Rashid</span><span class="degree-tag">Neuro Surgeon in Uttara, Dhaka, Bangladesh – Dr. Md. Humayun Rashid</span><span class="degree-tag">MBBS, MS (Neurosurgery)</span></div>
-          <p class="hero-sub">Neuro Surgeon in Uttara, Dhaka, Bangladesh – Dr. Md. Humayun Rashid</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+8801717015031">&#128222; Call Serial: +8801717-015031</a><a class="btn btn-whatsapp" href="https://wa.me/+8801717015031" target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Neurosurgery (নিউরোসার্জারি)</span><span><strong>Primary Chamber:</strong> Dr. Md. Humayun Rashid</span><span><strong>Email:</strong> drfaridpt@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/042-neurosurgeonbd-com/portrait.jpg" alt="Dr. Md. Humayun Rashid" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.R</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Md. Humayun Rashid</div>
-              <div class="portrait-caption-sub">Neurosurgery</div>
-            </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Md. Humayun Rashid</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Neuro Surgeon in Uttara, Dhaka, Bangladesh – Dr. Md. Humayun Rashid</p><p>Brain, Neurology, Stroke and Spine Specialist - Neurosurgeon</p><p>Short History Dr. Md. Humayun Rashid</p><p>Dr. Md. Humayun Rashid MBBS, MS (Neurosurgery) Fellowship Diploma – Skull Base Surgery – ( Bengalore, India ) Advanced Training in Endoscopic Spine and Brain Surgery (South Korea, India) Fellow International College of Surgeons Fellow American College of Surgeons (FACS) Associate Professor &amp; Department Head</p><p>Degree: Fellowship Diploma – Skull Base Surgery Institute: M. S. Ramaiyah University of Applied Science. Date: December 2023 Address: Bangalore, India.</p><p>Degree: FACS Institute: American College of Surgeons Date: 2023 Address: chicago, illinois, USA.</p><p>Degree: FICS Institute: International College of Surgeons. Date: 2024 Address: chicago, illinois, USA.</p><p>Degree: Master of Surgery (MS) in Neurosurgery Institute: Bangabandhu Sheikh Mujib Medical University Date: July, 2021 Address: Dhaka, Bangladesh</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/042-neurosurgeonbd-com/gallery_1.jpg" alt="Dr. Md. Humayun Rashid clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/042-neurosurgeonbd-com/gallery_2.png" alt="Dr. Md. Humayun Rashid clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/042-neurosurgeonbd-com/gallery_3.jpg" alt="Dr. Md. Humayun Rashid clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Md. Humayun Rashid completed MBBS under Dhaka University.</span></li><li><span class="edu-bullet"></span><span>He obtained his “Masters in Surgery” degree (MS in Neurosurgery) from Bangladesh Medical University after completing his required postgraduate training.</span></li><li><span class="edu-bullet"></span><span>He has operated on more than 500 brain tumours, spine tumours, and strokes. Additionally, he frequently performs a variety of spinal procedures in this institution, including fixations for spondylolisthesis prolapsed discs, and others.</span></li><li><span class="edu-bullet"></span><span>In 2023-2024, he received recognition as a Fellow of the American College of Surgeons (FACS) and Fellow of International College of Surgeons (FICS).</span></li><li><span class="edu-bullet"></span><span>He obtained his Fellowship in Skull Base Surgery from the World Skull Base Foundation under M.S. Ramaiyah University of Applied Science, Bengaluru, India. Apart from this, he has been trained in endoscopic neurosurgery by the International Federation of Neuro Endoscopy (IFNE) in Hyderabad, India.</span></li><li><span class="edu-bullet"></span><span>He has received Advanced Training in Endoscopic Spine Surgery- Unilateral Biportal Endoscopic Spine Surgery in South Korea in 2025.</span></li><li><span class="edu-bullet"></span><span>He was trained in vascular neurosurgery at Dhaka Medical College Hospital and the Sheikh Hasina Institute of Burn and Plastic Surgery, arranged by the Bangladesh Society of Neurosurgeons.</span></li><li><span class="edu-bullet"></span><span>He is a life member of multiple prestigious societies like the Bangladesh Society of Neurosurgeons, the Neuro-Spine Society of Bangladesh, AO Spine-Asia Pacific, and the World Spine Column.</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
-    
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Md. Humayun Rashid.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>5000+</h3>
-              <p>HAPPY PATIENTS</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>20+</h3>
-              <p>YEARS OF EXP.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>3000+</h3>
-              <p>NEURO SURGERY</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Services</h3>
-              <p>Dr. Md. Humayun Rashid</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>East West Medical Collage &amp; Hospital</h3>
-              <p>Dhour, Nishat Nagar Turag, Dhaka-1230 drfaridpt@gmail.com 02-8982123; Hotline:01700868218</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Video Gallery</h3>
-              <p>Dr. Md. Humayun Rashid</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Google Review</h3>
-              <p>What Our Clients Say</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Blog</h3>
-              <p>Dr. Md. Humayun Rashid Uncategorized Uncategorized Uncategorized Uncategorized Uncategorized Uncategorized Uncategorized Uncategorized Uncategorized Uncategorized</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Uncategorized</h3>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(91, 11, 131);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">নিউরোসার্জারি • Neurosurgery</div><h1 class="zv-h1">Dr. Md. Humayun Rashid</h1><div class="zv-degrees"><span class="zv-degree-pill">Neuro Surgeon in Uttara, Dhaka, Bangladesh – Dr. Md. Humayun Rashid – Dr. Md. Humayun Rashid</span><span class="zv-degree-pill">Dr. Md. Humayun Rashid</span><span class="zv-degree-pill">Neuro Surgeon in Uttara, Dhaka, Bangladesh – Dr. Md. Humayun Rashid</span><span class="zv-degree-pill">MBBS, MS (Neurosurgery)</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8801717015031">&#128222; +8801717-015031</a><a class="zv-btn zv-btn-wa" href="https://wa.me/+8801717015031" target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
               
-            </article></div>
-          </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/042-neurosurgeonbd-com/m_dc6f4769a5.jpg" alt="Neurosurgery-Leaflet EWMCH" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
             
-            <article class="chamber-card">
-              <h3>Dr. Md. Humayun Rashid</h3>
-              <p>Neuro Surgeon in Uttara, Dhaka, Bangladesh – Dr. Md. Humayun Rashid MBBS, MS (Neurosurgery) FACS, FICS (USA) Fellowship Diploma-Skull Base Surgery (Ramaiyah University,Bengalore, India) Trained in Neuro Endoscopy - Brain &amp; Spine Associate Professor &amp; Head of Department (Department of Neurosurgery)</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801717015031">&#128222; +8801717-015031</a><a class="btn btn-outline btn-sm" href="tel:+8809666787823">&#128222; +8809666787823</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Chamber</h3>
-              <p>Make a Appointment</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801717015031">&#128222; +8801717-015031</a><a class="btn btn-outline btn-sm" href="tel:+8809666787823">&#128222; +8809666787823</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Shin-Shin Japan Hospital</h3>
-              <p>17 Garib-e-Newaj Avenue, Sector-11, Uttara, Dhaka drfaridpt@gmail.com 01717015031</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801717015031">&#128222; +8801717-015031</a><a class="btn btn-outline btn-sm" href="tel:+8809666787823">&#128222; +8809666787823</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Uttara General Hospital Ltd.</h3>
-              <p>House- 63, Road: 13, Sector-10, Uttara, Dhaka. drfaridpt@gmail.com +8801711292512</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801717015031">&#128222; +8801717-015031</a><a class="btn btn-outline btn-sm" href="tel:+8809666787823">&#128222; +8809666787823</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Popular Diagnostic Center</h3>
-              <p>Uttara Garib-E-Newaj Avenue Branch Sector, 13, Uttara, Dhaka Everyday except Friday ( 4 pm - 6 pm ) +8801910211200</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:+8801717015031">&#128222; +8801717-015031</a><a class="btn btn-outline btn-sm" href="tel:+8809666787823">&#128222; +8809666787823</a></div>
-            </article>
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/042-neurosurgeonbd-com/m_634af9852d.jpg" alt="Banner for Website-7-10.6.2024" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/042-neurosurgeonbd-com/m_15e02bf32b.png" alt="Dr. Md. Humayun Rashid Dekstop slider 4" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/042-neurosurgeonbd-com/m_541940aa70.jpg" alt="Banner for Website-1- 30.5.2024" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(91, 11, 131);"><div class="zv-wrap">
+            <h2 class="zv-h2">5000+</h2><div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/042-neurosurgeonbd-com/m_74cc20823d.png" alt="5000+" loading="lazy" onerror="this.remove()"><h3>5000+</h3><p>HAPPY PATIENTS</p></article></div></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(245, 245, 245);--sec-fg:rgb(91, 11, 131);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">MBBS, MS (Neurosurgery)</div><h2 class="zv-h2">Dr. Md. Humayun Rashid</h2><div class="zv-prose"><p>Neuro Surgeon in Uttara, Dhaka, Bangladesh – Dr. Md. Humayun Rashid</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Book an Appointment</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/042-neurosurgeonbd-com/m_cd85e4ff2c.jpg" alt="Dr. Md. Humayun Rashid" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><p>MBBS, MS (Neurosurgery)</p></article></div>
+            </div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(91, 11, 131);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Services</h2>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>Services</h3><p>Dr. Md. Humayun Rashid</p></article></div>
+            </div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(245, 245, 245);--sec-fg:rgb(91, 11, 131);"><div class="zv-wrap">
+            <div class="zv-eyebrow">East West Medical Collage &amp; Hospital</div><h2 class="zv-h2">Chamber</h2><div class="zv-prose"><p>Make a Appointment</p></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:+8809666787823">+8801910211200</a></div><div class="zv-grid-2"><article class="zv-card"><h3>East West Medical Collage &amp; Hospital</h3><p>Dhour, Nishat Nagar Turag, Dhaka-1230</p></article><article class="zv-card"><h3>Shin-Shin Japan Hospital</h3><p>17 Garib-e-Newaj Avenue, Sector-11, Uttara, Dhaka</p></article><article class="zv-card"><h3>Uttara General Hospital Ltd.</h3><p>House- 63, Road: 13, Sector-10, Uttara, Dhaka.</p></article><article class="zv-card"><h3>Popular Diagnostic Center</h3><p>Uttara Garib-E-Newaj Avenue Branch Sector, 13, Uttara, Dhaka</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(91, 11, 131);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Video Gallery</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">See All Video</a></div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>Video Gallery</h3><p>Dr. Md. Humayun Rashid</p></article></div>
+            </div></section><section id="sec-6" class="zv-sec  is-dark" style="--sec-bg:rgb(91, 11, 131);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            </div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(91, 11, 131);"><div class="zv-wrap">
+            <div class="zv-eyebrow">মাথা ব্যাথা, মাথা ঘোরানো, খিঁচুনি জনিত সমস্যা ।</div></div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(245, 245, 245);--sec-fg:rgb(91, 11, 131);"><div class="zv-wrap">
+            <h2 class="zv-h2">Google Review</h2><div class="zv-prose"><p>What Our Clients Say</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View All</a></div><div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/042-neurosurgeonbd-com/m_8001a03cfa.jpg" alt="" loading="lazy" onerror="this.remove()"><p>Dr. Md. Humayun Rashid is very supportive and suggest well. Good surgeon known from past 10 years. shahinur rahman</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/042-neurosurgeonbd-com/m_8001a03cfa.jpg" alt="" loading="lazy" onerror="this.remove()"><p>Very sincere and good behavior doctor may Allah bless him Fatema Sathi</p></article><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/042-neurosurgeonbd-com/m_8001a03cfa.jpg" alt="" loading="lazy" onerror="this.remove()"><p>As far i know he is very successful at his work. He is very polite and very sincere at his duty. May allah bless him Ashraful Saurav</p></article></div></div></section><section id="sec-9" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(91, 11, 131);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <div class="zv-eyebrow">Blog</div><h2 class="zv-h2">অপারেশন পরবর্তী পুনর্বাসন কি হবে ?</h2><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read More</a><a class="zv-btn zv-btn-outline" href="#chambers">Read More</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/042-neurosurgeonbd-com/m_291b10844e.jpg" alt="অপারেশন পরবর্তী পুনর্বাসন কি হবে ?" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/042-neurosurgeonbd-com/m_291b10844e.jpg" alt="Blog" loading="lazy" onerror="this.remove()"><h3>Blog</h3><p>Dr. Md. Humayun Rashid</p></article></div>
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/042-neurosurgeonbd-com/m_54d010ed29.jpg" alt="কিভাবে কোমর ব্যাথা প্রতিরোধ করা যায় ?" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/042-neurosurgeonbd-com/m_a6b70b87d4.jpg" alt="কোমড় ব্যাথা কখন চিকিৎসক এর পরামর্শ নিতে হবে ?" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/042-neurosurgeonbd-com/m_48ce37a7c1.jpg" alt="What is Lipomyelocele?" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-10" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(91, 11, 131);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/042-neurosurgeonbd-com/m_863f97df2e.jpg" alt="Dr. Md. Humayun Rashid" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/042-neurosurgeonbd-com/m_20c5d38985.jpg" alt="Dr. Md. Humayun Rashid" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-11" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(91, 11, 131);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/042-neurosurgeonbd-com/m_da8a5a8444.jpg" alt="Dr. Md. Humayun Rashid" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section>
+    
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(91, 11, 131);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Dr. Md. Humayun Rashid</h3><p>Neuro Surgeon in Uttara, Dhaka, Bangladesh – Dr. Md. Humayun Rashid MBBS, MS (Neurosurgery) FACS, FICS (USA) Fellowship Diploma-Skull Base Surgery (Ramaiyah University,Bengalore, India) Trained in Neuro Endoscopy - Brain &amp; Spine Associate Professor &amp; Head of Department (Department of Neurosurgery)</p></div><div class="zv-chamber-box"><h3>Chamber</h3><p>Make a Appointment</p></div><div class="zv-chamber-box"><h3>Shin-Shin Japan Hospital</h3><p>17 Garib-e-Newaj Avenue, Sector-11, Uttara, Dhaka drfaridpt@gmail.com 01717015031</p></div><div class="zv-chamber-box"><h3>Uttara General Hospital Ltd.</h3><p>House- 63, Road: 13, Sector-10, Uttara, Dhaka. drfaridpt@gmail.com +8801711292512</p></div><div class="zv-chamber-box"><h3>Popular Diagnostic Center</h3><p>Uttara Garib-E-Newaj Avenue Branch Sector, 13, Uttara, Dhaka Everyday except Friday ( 4 pm - 6 pm ) +8801910211200</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8801717015031">&#128222; +8801717-015031</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:+8809666787823">&#128222; +8809666787823</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:028982123">&#128222; 02-8982123</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01700868218">&#128222; 01700868218</a></div>
           </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Md. Humayun Rashid&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Md. Humayun Rashid" data-wa="https://wa.me/+8801717015031" data-phone="+8801717-015031">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Dr. Md. Humayun Rashid">Dr. Md. Humayun Rashid</option><option value="Chamber">Chamber</option><option value="Shin-Shin Japan Hospital">Shin-Shin Japan Hospital</option><option value="Uttara General Hospital Ltd.">Uttara General Hospital Ltd.</option><option value="Popular Diagnostic Center">Popular Diagnostic Center</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Dr. Md. Humayun Rashid">Dr. Md. Humayun Rashid</option><option value="Chamber">Chamber</option><option value="Shin-Shin Japan Hospital">Shin-Shin Japan Hospital</option><option value="Uttara General Hospital Ltd.">Uttara General Hospital Ltd.</option><option value="Popular Diagnostic Center">Popular Diagnostic Center</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:+8801717015031">&#128222; +8801717-015031</a><a class="phone-chip" href="tel:+8809666787823">&#128222; +8809666787823</a><a class="phone-chip" href="tel:028982123">&#128222; 02-8982123</a><a class="phone-chip" href="tel:01700868218">&#128222; 01700868218</a><a class="phone-chip" href="tel:+8801711292512">&#128222; +8801711292512</a><a class="phone-chip" href="tel:+8801910211200">&#128222; +8801910211200</a><a class="phone-chip" href="mailto:drfaridpt@gmail.com">&#9993; drfaridpt@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Home</h3><p>What is Lipomyelocele?</p><p>মাইগ্রেন ও মাথা ব্যথাঃ</p><p>মৃগী রোগ নিয়ন্ত্রনে করনীয়ঃ</p><p>কি কারনে মৃগী রোগীর উপসর্গ আসে?</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">কোমড় ব্যাথা কখন চিকিৎসক এর পরামর্শ নিতে হবে ?</h3><p>Brain, Neurology, Stroke and Spine Specialist - Neurosurgeon</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Contact Details</h3><p>Shin-Shin Japan Hospital</p><p>17 Garib-e-Newaj Avenue, Sector-11, Uttara, Dhaka</p><p>Call us: 01717-015031</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Contact Details</h3><p>Shin-Shin Japan Hospital</p><p>17 Garib-e-Newaj Avenue, Sector-11, Uttara, Dhaka</p><p>Call us: 01717-015031</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Md. Humayun Rashid</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Neurosurgery (নিউরোসার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: +8801717-015031 / +8809666787823</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Md. Humayun Rashid</h3>
+          <div style="font-size:14px;color:#94a3b8;">Neurosurgery (নিউরোসার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: +8801717-015031 / +8809666787823</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/Neurosurgeon.humayun.rashid/" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://www.instagram.com/neurosurgeon.humayun.rashid/" target="_blank" rel="noopener">Instagram Profile &#8599;</a></li><li><a href="https://www.linkedin.com/in/neurosurgeon-humayun/" target="_blank" rel="noopener">Linkedin Profile &#8599;</a></li><li><a href="https://www.youtube.com/@neurosurgeonhumayunrashid" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://neurosurgeonbd.com" target="_blank" rel="noopener">Original Site (neurosurgeonbd.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://neurosurgeonbd.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (neurosurgeonbd.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Md. Humayun Rashid. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:+8801717015031">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/+8801717015031" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

@@ -7,342 +7,157 @@
   <meta name="description" content="Dr. Md. Safiullah, Best ENT Specialist in Dhaka Bangladesh, Best ENT Doctor &amp; Head Neck Surgeon in Dhaka, Top ENT Doctor in Dhaka Bangladesh">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400|Rubik:500&amp;display=swap&amp;ver=4.14.5"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #0f766e;
-      --accent-dark: #115e59;
-      --accent-soft: #f0fdfa;
-      --accent-rgb: 15, 118, 110;
+      --site-bg: rgb(247, 253, 251);
+      --site-fg: rgb(87, 92, 116);
+      --site-hdr-bg: rgb(247, 253, 251);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(27, 95, 193);
+      --site-accent-fg: #ffffff;
+      --site-radius: 8px;
+      --site-card-radius: 16px;
+      --site-font-body: "Open Sans", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Open Sans", sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #079 &bull; Source: drsafiullah.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#079 &bull; Original Design Preserved &amp; Upgraded from drsafiullah.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drsafiullah.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drsafiullah.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.U</div>
-        <div class="brand-text">
-          <div class="brand-name">Prof. Dr. Md. Safi Ullah</div>
-          <div class="brand-spec">ENT (Ear, Nose &amp; Throat) &bull; নাক কান গলা</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.U</div>
+        <div>
+          <div class="zv-brand-name">Prof. Dr. Md. Safi Ullah</div>
+          <div class="zv-brand-spec">ENT (Ear, Nose &amp; Throat) &bull; নাক কান গলা</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">Home</a><a href="#sec-1">About Us</a><a href="#sec-4">Services</a><a href="#chambers">Gallery</a><a href="#chambers">Contact Us</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:09610009611">Call 09610009611</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:09610009611">09610009611</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">নাক কান গলা &bull; ENT (Ear, Nose &amp; Throat)</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Prof. Dr. Md. Safi Ullah</p>
-          <h1 class="hero-title">Prof. Dr. Md. Safi Ullah</h1>
-          <p class="hero-designation">Prof. Dr. Md. Safi Ullah - Best ENT Specialist in Dhaka Bangladesh</p>
-          <div class="degree-tags"><span class="degree-tag">Prof. Dr. Md. Safi Ullah - Best ENT Specialist in Dhaka Bangladesh</span><span class="degree-tag">Prof. Dr. Md. Safi Ullah</span><span class="degree-tag">Prof. Dr. Md. Safiullah</span><span class="degree-tag">Do You Want to Know About</span></div>
-          <p class="hero-sub">Dr. Md. Safiullah, Best ENT Specialist in Dhaka Bangladesh, Best ENT Doctor &amp; Head Neck Surgeon in Dhaka, Top ENT Doctor in Dhaka Bangladesh</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:09610009611">&#128222; Call Serial: 09610009611</a><a class="btn btn-whatsapp" href="https://wa.me/8801718500280?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</span><span><strong>Primary Chamber:</strong> Our Location</span><span><strong>Email:</strong> safiullahm748@gmail.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/079-drsafiullah-com/portrait.jpg" alt="Prof. Dr. Md. Safi Ullah" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.U</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Prof. Dr. Md. Safi Ullah</div>
-              <div class="portrait-caption-sub">ENT (Ear, Nose &amp; Throat)</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-eyebrow">নাক কান গলা • ENT (Ear, Nose &amp; Throat)</div><h1 class="zv-h1">Prof. Dr. Md. Safi Ullah</h1><div class="zv-degrees"><span class="zv-degree-pill">Prof. Dr. Md. Safi Ullah - Best ENT Specialist in Dhaka Bangladesh</span><span class="zv-degree-pill">Prof. Dr. Md. Safi Ullah</span><span class="zv-degree-pill">Prof. Dr. Md. Safiullah</span><span class="zv-degree-pill">Do You Want to Know About</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:09610009611">&#128222; 09610009611</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801718500280?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div><div class="zv-multi-imgs"><img src="../../assets/doctors/079-drsafiullah-com/portrait.jpg" alt="Prof. Dr. Md. Safi Ullah" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <h2 class="zv-h2">Prof. Dr. Md. Safiullah</h2></div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-prose"><p>Do You Want to Know About Best ENT Specialist in Dhaka Bangladesh! Prof. Dr. Md. Safi Ullah is a Best ENT Specialist &amp; Head Neck Surgeon in Dhaka Bangladesh.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Make An Appointment</a><a class="zv-btn zv-btn-outline" href="#chambers">Learn More</a></div><div class="zv-grid-3"><article class="zv-card"><p>Make An Appointment</p></article></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-eyebrow">MBBS, DLO, MCPS(ENT), FRCS(UK), FACS(USA), FS(Japan)</div><h2 class="zv-h2">Prof. Dr. Md. Safi Ullah</h2><div class="zv-prose"><p>MBBS, DLO, MCPS(ENT), FRCS(UK), FACS(USA), FS(Japan) ENT Specialist &amp; Head Neck Surgeon Professor Cum Principal, Department of Ent &amp;HNS National Institute of Ear, Nose And Throat (ENT), Tejgaon, Dhaka</p><p>এমবিবিএস, ডিএলও, এমসিপিএস (ইএনটি), এফআরসিএস (ইউ কে), এফএসিএস (ইউ কে), এফএস (জাপান) নাক কান গলা বিশেষজ্ঞ ও হেড নেক সার্জন অধ্যাপক ও প্রিন্সিপাল, নাক কান গলা বিভাগ ন্যাশনাল-ইনস্টিটিউট-অব-ইএনটি, তেজগাও, ঢাকা</p><p>Prof. Dr. Md. Safiullah is one of the best ENT Specialist and Head Neck Surgeon in Bangladesh. He is working in National Institute of ENT, Dhaka as a Professor &amp; Principal. He is highly trained in Ear, Nose Throat, Head Neck Surgeries. He is also specilized in …..</p><p>Prof. Dr. Md. Safi Ullah, Most Experts Experienced and Best ENT Specialist in Dhaka Bangladesh.</p><p>Prof. Dr. Md. Safiullah is one of the best ENT Specialist and Head Neck Surgeon in Bangladesh. He is working in National Institute of ENT, Dhaka as a Professor &amp; Principal. He is highly trained in Ear, Nose Throat, Head Neck Surgeries. Prof. Dr. Md. Safi Ullah, Most Experts Experienced and Best ENT Specialist in Dhaka Bangladesh.</p><p>Do You Want to Know About Best ENT Specialist in Dhaka Bangladesh! Prof. Dr. Md. Safi Ullah is a Best ENT Specialist &amp; Head Neck Surgeon in Dhaka Bangladesh.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read More</a></div><div class="zv-grid-2"><article class="zv-card"><p>Play The Video</p></article><article class="zv-card"><h3>High Quality Treatment</h3><p>Unmatched Expertise</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/079-drsafiullah-com/m_0eefc5cd5e.jpg" alt="Best ENT Specialist in Dhaka Bangladesh" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/079-drsafiullah-com/m_497d1a17df.jpg" alt="Best ENT Specialist and Head Neck Surgeon in Dhaka Bangladesh" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/079-drsafiullah-com/m_3f6141867a.jpg" alt="Nose Specialist in Dhaka Bangladesh" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/079-drsafiullah-com/m_8d3b8e3414.jpg" alt="Throat Specialist in Dhaka Bangladesh" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-eyebrow">Ibn Sina Diagnostic &amp; Consultation Center, Malibagh</div><h2 class="zv-h2">Our Main Service</h2><div class="zv-prose"><p>High Quality Treatment</p><p>Unmatched Expertise</p><p>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh, Dhaka</p><p>Ibn Sina Medical College Hospital, Kollyanpur, Dhaka</p><p>Good Heal Hospital (Private) Ltd. Noakhali</p><p>Urna aliquet feugiat odio enim ut pharetra pretium velit viverra elementum pulvinar viverra diam urna rhoncus eu, et, malesuada luctus neque mollis morbi placerat.</p></div><div class="zv-grid-2"><article class="zv-card"><p>Mouth &amp; Mouth Cavity</p></article><article class="zv-card"><h3>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh</h3><p>09610009611</p></article><article class="zv-card"><h3>Ibn Sina Medical College Hospital, Kollyanpur</h3><p>09610009616</p></article><article class="zv-card"><h3>Good Heal Hospital (Private) Ltd., Noakhali</h3><p>01718500280</p></article></div></div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/079-drsafiullah-com/m_ca75b47af3.jpg" alt="Best ENT Specialist in Dhaka Bangladesh" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Prof. Dr. Md. Safi Ullah</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>ENT Specialist &amp; Head Neck Surgeon</p><p>Do You Want to Know About Best ENT Specialist in Dhaka Bangladesh! Prof. Dr. Md. Safi Ullah is a Best ENT Specialist &amp; Head Neck Surgeon in Dhaka Bangladesh.</p><p>MBBS, DLO, MCPS(ENT), FRCS(UK), FACS(USA), FS(Japan) ENT Specialist &amp; Head Neck Surgeon Professor Cum Principal, Department of Ent &amp;HNS National Institute of Ear, Nose And Throat (ENT), Tejgaon, Dhaka</p><p>এমবিবিএস, ডিএলও, এমসিপিএস (ইএনটি), এফআরসিএস (ইউ কে), এফএসিএস (ইউ কে), এফএস (জাপান) নাক কান গলা বিশেষজ্ঞ ও হেড নেক সার্জন অধ্যাপক ও প্রিন্সিপাল, নাক কান গলা বিভাগ ন্যাশনাল-ইনস্টিটিউট-অব-ইএনটি, তেজগাও, ঢাকা</p><p>Prof. Dr. Md. Safiullah is one of the best ENT Specialist and Head Neck Surgeon in Bangladesh. He is working in National Institute of ENT, Dhaka as a Professor &amp; Principal. He is highly trained in Ear, Nose Throat, Head Neck Surgeries. He is also specilized in …..</p><p>Prof. Dr. Md. Safi Ullah, Most Experts Experienced and Best ENT Specialist in Dhaka Bangladesh.</p><p>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh, Dhaka</p><p>Prof. Dr. Md. Safi Ullah is a highly qualified and experienced ENT Specialist &amp; Head Neck Surgeon in Dhaka , currently serving as an Professor &amp; Principal at the National Institute of ENT, Tejgaon, Dhaka . With extensive academic training and international fellowships, he is well-known for providing advanced and patient-focused ENT care.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/079-drsafiullah-com/gallery_1.jpg" alt="Prof. Dr. Md. Safi Ullah clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/079-drsafiullah-com/gallery_2.jpg" alt="Prof. Dr. Md. Safi Ullah clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/079-drsafiullah-com/gallery_3.jpg" alt="Prof. Dr. Md. Safi Ullah clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Chronic Ear Infection &amp; Hearing Problems</span></li><li><span class="edu-bullet"></span><span>Nose &amp; Sinus Diseases (Sinusitis, Nasal Block, Allergy)</span></li><li><span class="edu-bullet"></span><span>Throat Disorders &amp; Voice Problems</span></li><li><span class="edu-bullet"></span><span>Head Neck Tumor &amp; Cancer Surgery</span></li><li><span class="edu-bullet"></span><span>Tonsil, Adenoid &amp; Thyroid-related ENT Conditions</span></li><li><span class="edu-bullet"></span><span>✔ Experienced ENT Specialist in Dhaka</span></li><li><span class="edu-bullet"></span><span>✔ Internationally trained Head Neck Surgeon</span></li><li><span class="edu-bullet"></span><span>✔ Professor at a reputed government institute</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/079-drsafiullah-com/m_ee6e91fe39.jpg" alt="Best ENT Specialist in Dhaka Bangladesh" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/079-drsafiullah-com/m_8c7677534f.jpg" alt="Best ENT Specialist in Dhaka Bangladesh" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View Full Image Gallery</a></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            </div></section><section id="sec-8" class="zv-sec  " style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Get One Step Ahead Of Disease</h2><div class="zv-prose"><p>Do You Want to Know About Best ENT Specialist in Dhaka Bangladesh! Prof. Dr. Md. Safi Ullah is a Best ENT Specialist &amp; Head Neck Surgeon in Dhaka Bangladesh.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Make An Appointment</a></div>
+            </div>
+            
+            </div></section><section id="sec-9" class="zv-sec  is-dark" style="--sec-bg:rgb(27, 95, 193);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-eyebrow">Address</div><div class="zv-grid-3"><article class="zv-card"><h3>Address</h3><p>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh, Dhaka</p></article><article class="zv-card"><h3>Call Us</h3><p>0961 000 9611</p></article><article class="zv-card"><h3>Email Us</h3><p>safiullahm748@gmail.com</p></article></div></div></section><section id="sec-10" class="zv-sec  is-dark" style="--sec-bg:rgb(38, 57, 85);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-eyebrow">Address</div><div class="zv-grid-3"><article class="zv-card"><h3>Address</h3><p>Ibn Sina Medical College Hospital, Kallyanpur, Dhaka</p></article><article class="zv-card"><h3>Call Us</h3><p>09610009616</p></article><article class="zv-card"><h3>Email Us</h3><p>safiullahm748@gmail.com</p></article></div></div></section><section id="sec-11" class="zv-sec  is-dark" style="--sec-bg:rgb(38, 85, 79);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-eyebrow">Address</div><div class="zv-grid-3"><article class="zv-card"><h3>Address</h3><p>Good Heal Hospital (Private) Ltd, Maijdee, Noakhali</p></article><article class="zv-card"><h3>Call Us</h3><p>01718-500280</p></article><article class="zv-card"><h3>Email Us</h3><p>safiullahm748@gmail.com</p></article></div></div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Prof. Dr. Md. Safi Ullah.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Do You Want to Know About</h3>
-              <p>Do You Want to Know About Best ENT Specialist in Dhaka Bangladesh! Prof. Dr. Md. Safi Ullah is a Best ENT Specialist &amp; Head Neck Surgeon in Dhaka Bangladesh.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Ear</h3>
-              <p>Deafness Ear infection Fluid from the ear Glue ear Hearing loss Tinnitus Ruptured eardrum</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Nose</h3>
-              <p>Nasal polyps Nasal congestion Sinusitis Nosebleeds Allergic rhinitis Cerebral spinal fluid leaks Nasal fractures Nasal masses and nasal tumors Itchy nose, excessive sneezing</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Throat</h3>
-              <p>Sore throat Tonsillitis Throat tumor Strep Throat Laryngeal Cancer Voice Disorders Laryngitis Vocal Cord Paralysis Swallowing Disorders</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Head</h3>
-              <p>Headache Migraine Sinusitis Dizziness Sleep Disorders</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Larynx</h3>
-              <p>Laryngitis Sore throat Laryngeal Cancer Vocal cord polyps</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Mouth &amp; Mouth Cavity</h3>
-              <p>Mouth cancer Tongue cancer Chapped lips</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Tests</h3>
-              <p>Fiber Optic laryngoscopy Oral suction &amp; Clearance Impedance</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Surgery</h3>
-              <p>Septoplasty Vocal Cord Polyps Tumor surgery Sinus Surgery Tympanoplasty</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Therapy</h3>
-              <p>Speech therapy Voice therapy</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Our Main Service</h3>
-              <p>Mouth &amp; Mouth Cavity</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Our Facilities</h3>
-              <p>High Quality Treatment Unmatched Expertise Precise Result Qualified Staff</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh</h3>
-              <p>09610009611</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Ibn Sina Medical College Hospital, Kollyanpur</h3>
-              <p>09610009616</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Good Heal Hospital (Private) Ltd., Noakhali</h3>
-              <p>01718500280</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Call Us</h3>
-              <p>0961 000 9611</p>
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(247, 253, 251);--sec-fg:rgb(87, 92, 116);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Our Location</h3><p>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh, Dhaka Ibn Sina Medical College Hospital, Kollyanpur, Dhaka Good Heal Hospital (Private) Ltd. Noakhali</p></div><div class="zv-chamber-box"><h3>Address</h3><p>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh, Dhaka</p></div><div class="zv-chamber-box"><h3>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh</h3><p>House# 479, DIT Road (Near Malibagh Rail Gate), Malibagh, Dhaka-1217 Visiting Hours: 10.00am - 2.00pm For Appointment: 0961 000 9611</p></div><div class="zv-chamber-box"><h3>Ibn Sina Medical College Hospital</h3><p>1/1-B, Mirpur Road, Kallyanpur, Dhaka-1216 Visiting Hours: 6.00pm - 9.00pm For Appointment: 09610009616</p></div><div class="zv-chamber-box"><h3>Our Location - Malibagh, Dhaka</h3><p>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh House# 479, DIT Road (Near Malibagh Rail Gate), Malibagh, Dhaka-1217 Visiting Hours: 10.00am - 2.00pm For Appointment: 0961 000 9611</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09610009611">&#128222; 09610009611</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09610009616">&#128222; 09610009616</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01718500280">&#128222; 01718500280</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>Our Location</h3>
-              <p>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh, Dhaka Ibn Sina Medical College Hospital, Kollyanpur, Dhaka Good Heal Hospital (Private) Ltd. Noakhali</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009611">&#128222; 09610009611</a><a class="btn btn-outline btn-sm" href="tel:09610009616">&#128222; 09610009616</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Address</h3>
-              <p>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh, Dhaka</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009611">&#128222; 09610009611</a><a class="btn btn-outline btn-sm" href="tel:09610009616">&#128222; 09610009616</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh</h3>
-              <p>House# 479, DIT Road (Near Malibagh Rail Gate), Malibagh, Dhaka-1217 Visiting Hours: 10.00am - 2.00pm For Appointment: 0961 000 9611</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009611">&#128222; 09610009611</a><a class="btn btn-outline btn-sm" href="tel:09610009616">&#128222; 09610009616</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Ibn Sina Medical College Hospital</h3>
-              <p>1/1-B, Mirpur Road, Kallyanpur, Dhaka-1216 Visiting Hours: 6.00pm - 9.00pm For Appointment: 09610009616</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009611">&#128222; 09610009611</a><a class="btn btn-outline btn-sm" href="tel:09610009616">&#128222; 09610009616</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Our Location - Malibagh, Dhaka</h3>
-              <p>Ibn Sina Diagnostic &amp; Consultation Center, Malibagh House# 479, DIT Road (Near Malibagh Rail Gate), Malibagh, Dhaka-1217 Visiting Hours: 10.00am - 2.00pm For Appointment: 0961 000 9611</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009611">&#128222; 09610009611</a><a class="btn btn-outline btn-sm" href="tel:09610009616">&#128222; 09610009616</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Our Location - Kollyanpur, Dhaka</h3>
-              <p>Ibn Sina Medical College Hospital 1/1-B, Mirpur Road, Kallyanpur, Dhaka-1216 Visiting Hours: 6.00pm - 9.00pm For Appointment: 09610009616</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:09610009611">&#128222; 09610009611</a><a class="btn btn-outline btn-sm" href="tel:09610009616">&#128222; 09610009616</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Prof. Dr. Md. Safi Ullah&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Prof. Dr. Md. Safi Ullah" data-wa="https://wa.me/8801718500280?text=Assalamu Alaikum, I would like to book an appointment." data-phone="09610009611">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Our Location">Our Location</option><option value="Address">Address</option><option value="Ibn Sina Diagnostic &amp; Consultation Center, Malibagh">Ibn Sina Diagnostic &amp; Consultation Center, Malibagh</option><option value="Ibn Sina Medical College Hospital">Ibn Sina Medical College Hospital</option><option value="Our Location - Malibagh, Dhaka">Our Location - Malibagh, Dhaka</option><option value="Our Location - Kollyanpur, Dhaka">Our Location - Kollyanpur, Dhaka</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Our Location">Our Location</option><option value="Address">Address</option><option value="Ibn Sina Diagnostic &amp; Consultation Center, Malibagh">Ibn Sina Diagnostic &amp; Consultation Center, Malibagh</option><option value="Ibn Sina Medical College Hospital">Ibn Sina Medical College Hospital</option><option value="Our Location - Malibagh, Dhaka">Our Location - Malibagh, Dhaka</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:09610009611">&#128222; 09610009611</a><a class="phone-chip" href="tel:09610009616">&#128222; 09610009616</a><a class="phone-chip" href="tel:01718500280">&#128222; 01718500280</a><a class="phone-chip" href="mailto:safiullahm748@gmail.com">&#9993; safiullahm748@gmail.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">ENT Specialist &amp; Head Neck Surgeon in Dhaka Bangladesh</h3><p>Do You Want to Know About</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Best ENT Specialist in Dhaka Bangladesh!</h3><p>Do You Want to Know About Best ENT Specialist in Dhaka Bangladesh! Prof. Dr. Md. Safi Ullah is a Best ENT Specialist &amp; Head Neck Surgeon in Dhaka Bangladesh.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Prof. Dr. Md. Safi Ullah</h3><p>MBBS, DLO, MCPS(ENT), FRCS(UK), FACS(USA), FS(Japan) ENT Specialist &amp; Head Neck Surgeon Professor Cum Principal, Department of Ent &amp;HNS National Institute of Ear, Nose And Throat (ENT), Tejgaon, Dhaka</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">অধ্যাপক ডাঃ মোঃ সফি উল্লাহ্‌</h3><p>এমবিবিএস, ডিএলও, এমসিপিএস (ইএনটি), এফআরসিএস (ইউ কে), এফএসিএস (ইউ কে), এফএস (জাপান) নাক কান গলা বিশেষজ্ঞ ও হেড নেক সার্জন অধ্যাপক ও প্রিন্সিপাল, নাক কান গলা বিভাগ ন্যাশনাল-ইনস্টিটিউট-অব-ইএনটি, তেজগাও, ঢাকা</p><p>Prof. Dr. Md. Safiullah is one of the best ENT Specialist and Head Neck Surgeon in Bangladesh. He is working in National Institute of ENT, Dhaka as a Professor &amp; Principal. He is highly trained in Ear, Nose Throat, Head Neck Surgeries. He is also specilized in …..</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Prof. Dr. Md. Safi Ullah</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 09610009611 / 09610009616</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Prof. Dr. Md. Safi Ullah</h3>
+          <div style="font-size:14px;color:#94a3b8;">ENT (Ear, Nose &amp; Throat) (নাক কান গলা)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 09610009611 / 09610009616</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.youtube.com/@ENTSpecialistNoakhali" target="_blank" rel="noopener">Youtube Profile &#8599;</a></li><li><a href="https://drsafiullah.com" target="_blank" rel="noopener">Original Site (drsafiullah.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drsafiullah.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drsafiullah.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Prof. Dr. Md. Safi Ullah. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:09610009611">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801718500280?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

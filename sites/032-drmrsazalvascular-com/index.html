@@ -7,327 +7,183 @@
   <meta name="description" content="Dr Md Mokhlesur Rahman Sazal offers advanced vascular treatments in Dhaka including varicose veins, PAD, DVT, and aneurysm repair.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic|Open+Sans:300,regular,500,600,700,800,300italic,italic,500italic,600italic,700italic,800italic&amp;subset=latin,latin-ext&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #be123c;
-      --accent-dark: #9f1239;
-      --accent-soft: #fff1f2;
-      --accent-rgb: 190, 18, 60;
+      --site-bg: rgb(255, 255, 255);
+      --site-fg: rgb(102, 102, 102);
+      --site-hdr-bg: rgb(255, 255, 255);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(135, 7, 7);
+      --site-accent-fg: #ffffff;
+      --site-radius: 3px;
+      --site-card-radius: 16px;
+      --site-font-body: "Open Sans", Helvetica, Arial, Lucida, sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Open Sans", Helvetica, Arial, Lucida, sans-serif, 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #032 &bull; Source: drmrsazalvascular.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#032 &bull; Original Design Preserved &amp; Upgraded from drmrsazalvascular.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drmrsazalvascular.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drmrsazalvascular.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.S</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Md. Mokhlesur Rahman Sazal</div>
-          <div class="brand-spec">Vascular &amp; Endovascular Surgery &bull; ভাস্কুলার সার্জারি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <img class="zv-brand-logo" src="../../assets/doctors/032-drmrsazalvascular-com/m_a3b2fa3bb0.jpg" alt="Dr. Md. Mokhlesur Rahman Sazal" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="zv-monogram" style="display:none;">.S</div>
+        <div>
+          <div class="zv-brand-name">Dr. Md. Mokhlesur Rahman Sazal</div>
+          <div class="zv-brand-spec">Vascular &amp; Endovascular Surgery &bull; ভাস্কুলার সার্জারি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#top">HOME</a><a href="#sec-1">ABOUT DOCTOR</a><a href="#sec-2">SERVICES</a><a href="#chambers">PUBLICATIONS</a><a href="#chambers">PHOTO GALLERY</a><a href="#chambers">FAQS</a>
       </nav>
 
-      <div class="header-cta">
-        <a class="btn btn-outline btn-sm" href="tel:01345723533">Call 01345723533</a>
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+      <div class="zv-hdr-actions">
+        <a class="zv-btn zv-btn-outline zv-btn-sm" href="tel:01345723533">01345723533</a>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">ভাস্কুলার সার্জারি &bull; Vascular &amp; Endovascular Surgery</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Md. Mokhlesur Rahman Sazal</p>
-          <h1 class="hero-title">Dr. Md. Mokhlesur Rahman Sazal</h1>
-          <p class="hero-designation">Vascular Surgeon in Dhaka - Dr Md Mokhlesur Rahman Sazal</p>
-          <div class="degree-tags"><span class="degree-tag">Vascular Surgeon in Dhaka - Dr Md Mokhlesur Rahman Sazal</span><span class="degree-tag">Dr.-Md.-Mokhlesur-Rahman-Sazal-banner2</span><span class="degree-tag">Dr-Md.-Mokhlesur-Rahman-Sazal-banner-1</span><span class="degree-tag">Dr.-Md.-Mokhlesur-Rahman-Sazal-3</span></div>
-          <p class="hero-sub">Dr Md Mokhlesur Rahman Sazal offers advanced vascular treatments in Dhaka including varicose veins, PAD, DVT, and aneurysm repair.</p>
-
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:01345723533">&#128222; Call Serial: 01345723533</a><a class="btn btn-whatsapp" href="https://wa.me/8801345723533?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp Appointment</a><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Vascular &amp; Endovascular Surgery (ভাস্কুলার সার্জারি)</span><span><strong>Primary Chamber:</strong> 01345723533 09666750075</span><span><strong>Email:</strong>  sazal_ssmc@yahoo.com</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/032-drmrsazalvascular-com/portrait.jpg" alt="Dr. Md. Mokhlesur Rahman Sazal" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.S</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Md. Mokhlesur Rahman Sazal</div>
-              <div class="portrait-caption-sub">Vascular &amp; Endovascular Surgery</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(102, 102, 102);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">ভাস্কুলার সার্জারি • Vascular &amp; Endovascular Surgery</div><h1 class="zv-h1">Dr. Md. Mokhlesur Rahman Sazal</h1><div class="zv-degrees"><span class="zv-degree-pill">Vascular Surgeon in Dhaka - Dr Md Mokhlesur Rahman Sazal</span><span class="zv-degree-pill">Dr.-Md.-Mokhlesur-Rahman-Sazal-banner2</span><span class="zv-degree-pill">Dr-Md.-Mokhlesur-Rahman-Sazal-banner-1</span><span class="zv-degree-pill">Dr.-Md.-Mokhlesur-Rahman-Sazal-3</span></div><div class="zv-actions"><a class="zv-btn zv-btn-primary" href="tel:01345723533">&#128222; 01345723533</a><a class="zv-btn zv-btn-wa" href="https://wa.me/8801345723533?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/032-drmrsazalvascular-com/m_2c88b6d4ed.jpg" alt="Dr. Md. Mokhlesur Rahman Sazal" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Md. Mokhlesur Rahman Sazal</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>National Heart Foundation Hospital &amp; Research Institute Address: 26/4 Darus Salam Rd Mirpur-1, Dhaka 1216</p><p>Dr. Md. Mokhlesur Rahman Sazal is specialized in vascular treatment and well recognized name in the field of endovascular who also implemented the modern vascular methodology in Bangladesh. An extensive experience and updated knowledge of the advancements in the field of vascular surgery makes him one of the best Vascular surgeon in Bangladesh. He is currently working as Assistant Professor at National Heart Foundation Hospital &amp; Research Institute. It is one of the pioneer institute that incessantly pursuing its effort to adopt &amp; implement the modern methodology in vascular surgery &amp; elaborate research work.</p><p>Varicose veins are swollen and enlarged blood vessels that may cause pain and discomfort to those who have it.</p><p>Peripheral arterial disease (PAD) is the narrowing of arteries that supply blood to the limbs caused by cholesterol &amp; calcium deposits.</p><p>Deep vein thrombosis (DVT) is a condition in which blood clots form spontaneously in the deep veins of the lower or upper limbs.</p><p>For a consultation, please contact us at 01345723533, 09666750075</p><p>Vascular &amp; Endovascular Specialist Surgeon</p><p>He is involved with several of national, international professional societies &amp; organization. He has more than ten publications in national &amp; international journals.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/032-drmrsazalvascular-com/gallery_1.jpg" alt="Dr. Md. Mokhlesur Rahman Sazal clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/032-drmrsazalvascular-com/gallery_2.jpg" alt="Dr. Md. Mokhlesur Rahman Sazal clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/032-drmrsazalvascular-com/gallery_3.jpg" alt="Dr. Md. Mokhlesur Rahman Sazal clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Address: 26/4 Darus Salam Rd, Mirpur-1, Dhaka 1216 Hotline: 01345723533, 09666750075 Email: sazal_ssmc@yahoo.com</span></li><li><span class="edu-bullet"></span><span>Chamber Time: 9am-4pm (Except Friday &amp; Govt. Holiday)</span></li><li><span class="edu-bullet"></span><span>Address: City Tower – House No.1, Mir Mosharraf Hossain Road, Coart Para, Kushtia. Hotline: 09666 787817 Email: info@populardiagnostic.com</span></li><li><span class="edu-bullet"></span><span>Chamber Time: Friday Only (9am-4pm)</span></li><li><span class="edu-bullet"></span><span>July 2025 – Till Now: Working as an Associated Professor of Vascular Surgery at National Heart Foundation Hospital &amp; Research Institute.</span></li><li><span class="edu-bullet"></span><span>December 2019- June 2025: Worked as Assistant Professor of Vascular Surgery at National Institute Of Cardiovascular Diseases and Hospital, Dhaka, Bangladesh.</span></li><li><span class="edu-bullet"></span><span>June 2016- December 2019: Worked as Resident Surgeon (Vascular Surgery) in department of vascular surgery at National Institute Of Cardiovascular Diseases and Hospital, Dhaka, Bangladesh.</span></li><li><span class="edu-bullet"></span><span>January 2016 – May 2016 : Worked as Assistant Registrar in department of vascular surgery at National Institute Of Cardiovascular Diseases and Hospital, Dhaka, Bangladesh.</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            
+            <div class="zv-multi-imgs"><img src="../../assets/doctors/032-drmrsazalvascular-com/m_71965e25a1.jpg" alt="Dr. Md. Mokhlesur Rahman Sazal" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/032-drmrsazalvascular-com/m_1ae86bbe10.jpg" alt="Dr. Md. Mokhlesur Rahman Sazal" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(102, 102, 102);"><div class="zv-wrap">
+            <div class="zv-split img-left">
+              <div>
+                <h2 class="zv-h2">Dr. Md. Mokhlesur Rahman Sazal</h2><div class="zv-prose"><p>Dr. Md. Mokhlesur Rahman Sazal is specialized in vascular treatment and well recognized name in the field of endovascular who also implemented the modern vascular methodology in Bangladesh. An extensive experience and updated knowledge of the advancements in the field of vascular surgery makes him one of the best Vascular surgeon in Bangladesh. He is currently working as Assistant Professor at National Heart Foundation Hospital &amp; Research Institute. It is one of the pioneer institute that incessantly pursuing its effort to adopt &amp; implement the modern methodology in vascular surgery &amp; elaborate research work.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Click Here</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/032-drmrsazalvascular-com/m_551a0763d5.jpg" alt="Dr. Md. Mokhlesur Rahman Sazal - Vascular Surgeon in Dhaka" loading="lazy"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            </div>
+            
+            </div></section><section id="sec-2" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(102, 102, 102);"><div class="zv-wrap">
+            </div></section><section id="sec-3" class="zv-sec  is-dark" style="--sec-bg:rgb(121, 16, 17);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Laser Surgery</h2>
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><img class="zv-card-img" src="../../assets/doctors/032-drmrsazalvascular-com/m_52f68efcd5.png" alt="Laser Surgery" loading="lazy" onerror="this.remove()"><h3>Laser Surgery</h3><p>Years Experience Doppler Surgery</p></article></div>
+            <div class="zv-multi-imgs" style="max-width:760px;margin:26px auto 0;"><img src="../../assets/doctors/032-drmrsazalvascular-com/m_52f68efcd5.png" alt="Dr. Md. Mokhlesur Rahman Sazal" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/032-drmrsazalvascular-com/m_c9894cf9dc.png" alt="Dr. Md. Mokhlesur Rahman Sazal" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/032-drmrsazalvascular-com/m_8760495af6.png" alt="Dr. Md. Mokhlesur Rahman Sazal" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(244, 244, 244);--sec-fg:rgb(102, 102, 102);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">Varicose Veins</div><h2 class="zv-h2">Conditions &amp; Treatments</h2><div class="zv-prose"><p>Varicose veins are swollen and enlarged blood vessels that may cause pain and discomfort to those who have it.</p><p>Peripheral arterial disease (PAD) is the narrowing of arteries that supply blood to the limbs caused by cholesterol &amp; calcium deposits.</p><p>Deep vein thrombosis (DVT) is a condition in which blood clots form spontaneously in the deep veins of the lower or upper limbs.</p><p>Diabetic Foot Ulcers (DFUs) are a serious and common complication of diabetes. They are open sores that develop.</p><p>A vascular malformation is an abnormal growth of the arteries, veins and/or lymphatic vessels that can occur anywhere in the body.</p><p>We have a vast experience of patients with difficult dialysis access and multiple fistula failures or complications. This includes complex surgical procedures as well as fistula angioplasty.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Read More</a><a class="zv-btn zv-btn-outline" href="#chambers">Read More</a></div>
+            </div>
+            
+            </div></section><section id="sec-5" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(102, 102, 102);"><div class="zv-wrap">
+            <h2 class="zv-h2">Why Choose Dr. Md. Mokhlesur Rahman Sazal for Vascular &amp; Endovascular treatment?</h2><div class="zv-grid-3"><article class="zv-card"><h3>Advanced Technology</h3><p>: Harness the power of cutting-edge medical technologies that promise effective and minimally invasive treatments</p></article><article class="zv-card"><h3>Holistic Care</h3><p>: Beyond treating the symptoms, we focus on the root cause, offering comprehensive care that ensures lasting results and optimal health.</p></article><article class="zv-card"><h3>Personalised Solutions</h3><p>: Every patient is unique. We craft a tailor-made treatment plan just for you, ensuring the best possible outcomes.</p></article></div><div class="zv-multi-imgs"><img src="../../assets/doctors/032-drmrsazalvascular-com/m_1c393acbfc.jpg" alt="Vascular Specialist - Dr. Md. Mokhlesur Rahman Sazal" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(102, 102, 102);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Membership</h2>
+            </div>
+            
+            <div class="zv-multi-imgs" style="max-width:760px;margin:26px auto 0;"><img src="../../assets/doctors/032-drmrsazalvascular-com/m_80510a4b54.jpg" alt="Dr. Md. Mokhlesur Rahman Sazal" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/032-drmrsazalvascular-com/m_9038fdce48.jpg" alt="Dr. Md. Mokhlesur Rahman Sazal" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(102, 102, 102);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">Office Address</h2><div class="zv-prose"><p>Address: 26/4 Darus Salam Rd, Mirpur-1, Dhaka 1216 Hotline: 01345723533, 09666750075 Email: sazal_ssmc@yahoo.com</p><p>Chamber Time: 9am-4pm (Except Friday &amp; Govt. Holiday)</p><p>Address: City Tower – House No.1, Mir Mosharraf Hossain Road, Coart Para, Kushtia. Hotline: 09666 787817 Email: info@populardiagnostic.com</p><p>Chamber Time: Friday Only (9am-4pm)</p></div>
+            </div>
+            
+            <div class="zv-multi-imgs" style="max-width:760px;margin:26px auto 0;"><img src="../../assets/doctors/032-drmrsazalvascular-com/m_3ceb6945ce.png" alt="Dr. Md. Mokhlesur Rahman Sazal" loading="lazy" onerror="this.remove()"><img src="../../assets/doctors/032-drmrsazalvascular-com/m_113da0b465.png" alt="Dr. Md. Mokhlesur Rahman Sazal" loading="lazy" onerror="this.remove()"></div></div></section><section id="sec-8" class="zv-sec  is-dark" style="--sec-bg:rgb(121, 16, 17);--sec-fg:#f8fafc;"><div class="zv-wrap">
+            <div class="zv-centered">
+              <h2 class="zv-h2">We provide comprehensive vascular and endovascular surgery treatments using advanced techniques that maximize patients’ comfort and recovery.</h2><div class="zv-prose"><p>For a consultation, please contact us at 01345723533, 09666750075</p></div>
+            </div>
+            
+            </div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Md. Mokhlesur Rahman Sazal.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Varicose Veins</h3>
-              <p>Varicose veins are swollen and enlarged blood vessels that may cause pain and discomfort to those who have it.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Peripheral Arterial Disease</h3>
-              <p>Peripheral arterial disease (PAD) is the narrowing of arteries that supply blood to the limbs caused by cholesterol &amp; calcium deposits.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Deep Vein Thrombosis</h3>
-              <p>Deep vein thrombosis (DVT) is a condition in which blood clots form spontaneously in the deep veins of the lower or upper limbs.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Diabetic Foot Problem</h3>
-              <p>Diabetic Foot Ulcers (DFUs) are a serious and common complication of diabetes. They are open sores that develop.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Vascular Malformations</h3>
-              <p>A vascular malformation is an abnormal growth of the arteries, veins and/or lymphatic vessels that can occur anywhere in the body.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Kidney Dialysis Access</h3>
-              <p>We have a vast experience of patients with difficult dialysis access and multiple fistula failures or complications. This includes complex surgical procedures as well as fistula angioplasty.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Quick Link</h3>
-              <p>About Doctor Publications Photo Gallry</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Treatments</h3>
-              <p>Varicose Veins Peripheral Arterial Disease Deep Vein Thrombosis Kidney Dialysis Access Diabetic Foot Problems Vascular Malformations</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>MBBS (SSMC), MS (CV&amp;TS), FACS (USA)</h3>
-              <p>Vascular &amp; Endovascular Specialist Surgeon He is involved with several of national, international professional societies &amp; organization. He has more than ten publications in national &amp; international journals.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Dr. Md. Mokhlesur Rahman Sazal</h3>
-              <p>MBBS (SSMC), MS (CV&amp;TS), FACS (USA) Fellow in Vascular Surgery (NUH, Singapore) Vascular &amp; Endovascular Specialist Surgeon Associate Professor, Vascular Surgery National Heart Foundation Hospital &amp; Research Institute</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Get Social Fellow</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Our Visitor</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Home</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>About Doctor</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">15</div>
-              <h3>Publications</h3>
-              
-            </article>
-            <article class="service-card">
-              <div class="service-icon">16</div>
-              <h3>Photo Gallry</h3>
-              
-            </article></div>
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(255, 255, 255);--sec-fg:rgb(102, 102, 102);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>01345723533 09666750075</h3><p>National Heart Foundation Hospital &amp; Research Institute Address: 26/4 Darus Salam Rd Mirpur-1, Dhaka 1216</p></div><div class="zv-chamber-box"><h3>National Heart Foundation Hospital &amp; Research Institute</h3><p>Address: 26/4 Darus Salam Rd, Mirpur-1, Dhaka 1216 Hotline: 01345723533, 09666750075 Email: sazal_ssmc@yahoo.com Chamber Time: 9am-4pm (Except Friday &amp; Govt. Holiday)</p></div><div class="zv-chamber-box"><h3>Popular Diagnostic Centre Ltd. (Kushtia)</h3><p>Address: City Tower – House No.1, Mir Mosharraf Hossain Road, Coart Para, Kushtia. Hotline: 09666 787817 Email: info@populardiagnostic.com Chamber Time: Friday Only (9am-4pm)</p></div>
+            <div style="margin-top:10px;"><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:01345723533">&#128222; 01345723533</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09666750075">&#128222; 09666750075</a><a class="zv-btn zv-btn-outline zv-btn-sm" style="margin-top:8px;margin-right:6px;" href="tel:09666787817">&#128222; 09666 787817</a></div>
           </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
-            
-            <article class="chamber-card">
-              <h3>01345723533 09666750075</h3>
-              <p>National Heart Foundation Hospital &amp; Research Institute Address: 26/4 Darus Salam Rd Mirpur-1, Dhaka 1216</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01345723533">&#128222; 01345723533</a><a class="btn btn-outline btn-sm" href="tel:09666750075">&#128222; 09666750075</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>National Heart Foundation Hospital &amp; Research Institute</h3>
-              <p>Address: 26/4 Darus Salam Rd, Mirpur-1, Dhaka 1216 Hotline: 01345723533, 09666750075 Email: sazal_ssmc@yahoo.com Chamber Time: 9am-4pm (Except Friday &amp; Govt. Holiday)</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01345723533">&#128222; 01345723533</a><a class="btn btn-outline btn-sm" href="tel:09666750075">&#128222; 09666750075</a></div>
-            </article>
-            <article class="chamber-card">
-              <h3>Popular Diagnostic Centre Ltd. (Kushtia)</h3>
-              <p>Address: City Tower – House No.1, Mir Mosharraf Hossain Road, Coart Para, Kushtia. Hotline: 09666 787817 Email: info@populardiagnostic.com Chamber Time: Friday Only (9am-4pm)</p>
-              <div class="chamber-actions"><a class="btn btn-outline btn-sm" href="tel:01345723533">&#128222; 01345723533</a><a class="btn btn-outline btn-sm" href="tel:09666750075">&#128222; 09666750075</a></div>
-            </article>
-          </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Md. Mokhlesur Rahman Sazal&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Md. Mokhlesur Rahman Sazal" data-wa="https://wa.me/8801345723533?text=Assalamu Alaikum, I would like to book an appointment." data-phone="01345723533">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="01345723533 09666750075">01345723533 09666750075</option><option value="National Heart Foundation Hospital &amp; Research Institute">National Heart Foundation Hospital &amp; Research Institute</option><option value="Popular Diagnostic Centre Ltd. (Kushtia)">Popular Diagnostic Centre Ltd. (Kushtia)</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="01345723533 09666750075">01345723533 09666750075</option><option value="National Heart Foundation Hospital &amp; Research Institute">National Heart Foundation Hospital &amp; Research Institute</option><option value="Popular Diagnostic Centre Ltd. (Kushtia)">Popular Diagnostic Centre Ltd. (Kushtia)</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            <div class="booking-phones"><a class="phone-chip" href="tel:01345723533">&#128222; 01345723533</a><a class="phone-chip" href="tel:09666750075">&#128222; 09666750075</a><a class="phone-chip" href="tel:09666787817">&#128222; 09666 787817</a><a class="phone-chip" href="mailto: sazal_ssmc@yahoo.com">&#9993;  sazal_ssmc@yahoo.com</a><a class="phone-chip" href="mailto:info@populardiagnostic.com">&#9993; info@populardiagnostic.com</a><a class="phone-chip" href="mailto:sazal_ssmc@yahoo.com">&#9993; sazal_ssmc@yahoo.com</a></div>
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Md. Mokhlesur Rahman Sazal</h3><p>Dr. Md. Mokhlesur Rahman Sazal is specialized in vascular treatment and well recognized name in the field of endovascular who also implemented the modern vascular methodology in Bangladesh. An extensive experience and updated knowledge of the advancements in the field of vascular surgery makes him one of the best Vascular surgeon in Bangladesh. He is currently working as Assistant Professor at National Heart Foundation Hospital &amp; Research Institute. It is one of the pioneer institute that incessantly pursuing its effort to adopt &amp; implement the modern methodology in vascular surgery &amp; elaborate research work.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Md. Mokhlesur Rahman Sazal</h3><p>MBBS (SSMC), MS (CV&amp;TS), FACS (USA)</p><p>Vascular &amp; Endovascular Specialist Surgeon</p><p>Dr. Md. Mokhlesur Rahman Sazal is specialized in vascular treatment and well recognized name in the field of endovascular who also implemented the modern vascular methodology in Bangladesh. An extensive experience and updated knowledge of the advancements in the field of vascular surgery makes him one of the best Vascular surgeon in Bangladesh. He is currently working as Assistant Professor at National Heart Foundation Hospital &amp; Research Institute. It is one of the pioneer institute that incessantly pursuing its effort to adopt &amp; implement the modern methodology in vascular surgery &amp; elaborate research work. He has passed MBBS from Sir Salimullah Medical College in 2005. He has also completed his MS(CV&amp;TS) in the year 2015 from Bangabandhu Sheikh Mujib Medical University. Dr. Sazal has groomed his expertise working at NICVD for last ten years as Medical Officer, Residential Surgeon and now as Assistant Professor. He has successfully performed thousands of vascular surgery’s including most complex cases. Patients across the country approach him for treatment of RFA/ laser and trendelenburgs op, stripping of saphenous veins, multiple phlebectomies etc. He also skillfully performs open and endovascular cases- Abdominal aortic aneurysm; Aortoiliae occlusion; Femoro popliteal bypass; Femoro distal bypass; etc.</p><p>He is involved with several of national, international professional societies &amp; organization. He has more than ten publications in national &amp; international journals.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">What Are Varicose Veins?</h3><p>Varicose veins are enlarged or twisted veins that bulge through the skin, usually on the legs or feet. Varicose veins—or milder spider veins—are often only a cosmetic concern, but they can cause aches, pain, discomfort, or more serious problems.</p><p>Learn more about the signs and symptoms of varicose veins, along with preventative steps, and the treatments we offer to help get you back to normal life.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Cause Of Varicose Veins</h3><p>Varicose veins are caused by increased blood pressure in the superficial veins. While varicose veins usually don’t co-occur with blood clotting disorders such as deep vein thrombosis (DVT), which affects the deep veins of the legs, you should be aware of signs of blood clots that could indicate a more serious medical issue. These include pain, swelling, and redness of the leg. Call your healthcare provider if you have symptoms of a blood clot.</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Md. Mokhlesur Rahman Sazal</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Vascular &amp; Endovascular Surgery (ভাস্কুলার সার্জারি)</p>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;">Hotline: 01345723533 / 09666750075</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Md. Mokhlesur Rahman Sazal</h3>
+          <div style="font-size:14px;color:#94a3b8;">Vascular &amp; Endovascular Surgery (ভাস্কুলার সার্জারি)</div>
+          <div style="font-size:13.5px;color:#cbd5e1;margin-top:6px;">Hotline: 01345723533 / 09666750075</div>
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://www.facebook.com/drmrsazal" target="_blank" rel="noopener">Facebook Profile &#8599;</a></li><li><a href="https://drmrsazalvascular.com" target="_blank" rel="noopener">Original Site (drmrsazalvascular.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drmrsazalvascular.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drmrsazalvascular.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Md. Mokhlesur Rahman Sazal. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    <a class="zv-btn zv-btn-primary zv-btn-sm" style="flex:1;" href="tel:01345723533">&#128222; Call Serial</a>
+    <a class="zv-btn zv-btn-wa zv-btn-sm" style="flex:1;" href="https://wa.me/8801345723533?text=Assalamu Alaikum, I would like to book an appointment." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>

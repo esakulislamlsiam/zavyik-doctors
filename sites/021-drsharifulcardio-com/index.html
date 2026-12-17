@@ -7,332 +7,154 @@
   <meta name="description" content="Official website of Dr. Md. Shariful Islam, interventional cardiologist, Associate Professor and Chief Interventionist at TMSS Heart Center in Bogura, Bangladesh.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/zavyik-doctor.css">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/zavyik-adaptive.css">
   <style>
     :root {
-      --accent: #b91c1c;
-      --accent-dark: #991b1b;
-      --accent-soft: #fef2f2;
-      --accent-rgb: 185, 28, 28;
+      --site-bg: rgb(243, 240, 233);
+      --site-fg: rgb(20, 35, 45);
+      --site-hdr-bg: rgba(243, 240, 233, 0.96);
+      --site-hdr-fg: #0f172a;
+      --site-accent: rgb(20, 35, 45);
+      --site-accent-fg: #ffffff;
+      --site-radius: 2px;
+      --site-card-radius: 4px;
+      --site-font-body: Manrope, "Manrope Fallback", sans-serif, 'Hind Siliguri', sans-serif;
+      --site-font-head: "Cormorant Garamond", "Cormorant Garamond Fallback", 'Hind Siliguri', sans-serif;
     }
   </style>
 </head>
 <body>
 
   <!-- Zavyik Signature UI/UX Top Strip -->
-  <div class="zavyik-ribbon">
-    <div class="container zavyik-ribbon-inner">
-      <div class="zavyik-ribbon-left">
-        <span class="zavyik-sig-pill"><span class="zavyik-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
-        <span>Profile #021 &bull; Source: drsharifulcardio.com</span>
+  <div class="zv-ribbon">
+    <div class="zv-wrap zv-ribbon-in">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="zv-sig-pill"><span class="zv-sig-dot"></span>Zavyik Signature UI/UX &bull; আমাদের নিজস্ব UI/UX</span>
+        <span>#021 &bull; Original Design Preserved &amp; Upgraded from drsharifulcardio.com</span>
       </div>
-      <div class="zavyik-ribbon-links">
-        <a href="../../index.html#portfolio">&#8592; All 131 Doctor Sites</a>
-        <a href="https://drsharifulcardio.com" target="_blank" rel="noopener">Visit Original &#8599;</a>
+      <div class="zv-ribbon-links">
+        <a href="../../index.html#portfolio">&#8592; All 131 Sites</a>
+        <a href="https://drsharifulcardio.com" target="_blank" rel="noopener">Original &#8599;</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-doc" href="#top">
-        <div class="brand-monogram">.I</div>
-        <div class="brand-text">
-          <div class="brand-name">Dr. Md. Shariful Islam</div>
-          <div class="brand-spec">Cardiology &bull; কার্ডিওলজি</div>
+  <!-- Original-Tone Adaptive Sticky Header -->
+  <header class="zv-header">
+    <div class="zv-wrap zv-header-in">
+      <a class="zv-brand" href="#top">
+        <div class="zv-monogram">.I</div>
+        <div>
+          <div class="zv-brand-name">Dr. Md. Shariful Islam</div>
+          <div class="zv-brand-spec">Cardiology &bull; কার্ডিওলজি</div>
         </div>
       </a>
 
-      <nav class="nav-links" data-nav-links>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#chambers">Chambers</a>
-        
-        
+      <nav class="zv-nav" data-nav-links>
+        <a href="#chambers">MSI CARDIOLOGY ACADEMIA</a><a href="#sec-1">About</a><a href="#sec-2">Expertise</a><a href="#sec-7">Research</a><a href="#chambers">Academic</a><a href="#chambers">International</a>
       </nav>
 
-      <div class="header-cta">
+      <div class="zv-hdr-actions">
         
-        <a class="btn btn-primary btn-sm" href="#chambers">Book Appointment</a>
-        <button class="mobile-toggle" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="#chambers">Appointment</a>
+        <button class="zv-burger" type="button" aria-label="Menu" data-mobile-toggle>&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges">
-            <span class="pill-accent">কার্ডিওলজি &bull; Cardiology</span>
-            <span class="pill-zavyik">&#10022; Zavyik Signature UI/UX</span>
-          </div>
-          <p class="hero-doc-name">Dr. Md. Shariful Islam</p>
-          <h1 class="hero-title">Dr. Md. Shariful Islam</h1>
-          <p class="hero-designation">Specialist &amp; academic qualifications</p>
-          <div class="degree-tags"><span class="degree-tag">Dr. Md. Shariful Islam | Interventional Cardiologist</span><span class="degree-tag">Dr. Md. Shariful Islam</span><span class="degree-tag">MD (Cardiology)</span><span class="degree-tag">MBBS</span></div>
-          <p class="hero-sub">Official website of Dr. Md. Shariful Islam, interventional cardiologist, Associate Professor and Chief Interventionist at TMSS Heart Center in Bogura, Bangladesh.</p>
-
-          <div class="hero-actions"><a class="btn btn-outline" href="#chambers">&#128205; Chambers &amp; Schedule</a></div>
-          <div class="hero-quick-meta"><span><strong>Specialty:</strong> Cardiology (কার্ডিওলজি)</span><span><strong>Primary Chamber:</strong> Department of Cardiology</span></div>
-        </div>
-
-        <div class="portrait-card">
-          <div class="portrait-frame">
-            
-        <img src="../../assets/doctors/021-drsharifulcardio-com/portrait.jpg" alt="Dr. Md. Shariful Islam" loading="eager"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="portrait-fallback" style="display:none;">.I</div>
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <div class="portrait-caption-title">Dr. Md. Shariful Islam</div>
-              <div class="portrait-caption-sub">Cardiology</div>
+    <section id="sec-0" class="zv-sec is-hero " style="--sec-bg:rgb(243, 240, 233);--sec-fg:rgb(20, 35, 45);"><div class="zv-wrap">
+            <div class="zv-split">
+              <div>
+                <div class="zv-eyebrow">CARDIOVASCULAR MEDICINE · BANGLADESH</div><h1 class="zv-h1">Dr. Md. Shariful Islam</h1><div class="zv-degrees"><span class="zv-degree-pill">Dr. Md. Shariful Islam | Interventional Cardiologist</span><span class="zv-degree-pill">Dr. Md. Shariful Islam</span><span class="zv-degree-pill">MD (Cardiology)</span><span class="zv-degree-pill">MBBS</span></div><div class="zv-prose"><p>CARDIOVASCULAR MEDICINE · BANGLADESH</p><p>Interventional Cardiologist</p><p>Former Senior Cardiologist · National Institute of Cardiovascular Diseases (NICVD), Dhaka · 2010–2024</p><p>COMPLEX PCI · HIGH-VOLUME CORONARY INTERVENTION · INTERNATIONAL PRESENTER</p><p>Clinical practice, complex coronary intervention, cardiovascular research and medical education—supported by more than 10,000 angiograms and 5,000 angioplasty and PCI procedures.</p><p>CREDENTIALS AT A GLANCE</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Chambers &amp; Schedule</a></div>
+              </div>
+              
+            <div class="zv-media-col">
+              <div class="zv-media-frame">
+                <img src="../../assets/doctors/021-drsharifulcardio-com/m_6d6665a270.jpg" alt="Dr. Md. Shariful Islam wearing his FESC sash" loading="eager"
+                     onerror="this.parentElement.style.display='none'">
+              </div>
             </div>
-            <span class="verified-chip">Verified Profile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Qualifications -->
-    <section class="section section-white" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Doctor Biography &amp; Credentials</span>
-          <h2 class="section-title">About Dr. Md. Shariful Islam</h2>
-          <p class="section-desc">Authentic clinical background, qualifications, and experience preserved directly from the doctor&rsquo;s official profile.</p>
-        </div>
-
-        <div class="about-grid">
-          <div>
-            <div class="prose-card"><p>Cardiovascular medicine · Bangladesh</p><p>Former Senior Cardiologist · National Institute of Cardiovascular Diseases (NICVD), Dhaka · 2010–2024</p><p>Complex PCI · High-volume coronary intervention · International presenter</p><p>Dr. Md. Shariful Islam is a high-volume interventional cardiologist whose professional work brings together patient care, complex coronary intervention, academic medicine and cardiovascular research.</p><p>His practice is supported by sustained medical teaching, first-author PCI research and independently documented international scientific participation.</p><p>Clinical decisions begin with careful assessment and are guided by the needs of each patient.</p><p>Catheter-based cardiovascular diagnosis and treatment, with extensive experience in coronary intervention.</p><p>Diagnostic coronary angiography for detailed assessment of coronary anatomy and disease.</p></div>
-            <div class="gallery-strip"><div class="gallery-item"><img src="../../assets/doctors/021-drsharifulcardio-com/gallery_1.jpg" alt="Dr. Md. Shariful Islam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/021-drsharifulcardio-com/gallery_2.jpg" alt="Dr. Md. Shariful Islam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="gallery-item"><img src="../../assets/doctors/021-drsharifulcardio-com/gallery_3.jpg" alt="Dr. Md. Shariful Islam clinical gallery" loading="lazy" onerror="this.parentElement.style.display='none'"></div></div>
-          </div>
-          
-        <aside class="edu-card">
-          <h3>Qualifications &amp; Training</h3>
-          <ul class="edu-list"><li><span class="edu-bullet"></span><span>Academic / private practice</span></li><li><span class="edu-bullet"></span><span>TMSS Heart Center TMSS Medical College &amp; Rafatullah Community Hospital, Bogura</span></li><li><span class="edu-bullet"></span><span>Government service</span></li><li><span class="edu-bullet"></span><span>250-Bedded Meherpur General Hospital Meherpur, Khulna Division</span></li><li><span class="edu-bullet"></span><span>Selected procedural experience</span></li><li><span class="edu-bullet"></span><span>Approximate career figures supplied for Dr. Islam’s professional profile.</span></li><li><span class="edu-bullet"></span><span>Coronary angiograms</span></li><li><span class="edu-bullet"></span><span>Coronary angioplasties / PCI</span></li></ul>
-        </aside>
-        </div>
-      </div>
-    </section>
-
+            </div>
+            <div class="zv-grid-3"><article class="zv-card"><h3>FACC</h3><p>American College of Cardiology</p></article><article class="zv-card"><h3>FRCP(Glasg)</h3><p>Royal College of Physicians and Surgeons of Glasgow</p></article><article class="zv-card"><h3>FESC</h3><p>European Society of Cardiology</p></article><article class="zv-card"><h3>FSCAI</h3><p>Society for Cardiovascular Angiography &amp; Interventions</p></article><article class="zv-card"><h3>FAPSIC</h3><p>Asia Pacific Society of Interventional Cardiology</p></article></div>
+            </div></section><section id="sec-1" class="zv-sec  " style="--sec-bg:rgb(243, 240, 233);--sec-fg:rgb(20, 35, 45);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CURRENT APPOINTMENTS</div><h2 class="zv-h2">Practice rooted in service and academic medicine.</h2><div class="zv-prose"><p>CURRENT APPOINTMENTS</p></div><div class="zv-grid-2"><article class="zv-card"><h3>Associate Professor &amp; Chief Interventionist</h3><p>ACADEMIC / PRIVATE PRACTICE</p></article><article class="zv-card"><h3>Department of Cardiology</h3><p>GOVERNMENT SERVICE</p></article></div></div></section><section id="sec-2" class="zv-sec  is-dark" style="--sec-bg:rgb(14, 41, 57);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            <div class="zv-eyebrow">SELECTED PROCEDURAL EXPERIENCE</div><h2 class="zv-h2">Experience measured in cases, not claims.</h2><div class="zv-prose"><p>SELECTED PROCEDURAL EXPERIENCE</p><p>Approximate career figures supplied for Dr. Islam’s professional profile.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Explore procedural experience</a></div><div class="zv-grid-3"><article class="zv-card"><h3>10,000+</h3><p>CORONARY ANGIOGRAMS</p></article><article class="zv-card"><h3>5,000+</h3><p>CORONARY ANGIOPLASTIES / PCI</p></article><article class="zv-card"><h3>105+</h3><p>PACEMAKER PROCEDURES</p></article><article class="zv-card"><h3>23+</h3><p>PTMC PROCEDURES</p></article><article class="zv-card"><h3>11</h3><p>ASD DEVICE CLOSURES</p></article><article class="zv-card"><h3>4+</h3><p>ICD PROCEDURES</p></article></div></div></section><section id="sec-3" class="zv-sec  " style="--sec-bg:rgb(243, 240, 233);--sec-fg:rgb(20, 35, 45);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CLINICAL · ACADEMIC · SCIENTIFIC</div><h2 class="zv-h2">Cardiovascular care shaped by intervention, inquiry and teaching.</h2><div class="zv-prose"><p>PROFESSIONAL PROFILE</p><p>CLINICAL · ACADEMIC · SCIENTIFIC</p><p>Dr. Md. Shariful Islam is a high-volume interventional cardiologist whose professional work brings together patient care, complex coronary intervention, academic medicine and cardiovascular research.</p><p>His practice is supported by sustained medical teaching, first-author PCI research and independently documented international scientific participation.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">About Dr. Islam</a></div></div></section><section id="sec-4" class="zv-sec  " style="--sec-bg:rgb(243, 240, 233);--sec-fg:rgb(20, 35, 45);"><div class="zv-wrap">
+            <div class="zv-eyebrow">CLINICAL EXPERTISE</div><h2 class="zv-h2">A focused cardiovascular practice.</h2><div class="zv-prose"><p>CLINICAL EXPERTISE</p><p>Clinical decisions begin with careful assessment and are guided by the needs of each patient.</p><p>Catheter-based cardiovascular diagnosis and treatment, with extensive experience in coronary intervention.</p><p>Diagnostic coronary angiography for detailed assessment of coronary anatomy and disease.</p><p>Coronary angioplasty, percutaneous coronary intervention and stent implantation.</p><p>Advanced coronary case planning and complex PCI, including primary PCI for acute myocardial infarction.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View all areas of expertise</a></div></div></section><section id="sec-5" class="zv-sec  is-dark" style="--sec-bg:rgb(23, 59, 80);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            <div class="zv-eyebrow">INTERNATIONAL SCIENTIFIC RECOGNITION</div><h2 class="zv-h2">Complex PCI on the international stage.</h2><div class="zv-prose"><p>INTERNATIONAL SCIENTIFIC RECOGNITION</p><p>Two complex PCI cases have been selected for in-person presentation at TCT 2026 in San Diego, while the official EuroPCR 2026 programme lists Dr. Islam with TMSS Medical College, Bangladesh.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View international record</a></div></div></section><section id="sec-6" class="zv-sec  " style="--sec-bg:rgb(243, 240, 233);--sec-fg:rgb(20, 35, 45);"><div class="zv-wrap">
+            <div class="zv-eyebrow">ACADEMIC &amp; TEACHING</div><h2 class="zv-h2">Teaching the next generation of physicians.</h2><div class="zv-prose"><p>ACADEMIC &amp; TEACHING</p><p>As an Associate Professor, Dr. Islam brings long-form specialist training, interventional experience and research into medical education.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Explore academic work</a></div></div></section><section id="sec-7" class="zv-sec  " style="--sec-bg:rgb(243, 240, 233);--sec-fg:rgb(20, 35, 45);"><div class="zv-wrap">
+            <div class="zv-eyebrow">RESEARCH &amp; PUBLICATIONS</div><h2 class="zv-h2">Selected scholarly work.</h2><div class="zv-prose"><p>RESEARCH &amp; PUBLICATIONS</p><p>Research spanning PCI outcomes, coronary risk, cardiomyopathy, acute coronary care and cardiovascular therapeutics.</p><p>2018 · NATIONAL · FIRST AUTHOR</p><p>Bangladesh Heart Journal, 33(2), 121–125</p><p>2019 · NATIONAL · FIRST AUTHOR</p><p>Bangladesh Heart Journal, 34(1), 5–10</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">View all publications</a></div></div></section><section id="sec-8" class="zv-sec  is-dark" style="--sec-bg:rgb(155, 48, 47);--sec-fg:rgb(255, 255, 255);"><div class="zv-wrap">
+            <div class="zv-centered">
+              <div class="zv-eyebrow">CONSULTATION &amp; APPOINTMENTS</div><h2 class="zv-h2">Clear information for patients and referring physicians.</h2><div class="zv-prose"><p>CONSULTATION &amp; APPOINTMENTS</p><p>View Dr. Islam’s current institutional appointments. For a medical emergency, seek immediate care through local emergency services.</p></div><div class="zv-actions"><a class="zv-btn zv-btn-outline" href="#chambers">Appointment information</a></div>
+            </div>
+            
+            </div></section>
     
-        <section class="section" id="services">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Clinical Expertise &amp; Treatments</span>
-              <h2 class="section-title">Specialized Services &amp; Procedures</h2>
-              <p class="section-desc">Comprehensive evaluation and modern treatment options provided by Dr. Md. Shariful Islam.</p>
-            </div>
-            <div class="services-grid">
-            <article class="service-card">
-              <div class="service-icon">01</div>
-              <h3>Associate Professor &amp; Chief Interventionist</h3>
-              <p>Academic / private practice TMSS Heart Center TMSS Medical College &amp; Rafatullah Community Hospital, Bogura</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">02</div>
-              <h3>Interventional Cardiology</h3>
-              <p>Catheter-based cardiovascular diagnosis and treatment, with extensive experience in coronary intervention.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">03</div>
-              <h3>Angioplasty, PCI &amp; Stenting</h3>
-              <p>Coronary angioplasty, percutaneous coronary intervention and stent implantation.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">04</div>
-              <h3>Complex Coronary Intervention</h3>
-              <p>Advanced coronary case planning and complex PCI, including primary PCI for acute myocardial infarction.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">05</div>
-              <h3>Heart Attack Treatment</h3>
-              <p>Urgent assessment and interventional management of acute coronary syndromes and myocardial infarction.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">06</div>
-              <h3>Heart Failure</h3>
-              <p>Comprehensive evaluation and medical management of acute and chronic heart failure.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">07</div>
-              <h3>Cardiac Devices</h3>
-              <p>Temporary and permanent pacemaker procedures, ICD therapy and device-based cardiac care.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">08</div>
-              <h3>Structural Procedures</h3>
-              <p>Experience including PTMC and ASD device closure within catheter-based cardiac practice.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">09</div>
-              <h3>Cardiology Support for Cardiac Surgery</h3>
-              <p>Cardiovascular assessment, peri-procedural management and coordinated cardiology care before and after cardiac surgery.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">10</div>
-              <h3>Impact of SYNTAX Score on In-hospital Outcome after Primary Percutaneous Coronary Intervention</h3>
-              <p>2018 · National · First author Bangladesh Heart Journal, 33(2), 121–125</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">11</div>
-              <h3>Senior Cardiologist</h3>
-              <p>2010–2024 National Institute of Cardiovascular Diseases, Dhaka · Fourteen years of advanced cardiology training and service at Bangladesh&#x27;s national cardiovascular institute.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">12</div>
-              <h3>Cardiology Training</h3>
-              <p>Jan 2011 – Dec 2020 National Institute of Cardiovascular Diseases, Dhaka · Ten years of structured specialist cardiology training, from January 2011 to December 2020.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">13</div>
-              <h3>Postgraduate Training</h3>
-              <p>Dhaka Medical College Hospital · Six months of postgraduate clinical training.</p>
-            </article>
-            <article class="service-card">
-              <div class="service-icon">14</div>
-              <h3>Coronary Care Unit Service</h3>
-              <p>Earlier career BIRDEM · One year of clinical work in the coronary care unit.</p>
-            </article></div>
-          </div>
-        </section>
-
-    <!-- Chambers & Direct Booking -->
-    <section class="section section-white" id="chambers">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Consultation Locations &amp; Serial</span>
-          <h2 class="section-title">Chambers, Visiting Hours &amp; Appointment</h2>
-          <p class="section-desc">Review chamber details below, call directly for a serial, or send a quick appointment request via WhatsApp.</p>
-        </div>
-
-        <div class="chambers-layout">
-          <div class="chambers-list">
+    <section id="chambers" class="zv-sec" style="--sec-bg:rgb(243, 240, 233);--sec-fg:rgb(20, 35, 45);">
+      <div class="zv-wrap">
+        <div class="zv-eyebrow">Chambers &amp; Serial Booking</div>
+        <h2 class="zv-h2">Chamber Locations, Schedule &amp; Direct Appointment</h2>
+        <div class="zv-booking-grid">
+          <div>
+            <div class="zv-chamber-box"><h3>Department of Cardiology</h3><p>Government service 250-Bedded Meherpur General Hospital Meherpur, Khulna Division</p></div><div class="zv-chamber-box"><h3>Coronary Angiography</h3><p>Diagnostic coronary angiography for detailed assessment of coronary anatomy and disease.</p></div><div class="zv-chamber-box"><h3>Government Cardiology Appointment</h3><p>Government service · Meherpur Department of Cardiology, serving Meherpur in Khulna Division, Bangladesh.</p></div><div class="zv-chamber-box"><h3>Consultation chamber</h3><p>Consultation chamber · Dhaka Road 9/A, Dhanmondi, Dhaka</p></div><div class="zv-chamber-box"><h3>Appointments and chambers in Bogura, Meherpur and Dhaka</h3><p>Dr. Md. Shariful Islam at TMSS Heart Center, Bogura, 250-Bedded Meherpur General Hospital, and chambers at Ibn Sina Dhanmondi 9/A and Jatrabari, Dhaka.</p></div>
             
-            <article class="chamber-card">
-              <h3>Department of Cardiology</h3>
-              <p>Government service 250-Bedded Meherpur General Hospital Meherpur, Khulna Division</p>
-              
-            </article>
-            <article class="chamber-card">
-              <h3>Coronary Angiography</h3>
-              <p>Diagnostic coronary angiography for detailed assessment of coronary anatomy and disease.</p>
-              
-            </article>
-            <article class="chamber-card">
-              <h3>Government Cardiology Appointment</h3>
-              <p>Government service · Meherpur Department of Cardiology, serving Meherpur in Khulna Division, Bangladesh.</p>
-              
-            </article>
-            <article class="chamber-card">
-              <h3>Consultation chamber</h3>
-              <p>Consultation chamber · Dhaka Road 9/A, Dhanmondi, Dhaka</p>
-              
-            </article>
-            <article class="chamber-card">
-              <h3>Appointments and chambers in Bogura, Meherpur and Dhaka</h3>
-              <p>Dr. Md. Shariful Islam at TMSS Heart Center, Bogura, 250-Bedded Meherpur General Hospital, and chambers at Ibn Sina Dhanmondi 9/A and Jatrabari, Dhaka.</p>
-              
-            </article>
-            <article class="chamber-card">
-              <h3>Appointments and chambers in Bogura, Meherpur and Dhaka</h3>
-              <p>Academic / private practice · Bogura</p>
-              
-            </article>
           </div>
-
-          <aside class="booking-card">
-            <h3>Request an Appointment</h3>
-            <p>Fill out your details to open an instant WhatsApp appointment message or call the chamber hotline.</p>
+          <aside class="zv-booking-panel">
+            <h3>Book Appointment</h3>
+            <p>Send a quick appointment request directly to Dr. Md. Shariful Islam&rsquo;s chamber desk.</p>
             <form data-booking-form data-doctor="Dr. Md. Shariful Islam" data-wa="" data-phone="">
-              <div class="form-group">
-                <label>Patient Full Name</label>
-                <input type="text" name="patient_name" required placeholder="Enter patient name">
-              </div>
-              <div class="form-group">
-                <label>Mobile Number</label>
-                <input type="tel" name="patient_phone" required placeholder="01XXXXXXXXX">
-              </div>
-              <div class="form-group">
-                <label>Preferred Chamber</label>
-                <select name="chamber"><option value="Department of Cardiology">Department of Cardiology</option><option value="Coronary Angiography">Coronary Angiography</option><option value="Government Cardiology Appointment">Government Cardiology Appointment</option><option value="Consultation chamber">Consultation chamber</option><option value="Appointments and chambers in Bogura, Meherpur and Dhaka">Appointments and chambers in Bogura, Meherpur and Dhaka</option><option value="Appointments and chambers in Bogura, Meherpur and Dhaka">Appointments and chambers in Bogura, Meherpur and Dhaka</option></select>
-              </div>
-              <div class="form-group">
-                <label>Brief Health Concern</label>
-                <textarea name="problem" rows="2" placeholder="Briefly describe symptoms or consultation need"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send Appointment Request &#8594;</button>
+              <input type="text" name="patient_name" required placeholder="Patient Full Name">
+              <input type="tel" name="patient_phone" required placeholder="Mobile Number (01XXXXXXXXX)">
+              <select name="chamber"><option value="Department of Cardiology">Department of Cardiology</option><option value="Coronary Angiography">Coronary Angiography</option><option value="Government Cardiology Appointment">Government Cardiology Appointment</option><option value="Consultation chamber">Consultation chamber</option><option value="Appointments and chambers in Bogura, Meherpur and Dhaka">Appointments and chambers in Bogura, Meherpur and Dhaka</option></select>
+              <textarea name="problem" rows="2" placeholder="Health concern / preferred day"></textarea>
+              <button type="submit" class="zv-booking-submit">Confirm Appointment Request &#8594;</button>
               <p data-booking-status style="margin:10px 0 0;font-size:12.5px;"></p>
             </form>
-
-            
           </aside>
         </div>
       </div>
     </section>
-
-    
-    
-    
-        <section class="section" id="highlights">
-          <div class="container">
-            <div class="section-header">
-              <span class="section-kicker">Additional Information</span>
-              <h2 class="section-title">Clinical Notes &amp; Practice Highlights</h2>
-            </div>
-            <div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Dr. Md. Shariful Islam</h3><p>Interventional Cardiologist</p><p>Former Senior Cardiologist · National Institute of Cardiovascular Diseases (NICVD), Dhaka · 2010–2024</p><p>Complex PCI · High-volume coronary intervention · International presenter</p><p>Clinical practice, complex coronary intervention, cardiovascular research and medical education—supported by more than 10,000 angiograms and 5,000 angioplasty and PCI procedures.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">A focused cardiovascular practice.</h3><p>Clinical decisions begin with careful assessment and are guided by the needs of each patient.</p><p>Interventional Cardiology</p><p>Catheter-based cardiovascular diagnosis and treatment, with extensive experience in coronary intervention.</p><p>Diagnostic coronary angiography for detailed assessment of coronary anatomy and disease.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Complex PCI on the international stage.</h3><p>Two complex PCI cases have been selected for in-person presentation at TCT 2026 in San Diego, while the official EuroPCR 2026 programme lists Dr. Islam with TMSS Medical College, Bangladesh.</p></div><div class="prose-card" style="margin-bottom:16px;"><h3 style="margin:0 0 10px;font-size:18px;">Teaching the next generation of physicians.</h3><p>As an Associate Professor, Dr. Islam brings long-form specialist training, interventional experience and research into medical education.</p><p>Research &amp; publications</p></div>
-          </div>
-        </section>
   </main>
 
   <!-- Footer — Developed by Zavyik -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="zv-footer">
+    <div class="zv-wrap">
+      <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div>
-          <h3 class="footer-title">Dr. Md. Shariful Islam</h3>
-          <p style="margin:0 0 12px;font-size:14px;color:#94a3b8;">Cardiology (কার্ডিওলজি)</p>
+          <h3 style="margin:0 0 6px;color:#fff;font-size:18px;">Dr. Md. Shariful Islam</h3>
+          <div style="font-size:14px;color:#94a3b8;">Cardiology (কার্ডিওলজি)</div>
           
         </div>
-        <div>
-          <h4 class="footer-heading">Quick Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Doctor</a></li>
-            <li><a href="#services">Services &amp; Treatments</a></li>
-            <li><a href="#chambers">Chambers &amp; Schedule</a></li>
-            <li><a href="../../index.html#portfolio">Zavyik 131+ Doctor Directory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">External &amp; Official</h4>
-          <ul class="footer-links"><li><a href="https://drsharifulcardio.com" target="_blank" rel="noopener">Original Site (drsharifulcardio.com) &#8599;</a></li></ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+          <a href="#top" style="color:#cbd5e1;">Top</a>
+          <a href="#chambers" style="color:#cbd5e1;">Chambers</a>
+          <a href="https://drsharifulcardio.com" target="_blank" rel="noopener" style="color:#cbd5e1;">Original (drsharifulcardio.com) &#8599;</a>
+          <a href="../../index.html#portfolio" style="color:#93c5fd;font-weight:700;">131+ Doctor Directory &#8594;</a>
         </div>
       </div>
 
-      <div class="zavyik-powered-box">
-        <div class="zavyik-brand-lockup">
-          <div class="zavyik-logo-pill">
+      <div class="zv-footer-box">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div class="zv-logo-pill">
             <img src="../../assets/zavyik-logo.png" alt="Zavyik Logo">
           </div>
-          <div class="zavyik-credit-text">
-            <strong>Developed by Zavyik</strong> &bull; Redesigned with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
+          <div style="font-size:13.5px;color:#e2e8f0;">
+            <strong>Developed by Zavyik</strong> &bull; Original Design Upgraded with <strong>Zavyik Signature UI/UX (আমাদের নিজস্ব UI/UX)</strong>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm" href="../../index.html">Explore Zavyik Doctor Solutions &#8594;</a>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; Dr. Md. Shariful Islam. Medical information preserved from original profile.</span>
-        <span>UI/UX Architecture &amp; Engineering by Zavyik</span>
+        <a class="zv-btn zv-btn-primary zv-btn-sm" href="../../index.html">Zavyik Doctor Showcase &#8594;</a>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Serial Bar -->
+  <div class="zv-mobile-bar">
+    
+    
+    <a class="zv-btn zv-btn-outline zv-btn-sm" style="flex:1;" href="#chambers">Chambers</a>
+  </div>
 
   <script src="../../assets/zavyik-doctor.js"></script>
 </body>
